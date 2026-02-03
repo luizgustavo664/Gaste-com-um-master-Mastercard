@@ -120,7 +120,7 @@
 
 # <a name="c3"></a>3. Game Design (sprints 2 e 3)
 
-## 3.1. Enredo do Jogo (sprints 2 e 3) Teste de sinc
+## 3.1. Enredo do Jogo (sprints 2 e 3)
 
 *Descreva o enredo/história do jogo, criando contexto para os personagens (seção 3.2) e o mundo do jogo (seção 3.3). Uma boa história costuma ter um arco narrativo de contexto, conflito e resolução. Utilize etapas sequenciais para descrever esta história.* 
 
