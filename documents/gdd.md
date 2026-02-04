@@ -10,13 +10,21 @@
 #### Nomes dos integrantes do grupo
 
 Arthur Dantas Pereira Loyola
+<br>
 Bento Rodrigues Tenório
+<br>
 Dominique Lacerda Miller
+<br>
 Luiz Gustavo Campos Cazelatto
+<br>
 Luca Mancuso Ferraresi
+<br>
 Mateus Villas Boas Fischel
+<br>
 Rafael Campos Bibancos Rivieri
+<br>
 Rafael Morgado Ferreira
+<br>
 
 ## Sumário
 
