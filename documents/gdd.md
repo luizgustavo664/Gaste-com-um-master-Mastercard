@@ -9,7 +9,14 @@
 
 #### Nomes dos integrantes do grupo
 
-
+Arthur Dantas Pereira Loyola
+Bento Rodrigues Tenório
+Dominique Lacerda Miller
+Luiz Gustavo Campos Cazelatto
+Luca Mancuso Ferraresi
+Mateus Villas Boas Fischel
+Rafael Campos Bibancos Rivieri
+Rafael Morgado Ferreira
 
 ## Sumário
 
