@@ -92,10 +92,16 @@ Rafael Morgado Ferreira
 *Exemplo de tabela de requisitos*
 \# | Requisitos  
 --- | ---
-1 | O controle do personagem será realizado usando as teclas WASD para navegação pelas fases
-2 | O personagem perde uma vida toda vez que tocar em um inimigo ou em algum projétil inimigo
-3 | O jogo deve possuir uma tela de abertura para o jogador selecionar se quer jogar sozinho ou em dupla
-4 | ...
+1 | Ensinar conceitos de educação financeira para jovens adultos.
+2 | Disponibilizar uma ferramenta simples de simulação de juros.
+3 | Permitir escolhas envolvendo conceitos de débito e crédito.
+4 | Implementar planejamento de gastos.
+5 | Criar mecânica de diálogo com personagens.
+6 | Organizar fila de personagens para consultoria financeira.
+7 | Implementar o personagem principal como consultor financeiro.
+8 | Implementar fases do jogo por meio de um contador de dias.
+
+
 
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
