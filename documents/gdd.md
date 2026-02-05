@@ -90,7 +90,7 @@ Rafael Morgado Ferreira
 *ATUALIZE ESTA SEÇÃO SEMPRE QUE ALGUM REQUISITO MUDAR EM SEU PROJETO*
 
 *Exemplo de tabela de requisitos*
-\# | Requisito  
+\# | Requisitos  
 --- | ---
 1 | O controle do personagem será realizado usando as teclas WASD para navegação pelas fases
 2 | O personagem perde uma vida toda vez que tocar em um inimigo ou em algum projétil inimigo
