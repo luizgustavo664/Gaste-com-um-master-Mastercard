@@ -89,7 +89,6 @@ Rafael Morgado Ferreira
 
 *ATUALIZE ESTA SEÇÃO SEMPRE QUE ALGUM REQUISITO MUDAR EM SEU PROJETO*
 
-*Exemplo de tabela de requisitos*
 \# | Requisitos  
 --- | ---
 1 | Ensinar conceitos de educação financeira para jovens adultos.
