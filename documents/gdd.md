@@ -99,6 +99,10 @@ Rafael Morgado Ferreira
 6 | Organizar fila de personagens para consultoria financeira.
 7 | Implementar o personagem principal como consultor financeiro.
 8 | Implementar fases do jogo por meio de um contador de dias.
+9 | Utilizar o VScode como IDE.
+10| Desenvolver mecânica de bonificação ao usuário.
+11|Implementar sistema de customização para o personagem principal.
+
 
 
 
