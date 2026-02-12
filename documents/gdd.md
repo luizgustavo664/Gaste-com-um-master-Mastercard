@@ -92,13 +92,13 @@ Rafael Morgado Ferreira
 \# | Requisitos  
 --- | ---
 1 | Ensinar conceitos de educação financeira para jovens adultos.
-2 | Disponibilizar uma ferramenta simples de simulação de juros.
-3 | Permitir escolhas envolvendo conceitos de débito e crédito.
-4 | Implementar planejamento de gastos.
-5 | Criar mecânica de diálogo com personagens.
-6 | Organizar fila de personagens para consultoria financeira.
-7 | Implementar o personagem principal como consultor financeiro.
-8 | Implementar fases do jogo por meio de um contador de dias.
+2 | Permitir escolhas envolvendo conceitos de débito e crédito.
+3 | Implementar planejamento de gastos.
+4 | Criar mecânica de diálogo com personagens.
+5 | Organizar fila de personagens para consultoria financeira.
+6 | Implementar o personagem principal como consultor financeiro.
+7 | Implementar fases do jogo por meio de um contador de dias.
+8 | Disponibilizar uma ferramenta simples de simulação de juros.
 9 | Utilizar o VScode como IDE.
 10| Desenvolver mecânica de bonificação ao usuário.
 11|Implementar sistema de customização para o personagem principal.
