@@ -255,7 +255,9 @@ Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
 
 *Descreva e ilustre aqui o desenvolvimento da sua primeira versão do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
 <img src="assets/tela-inicial.png">
+*Imagem da tela inicial do jogo, com botões interativos em que o botão "jogar" leva para a seguinte tela:*
 <img src="assets/tela-desenvolvimento.png">
+*Tela de desenvolvimento com botão "voltar ao menu" interativo que volta para a tela da imagem anterior*
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
