@@ -259,6 +259,109 @@ Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
 <img src="assets/tela-desenvolvimento.png">
 *Tela de desenvolvimento com botão "voltar ao menu" interativo que volta para a tela da imagem anterior*
 
+Desenvolvimento da Primeira Versão do Jogo
+1. Visão Geral da Primeira Versão
+
+A primeira versão do jogo foi desenvolvida a partir de um brainstorming focado no tema educação financeira para jovens adultos, considerando referências de jogos que utilizam análise de informações, tomada de decisão e progressão por ciclos.
+
+Entre as principais referências analisadas estão:
+
+The Game of Life
+
+Papers, Please
+
+Stardew Valley
+
+Not Tonight
+
+A partir dessas inspirações, definiu-se que o jogador assumiria o papel de um consultor financeiro responsável por analisar decisões de diferentes clientes ao longo de dias de trabalho.
+
+2. O que foi entregue na Primeira Versão
+
+A primeira versão contemplou a estrutura base do jogo, com foco na mecânica principal de atendimento e tomada de decisão.
+
+2.1 Implementações realizadas
+
+A seguir, os requisitos atendidos nesta versão:
+
+Requisito 1 – Ensinar conceitos de educação financeira para jovens adultos
+Implementado por meio de situações práticas envolvendo análise de saldo, gastos mensais e decisões de consumo. O aprendizado ocorre pela experiência e pelo feedback das escolhas.
+
+Requisito 2 – Permitir escolhas envolvendo conceitos de débito e crédito
+A mecânica de aprovação ou reprovação de compras permite que o jogador avalie se a decisão compromete negativamente a situação financeira do cliente.
+
+Requisito 3 – Implementar planejamento de gastos
+Os clientes apresentam saldo e gastos mensais fixos, exigindo que o jogador considere o comprometimento da renda antes de aprovar uma compra.
+
+Requisito 4 – Criar mecânica de diálogo com personagens
+Foi estruturado um sistema básico de diálogo, no qual cada cliente apresenta seu contexto antes da decisão.
+
+Requisito 5 – Organizar fila de personagens para consultoria financeira
+A estrutura de atendimento sequencial foi implementada, permitindo que clientes apareçam em ordem para análise.
+
+Requisito 6 – Implementar o personagem principal como consultor financeiro
+O jogador assume explicitamente o papel de consultor, sendo responsável pelas decisões e suas consequências.
+
+Requisito 7 – Implementar fases do jogo por meio de um contador de dias
+Foi estruturado o conceito de ciclos diários, com encerramento de dia e análise de desempenho.
+
+Requisito 9 – Utilizar o VSCode como IDE
+O desenvolvimento da primeira versão foi realizado utilizando o Visual Studio Code como ambiente principal de programação.
+
+
+2.2 Requisitos parcialmente implementados ou planejados
+
+Requisito 8 – Disponibilizar ferramenta simples de simulação de juros
+Ainda não implementado nesta versão. Está previsto para as próximas iterações, como ferramenta auxiliar de análise.
+
+Requisito 11 – Implementar sistema de customização do personagem principal
+Ainda não implementado. A personalização será integrada em versões futuras como elemento de progressão e engajamento.
+
+3. Estrutura da Jogabilidade na Primeira Versão
+
+O fluxo principal da versão inicial funciona da seguinte forma:
+
+Início do dia de trabalho;
+
+Atendimento sequencial de clientes;
+
+Exibição de dados financeiros (saldo e gastos mensais);
+
+Análise da proposta de compra;
+
+Decisão do jogador (aprovar ou reprovar);
+
+Feedback imediato;
+
+Encerramento do dia com resumo de desempenho.
+
+Essa estrutura estabelece a base mecânica do jogo e permite expansão futura.
+
+4. Dificuldades Encontradas
+
+Durante o desenvolvimento da primeira versão, foram identificadas as seguintes dificuldades:
+
+Definição de critérios objetivos para validar decisões;
+
+Balanceamento entre realismo financeiro e simplicidade de jogabilidade;
+
+Organização visual clara das informações financeiras;
+
+Transformação de conceitos abstratos (como comprometimento de renda) em decisões binárias.
+
+5. Próximos Passos
+
+Para as próximas versões, pretende-se:
+
+Implementar a ferramenta de simulação de juros (Requisito 8);
+
+Adicionar sistema de customização do personagem (Requisito 11);
+
+Desenvolver sistema de consequências acumulativas;
+
+Expandir a variedade de perfis financeiros dos clientes;
+
+Refinar o sistema de bonificação.
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
 *Descreva e ilustre aqui o desenvolvimento da versão básica do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
