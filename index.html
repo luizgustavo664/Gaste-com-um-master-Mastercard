@@ -58,7 +58,7 @@
             document.getElementById("game").style.display = "block";
         }
 
-        // ===== CONFIGURAÇÃO DO PHASER =====
+        //  configs do phaser 
         var config = {
             type: Phaser.AUTO,
             width: window.innerWidth,
@@ -73,12 +73,12 @@
         // Cria o jogo
         var game = new Phaser.Game(config);
 
-        // ===== PRELOAD =====
+        //  aqui ele carrega segunda imagem na tela 
         function preload() {
             this.load.image("dev", "Assets/Fundo_2a_tela.png");
         }
 
-        // ===== CREATE =====
+        // aqui ele adiciona a imagem e uma zona para clicar
         function create() {
 
             this.add.image(
