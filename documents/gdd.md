@@ -85,9 +85,6 @@ Rafael Morgado Ferreira
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
-*Posicione aqui a lista de requisitos levantados para o projeto, sejam pedidos do parceiro ou invenções do grupo. Descreva-os de forma objetiva, de modo que seja possível entender claramente como implementá-los tecnicamente.*
-
-*ATUALIZE ESTA SEÇÃO SEMPRE QUE ALGUM REQUISITO MUDAR EM SEU PROJETO*
 
 \# | Requisitos  
 --- | ---
@@ -99,9 +96,8 @@ Rafael Morgado Ferreira
 6 | Implementar o personagem principal como consultor financeiro.
 7 | Implementar fases do jogo por meio de um contador de dias.
 8 | Disponibilizar uma ferramenta simples de simulação de juros.
-9 | Utilizar o VScode como IDE.
-10| Desenvolver mecânica de bonificação ao usuário.
-11|Implementar sistema de customização para o personagem principal.
+9| Desenvolver mecânica de bonificação ao usuário.
+10|Implementar sistema de customização para o personagem principal.
 
 
 
