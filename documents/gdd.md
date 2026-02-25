@@ -9,7 +9,7 @@
 
 #### Nomes dos integrantes do grupo
 
-Arthur Dantas Pereira Loyola teste 1
+Arthur Dantas Pereira Loyola 
 <br>
 Bento Rodrigues Tenório
 <br>
