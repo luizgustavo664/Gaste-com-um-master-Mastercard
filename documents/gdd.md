@@ -65,7 +65,10 @@ Rafael Morgado Ferreira
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
-*Posicione aqui a Missão, Visão e Valores do seu projeto.*
+Missão:
+
+Promover educação financeira de forma prática e acessível por meio de uma experiência digital gamificada, incentivando os jogadores a aprender a organizar seus gastos, tomar decisões conscientes e melhorar sua saúde financeira enquanto se divertem.
+
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
