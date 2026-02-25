@@ -9,7 +9,7 @@
 
 #### Nomes dos integrantes do grupo
 
-Arthur Dantas Pereira Loyola <!-- Amoeba -->
+Arthur Dantas Pereira Loyola 
 <br>
 Bento Rodrigues Tenório
 <br>
