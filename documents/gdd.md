@@ -73,6 +73,10 @@ Visão:
 
 Tornar-se uma ferramenta digital de referência no ensino de educação financeira para jovens e iniciantes, utilizando a gamificação como meio de promover aprendizado significativo e mudança de comportamento financeiro.
 
+Valores:
+
+O projeto baseia-se na inclusão e acessibilidade, tentando promover responsabilidade financeira e tomada de decisões conscientes, estimulando o aprendizado por meio da experiência prática. Além disso, valoriza o desenvolvimento contínuo, buscando a melhoria constante do jogo e da experiência do usuário.
+
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
