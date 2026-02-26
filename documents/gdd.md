@@ -118,36 +118,29 @@ O projeto baseia-se na inclusão e acessibilidade, tentando promover responsabil
 *Posicione aqui uma descrição justificada do público-alvo do jogo, em termos demográficos e de preferências/gostos pessoais.*
 
 # <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)
-
 ## 2.1. Objetivos do Jogo (sprint 2)
 
-*Descreva o que o jogador deve cumprir para avançar ou concluir o jogo*
+*O objetivo geral do jogo é educar financeiramente o jogador por meio de situações simuladas de decisão de compra, ensinando de forma interativa e lúdica como administrar seu dinheiro,escolher a forma de pagamento mais adequada e compreender suas vantagens e desvantagens.*
 
 ## 2.2. Características do Jogo (sprint 2)
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
 
-*simulação, RPG, corrida, estratégia, esportes, ação, aventura etc.*  
+*Simulação, point and click, educacional e deskjob.*
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
 
-*quanto ao dispositivo: desktop, smartphones, tablets, TV etc.*
-
-*quanto ao sistema: navegadores compatíveis*
+*Mobile,para android e apple.*
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
-*1 jogador, 2 jogadores versus, 2 jogadores cooperação, multiplayer etc.*
+*Um jogador.*
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 
-*Liste e descreva títulos semelhantes e jogos que inspiram e são usados como referência do projeto*
+*Papers Please - Jogador controla um agente de fronteira que analisa documentos para decidir a entrada de uma pessoa no país. Nos inspiramos na mecânica de análise de documentos para criar a mecânica principal do nosso jogo.
+Quarantine Zone - Segurança de uma base de quarentena durante um apocalipse zumbi que verifica uma fila de pessoas que querem entrar na base. Seguimos a mesma ideia de uma fila de personagens que esperam por uma análise, mas no nosso caso será uma análise para uma possível compra.*
 
-### 2.2.5. Tempo estimado de jogo (sprint 5)
-
-*Ex. O jogo pode ser concluído em 3 horas passando por todas as fases.*
-
-*Ex. cada partida dura até 15 minutos*
 
 # <a name="c3"></a>3. Game Design (sprints 2 e 3)
 
