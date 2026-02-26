@@ -117,7 +117,7 @@ O projeto baseia-se na inclusão e acessibilidade, tentando promover responsabil
 
 *Posicione aqui uma descrição justificada do público-alvo do jogo, em termos demográficos e de preferências/gostos pessoais.*
 
-# <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)
+# <a name="c2"></a>2. Visão Geral do Jogo (sprint 2) <!-- Seção 2 artefato 3 revisado por Dominique -->
 ## 2.1. Objetivos do Jogo (sprint 2)
 
 *O objetivo geral do jogo é educar financeiramente o jogador por meio de situações simuladas de decisão de compra, ensinando de forma interativa e lúdica como administrar seu dinheiro,escolher a forma de pagamento mais adequada e compreender suas vantagens e desvantagens.*
