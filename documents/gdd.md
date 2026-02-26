@@ -222,11 +222,13 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 ### 3.3.4. Concept Art (sprint 2)
 
-*Inclua imagens de Concept Art do jogo que ainda não foram demonstradas em outras seções deste documento. Para cada imagem, coloque legendas, como no exemplo abaixo.*
+<img src="assets/tela-dados-exemplo.png">
 
-<img src="../assets/concept1.jpg">
+Concept da tela de dados bancários do cliente e sua proposta de compra.
 
-Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
+<img src="assets/tela-mecanica.jpeg">
+
+Concept da tela principal de jogo, em que o jogador se localiza atrás de sua mesa para atender os clientes.
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
