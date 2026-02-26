@@ -193,10 +193,9 @@ Quarantine Zone - Segurança de uma base de quarentena durante um apocalipse zum
 ## 3.2. Personagens (sprints 2 e 3)
 
 ### 3.2.1. Controláveis
+O único personagem que o jogador controla ao longo da experiência toda é o proprio consultor, cujo o nome é indefinido e irrelevante, pois o objetivo do nosso jogo é ensinar sobre educação financeira através de casos de outros personagens. Entretanto, temos expectativas de adicionar uma aparência ao nosso personagem futuramente, e essa é a aparência dele até agora:<br>
 
-*Descreva os personagens controláveis pelo jogador. Mencione nome, objetivos, características, habilidades, diferenciais etc. Utilize figuras (character art, sprite sheets etc.) para ilustrá-los. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
 
-*Caso não existam personagens (ex. jogo Tetris), mencione os motivos de não existirem e como o jogador pode interpretar tal fato.*
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
