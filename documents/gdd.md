@@ -216,12 +216,15 @@ O grande impacto que queremos causar com esses personagens é gerar um forte sen
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
-O jogador ficara sempre no mesmo ambiente, sentado na mesa de trabalho, enquanto os NPCS vão sendo substituidos quando o jogador ja respondeu suas necessidades.<br>
+Ambiente Geral: O jogo ocorre inteiramente dentro de um escritório, mais especificamente na mesa de trabalho do consultor. O jogador permanece sentado durante toda a experiência enquanto os NPCs aparecem e são substituídos conforme suas necessidades são atendidas.<br>
 
-Futuramente desenvolveremos novos ambientes, como novos escritórios, deixando o jogo mais exploravel.<br>
+Estrutura do Espaço: Todo o sistema de interação acontece nos elementos da mesa, fichas de clientes, opções de diálogo e celular de suporte, que funcionam como ferramentas principais de tomada de decisão.<br>
 
-O jogo não possui mapas justamente pela questão de ser um lugar fixo.
+Mapas: O jogo não possui mapas exploráveis, pois a proposta é manter a experiência em um ambiente fixo e estático, focado apenas na análise e nas escolhas do jogador.<br>
 
+Sistema de Fases: O jogo é dividido em dias de trabalho. Cada fase representa um turno completo e termina quando o jogador finaliza todos os atendimentos e recebe um relatório de desempenho com suas recompensas.<br>
+
+Progressão de Ambiente (Futuro): Está planejada a adição de novos escritórios e variações visuais do ambiente para aumentar a sensação de progressão, melhorar a imersão e enriquecer a experiência geral do jogador.
 
 
 
