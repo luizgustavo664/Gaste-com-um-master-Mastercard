@@ -463,6 +463,8 @@ Durante o desenvolvimento da versão básica do jogo, foi realizada uma reorgani
 Em termos de jogo, a versão básica já apresenta um menu funcional com animações simples e música de fundo, além da cena principal onde ocorre o atendimento ao cliente. O jogador insere o cartão para visualizar dados bancários, interage com um sistema de diálogo animado com áudio e deve decidir entre aprovar ou negar a solicitação apresentada. A mecânica de lupa e o sistema de feedback visual também já estão implementados, estabelecendo o ciclo principal de gameplay.
 As principais dificuldades envolveram a organização do fluxo entre múltiplas cenas e a integração entre áudio, animações e interações de arraste. Como próximos passos, pretende-se expandir o sistema de consequências, implementar uma tela de progresso do jogador e aprimorar os aspectos visuais e sonoros.
 
+<img src="../assets/imagenssecao4.2/menuPrincipal4.2.png">
+<img src="../assets/imagenssecao4.2/maquinhaDadosEscolha.png">
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
