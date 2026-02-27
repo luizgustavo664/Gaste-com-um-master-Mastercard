@@ -203,7 +203,17 @@ O primeiro será uma espécie de “tutorial para consultores”, explicando bre
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-*\<opcional\> Se existirem coadjuvantes ou vilões, aqui é o local para descrevê-los e ilustrá-los. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes. Caso não existam NPCs, remova esta seção.*
+### 3.2.2 Non-Playable Characters (NPCs)
+
+| NPC | Perfil / Conceito | Diálogo | Salário | Saldo | Item Desejado | Valor | Classe Financeira | Mecânica Ensinada | Diferencial de Gameplay | Sprite |
+|-----|--------------------|---------|---------|-------|----------------|-------|-------------------|-------------------|--------------------------|---------------|
+| Carlos | Consumidor doméstico com renda limitada | "Consultor, me ajude! Comprei uma geladeira nova e preciso saber como parcelar ela, pois no momento não tenho fundos suficientes para pagar agora." | 2500 | 300 | Geladeira Electrolux | 2300 | Baixa renda com compra essencial | Parcelamento e juros | Ensina a controlar parcelas e juros | <img src="assets/personagemDeficiente"> |
+| Marcos | Consumidor indeciso pós-compra | "Socorro! Fiz o investimento em um fogão novo e não sei se foi uma boa decisão…" | 3000 | 400 | Fogão 4 Bocas | 500 | Renda média com dúvida financeira | Avaliação de decisão | Ensina a julgar compras já feitas |<img src="assets/personagemCego"> |
+| Jéssica | Mãe responsável com orçamento apertado | "Preciso de ajuda… meus filhos precisam de material escolar e roupas, mas o dinheiro nunca parece suficiente." | 2500 | 600 | Material e roupas | 750 | Renda limitada familiar | Prioridades financeiras | Ensina análise de necessidade vs orçamento | <img src="assets/personagemRuiva"> |
+| Julia | Profissional estável planejando futuro | "Quero comprar um apartamento, mas tenho medo de me apertar todo mês." | 6000 | 25000 | Apartamento | 300000 | Classe média planejadora | Planejamento longo prazo | Ensina financiamento e comprometimento de renda | <img src="assets/personagemMulher"> |
+| Roberto | Estagiário iniciante | "Preciso de um tênis novo… mas a grana é curta." | 1500 | 500 | Tênis | 400 | Baixa renda iniciante | Consumo consciente | Ensina custo-benefício e prioridade | <img src="assets/personagemMexicano"> |
+| Mariana | Consumidora prática e impulsiva | "Quero um smartwatch… mas teria que parcelar. Vale a pena?" | 2800 | 350 | Smartwatch | 1500 | Classe média consumidora | Crédito vs poupança | Ensina riscos do parcelamento | <img src="assets/personagemAndrogena"> |
+| Dante | Artista freelancer | "Minha banda conseguiu show… mas preciso de um amplificador e posso ficar sem dinheiro." | 1800 (variável) | 700 | Amplificador | 650 | Renda variável | Investimento vs gasto | Ensina reserva financeira e capital de giro | <img src="assets/personagemEmo">|
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
