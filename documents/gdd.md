@@ -54,13 +54,15 @@ Rafael Morgado Ferreira
 ### 1.1.1. Contexto da indústria (sprint 2)
 
 O setor de pagamentos e serviços financeiros digitais, tanto no Brasil quanto internacionalmente, inclui grandes players como Mastercard, Visa e Paypal (IE UNIVERSITY, 2026), além de empresas nacionais e fintechs como Cielo, Nubank e Mercado Pago (DISTRITO, 2026). A indústria atua principalmente no modelo B2B2C (Business-to-Business-to-Consumer), onde as bandeiras conectam bancos, lojas e consumidores para que os pagamentos aconteçam, e geram receita cobrando taxas por transação e oferecendo serviços como segurança e análise de dados (ADOBE, 2025). Com o crescimento dos pagamentos digitais, a digitalização do crédito, o avanço do Embedded Finance e o uso de IA para prevenção de fraudes (DOCK, 2025), o mercado torna-se cada vez mais competitivo, inovador e promissor para a inclusão financeira e o fortalecimento das práticas de sustentabilidade e métricas ESG. 
+
 DISTRITO. Maiores fintechs do mercado brasileiro. Disponível em: https://www.distrito.me/blog/maiores-fintechs-do-mercado-brasileiro. Acesso em: 23 fev. 2026.
 IE UNIVERSITY. Top fintech companies. Disponível em: https://www.ie.edu/uncover-ie/top-fintech-companies-master-in-financial-technology/. Acesso em: 23 fev. 2026.
 ADOBE. What is B2B2C ecommerce? Disponível em: https://business.adobe.com/blog/basics/what-is-b2b2c-ecommerce. Acesso em: 23 fev. 2026.
 DOCK. Tendências 2026 no setor financeiro. Disponível em: https://dock.tech/fluid/blog/financeiro/tendencias-2026/. Acesso em: 23 fev. 2026.
 <!-- revisado por Luca-->
 
-#### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2) <!-- Seção 1.1.1.1 artefato 4 revisado por Dominique -->
+#### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2) 
+<!-- Seção 1.1.1.1 artefato 4 revisado por Dominique -->
 
 Ameaça de Novos Entrantes:
 A ameaça de novos entrantes no setor em que o jogo da Mastercard está inserido pode ser considerada baixa. Criar uma empresa que concorra diretamente com a Mastercard exige alto investimento em tecnologia, segurança cibernética e infraestrutura global de processamento de pagamentos (DOCK, 2024). 
@@ -96,13 +98,43 @@ REVENUE MEMO. Payment processing industry statistics. Disponível em: https://ww
 QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https://quartr.com/insights/company-research/visa-and-mastercard-the-global-payment-duopoly. Acesso em: 24 fev. 2026.
 PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results (LinkedIn). Disponível em: https://www.linkedin.com/pulse/analysis-comparison-visa-mastercards-latest-results-fiscal-pavic--dzsee. Acesso em: 24 fev. 2026.
 
-### 1.1.2. Análise SWOT (sprint 2)
+### 1.1.2. Análise SWOT (sprint 2) 
 
 <img src="assets/swot.png">
+Forças
+Tema educativo relevante: Esta é uma força pois o tema é real e impacta a qualidade de vida de diversas pessoas, aumentando assim o valor do jogo.
+Mecânica simples e acessível: É uma vantagem pois facilita o aprendizado para qualquer jogador.
+Plataforma mobile acessível: Este é um ponto forte, pois o jogo tem um maior alcance de muitos jogadores.
+Orientação de uma marca global consolidada e reconhecida: A orientação da Mastercard é positiva pois concede uma maior credibilidade ao jogo.
+Público-alvo bem definido: Com isso, o jogo pode alcançar seu público-alvo desejo de uma forma mais eficaz.
+Fraquezas
+Número baixo de níveis: É um problema pois reduz o tempo de jogo.
+Ciclo de jogo repetitivo: Este é um ponto fraco, pois reduz a motivação dos jogadores.
+Tempo de produção limitado: É uma fraqueza pois pode afetar a qualidade do jogo.
+Conteúdo inicial reduzido: Ponto fraco pois reduz a variedade de experiências que os jogadores podem ter.
+Experiência limitada da equipe: Falha pois pode causar desafios técnicos no jogo.
+Limitações de recursos: É problemático pois podem dificultar melhorias e expansões do jogo.
+Oportunidades
+Crescimento da educação financeira: Esta é uma oportunidade, pois cria mais demanda pelo jogo, que é uma ferramenta educacional.
+Possibilidade de uso em escolas: Isso se torna positivo pois abre mais possibilidades para o jogo de uma forma educativa.
+Expansão futura do jogo: Vantagem pois o jogo pode ser expandido no futuro.
+Mercado mobile em expansão: Com um maior público, abre mais possibilidades para o jogo.
+Ameaças
+Concorrência no mercado de jogos de plataforma mobile: Esta é uma ameaça, pois o jogo pode ser substituído por outro.
+Baixo interesse em jogos educativos: Ameaçador pois algumas pessoas podem preferir jogar por diversão.
+Baixo nível de engajamento dos jogadores ao longo do tempo: Se torna um problema pois os jogadores só jogam por um curto período de tempo e não voltariam mais a jogá-lo.
 
 A Mastercard possui diversas vantagens competitivas, como marca global consolidada, forte presença no Brasil e expertise tecnológica (NUBANK, 2024), relevantes para a análise e as escolhas do projeto Spend Like a Master (SWOOTEMPLATE, 2025). Contudo, no ambiente interno, apresenta limitações como a dependência de seus bancos parceiros e a ausência de um relacionamento direto com o consumidor final (ADOBE, 2025). No ambiente externo, por sua vez, o mercado apresenta oportunidades significativas como o baixo nível de educação financeira no país (BRASIL, 2024), o uso da gamificação e as iniciativas ESG. Por outro lado, ameaças incluem a ascensão das fintechs educacionais (BRASIL, 2024) a regulamentação e a popularização do PIX, que pode reduzir o uso de cartões (REUTERS, 2024).
+SWOTTEMPLATE. Mastercard competitors. Disponível em: https://swottemplate.com/blogs/competitors/mastercard-competitors. Acesso em: 23 fev. 2026.
+ADOBE. What is B2B2C ecommerce? Disponível em: https://business.adobe.com/blog/basics/what-is-b2b2c-ecommerce. Acesso em: 23 fev. 2026.
+NUBANK. Nubank and Mastercard exclusive study reveals path to advancing beyond access toward financial health. Disponível em: https://international.nubank.com.br/company/nubank-and-mastercard-exclusive-study-reveals-path-to-advancing-beyond-access-toward-financial-health/. Acesso em: 23 fev. 2026.
+BRASIL. Tecnologia e finanças digitais: uma revolução em movimento. Disponível em: https://www.gov.br/investidor/pt-br/penso-logo-invisto/tecnologia-e-financas-digitais-uma-revolucao-em-movimento. Acesso em: 23 fev. 2026.
+REUTERS. Brazil’s Pix payments are killing cash. Are credit cards next? Disponível em: https://www.reuters.com/business/finance/brazils-pix-payments-are-killing-cash-are-credit-cards-next-2024-04-02/. Acesso em: 23 fev. 2026.
 
-### 1.1.3. Missão / Visão / Valores (sprint 2) <!-- Seção 1.1.3 artefato 4 revisado por Dominique -->
+
+
+### 1.1.3. Missão / Visão / Valores (sprint 2) 
+<!-- Seção 1.1.3 artefato 4 revisado por Dominique -->
 
 Missão:
 
@@ -150,14 +182,13 @@ O projeto baseia-se na inclusão e acessibilidade, tentando promover responsabil
 10|Implementar sistema de customização para o personagem principal.
 
 
-
-
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
 O público-alvo de Spend Like a Master é formado principalmente por jovens entre 18 e 25 anos e microempreendedores que estão dando os primeiros passos na organização da própria vida financeira. São pessoas que começaram a receber sua própria renda, usar cartão de crédito, parcelar compras e tomar decisões financeiras por conta própria, muitas vezes aprendendo na prática, e errando no processo. Esse público já vive conectado, está acostumado com jogos mobile e prefere experiências dinâmicas, interativas e com retorno imediato sobre suas escolhas. Ao mesmo tempo, enfrenta desafios reais, como impulsividade no consumo, dificuldade em planejar gastos e pouco entendimento sobre como os juros realmente funcionam.
 Para tornar a experiência mais próxima da realidade, o jogo apresenta diferentes tipos de personagens, cada um com sua própria bagagem financeira, perfil de consumo e contexto de vida, como o jovem endividado, o consumidor impulsivo, o empreendedor iniciante ou o cliente mais conservador. Essa diversidade permite que os usuários se identifiquem com as situações apresentadas, observem como cada personagem age diante de desafios financeiros e reflitam sobre as consequências dessas escolhas. Dessa forma, o jogo se torna não apenas uma simulação, mas um espaço seguro de aprendizado, incentivando decisões mais conscientes e responsáveis no uso do crédito e na gestão do dinheiro.
 
-# <a name="c2"></a>2. Visão Geral do Jogo (sprint 2) <!-- Seção 2 artefato 3 revisado por Dominique -->
+# <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)    
+<!-- Seção 2 artefato 3 revisado por Dominique -->
 ## 2.1. Objetivos do Jogo (sprint 2)
 
 *O objetivo geral do jogo é educar financeiramente o jogador por meio de situações simuladas de decisão de compra, ensinando de forma interativa e lúdica como administrar seu dinheiro,escolher a forma de pagamento mais adequada e compreender suas vantagens e desvantagens.*
