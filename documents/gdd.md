@@ -529,11 +529,11 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 <img src="../assets/imagenssecao4.2/organizacaoCodigo.png" width="50%">
 (Organização da estrutura do game)
 <img src="../assets/imagenssecao4.2/hoverAnimacao.png" width="50%">
-(Animação de Hover)
+(Animação de Hover) <!-- Revisado por Bento -->
 <img src="../assets/imagenssecao4.2/Mecanica.png" width="50%">
-(Estrutura base do cenário)
+(Estrutura base do cenário) <!-- Revisado por Bento -->
 <img src="../assets/imagenssecao4.2/maquinhaDadosEscolha.png" width="50%">
-(Ramificação de decisões, dois botões, um para sim outro para não e aplicação de diálogo)
+(Ramificação de decisões, dois botões, um para sim outro para não e aplicação de diálogo) <!-- Revisado por Bento -->
 <Img src="../assets/imagenssecao4.2/codigomaquininha.png" width="50%">
 (O código responsável pela função da maquininha)
 
