@@ -534,7 +534,8 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 (Estrutura base do cenário)
 <img src="../assets/imagenssecao4.2/maquinhaDadosEscolha.png" width="50%">
 (Ramificação de decisões, dois botões, um para sim outro para não e aplicação de diálogo)
-
+<Img src="../assets/imagenssecao4.2/codigoMaquininha.png">
+(O código responsável pela função da maquininha)
 
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
