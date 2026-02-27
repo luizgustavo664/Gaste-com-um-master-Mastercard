@@ -264,13 +264,13 @@ O tempo do jogo é relativo a cada pessoa. Assim que o jogador finalizar todos o
 
 
 
-### 3.3.4. Concept Art (sprint 2)
+### 3.3.4. Concept Art (sprint 2)  <!-- Revisado por Luiz Gustavo-->
 
 <img src="assets/tela-dados-exemplo.png">
 
 Concept da tela de dados bancários do cliente e sua proposta de compra.
 
-<img src="assets/tela-mecanica.jpeg">
+<img src="assets/tela-mecanica.jpeg">      
 
 Concept da tela principal de jogo, em que o jogador se localiza atrás de sua mesa para atender os clientes.
 
