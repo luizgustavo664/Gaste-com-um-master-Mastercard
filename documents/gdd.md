@@ -552,7 +552,7 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 # <a name="c5"></a>5. Testes
 
 ## 5.1. Casos de Teste (sprints 2 a 4)
-<<!--5.1 revisado por Rafael M-->>
+<!--5.1 revisado por Rafael M-->
 
 Casos de teste são descrições organizadas de situações usadas para verificar se um sistema está funcionando corretamente. Eles definem uma condição inicial, uma ação que deve ser realizada e o resultado esperado, garantindo que cada funcionalidade cumpra o que foi planejado e ajudando a identificar possíveis erros antes de ter lançado a versão final do jogo
 
