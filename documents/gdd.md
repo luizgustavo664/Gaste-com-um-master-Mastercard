@@ -60,7 +60,7 @@ ADOBE. What is B2B2C ecommerce? Disponível em: https://business.adobe.com/blog/
 DOCK. Tendências 2026 no setor financeiro. Disponível em: https://dock.tech/fluid/blog/financeiro/tendencias-2026/. Acesso em: 23 fev. 2026.
 <!-- revisado por Luca-->
 
-#### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
+#### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2) <!-- Seção 1.1.1.1 artefato 4 revisado por Dominique -->
 
 Ameaça de Novos Entrantes:
 A ameaça de novos entrantes no setor em que o jogo da Mastercard está inserido pode ser considerada baixa. Criar uma empresa que concorra diretamente com a Mastercard exige alto investimento em tecnologia, segurança cibernética e infraestrutura global de processamento de pagamentos (DOCK, 2024). 
