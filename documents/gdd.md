@@ -464,7 +464,12 @@ Em termos de jogo, a versão básica já apresenta um menu funcional com animaç
 As principais dificuldades envolveram a organização do fluxo entre múltiplas cenas e a integração entre áudio, animações e interações de arraste. Como próximos passos, pretende-se expandir o sistema de consequências, implementar uma tela de progresso do jogador e aprimorar os aspectos visuais e sonoros.
 
 <img src="../assets/imagenssecao4.2/menuPrincipal4.2.png">
+(Imagem do menu, com hover interativo sobre os botões)
 <img src="../assets/imagenssecao4.2/maquinhaDadosEscolha.png">
+(Opção de escolha do jogador)
+<img src="../assets/imagenssecao4.2/popUpFeedBack.png">
+(PopUp de feedback imediato e aprendizado intuitivo)
+
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
