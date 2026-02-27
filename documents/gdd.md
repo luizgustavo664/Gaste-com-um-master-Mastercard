@@ -101,6 +101,7 @@ PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results (Linke
 ### 1.1.2. Análise SWOT (sprint 2) 
 
 <img src="assets/swot.png">
+
 Forças
 
 Tema educativo relevante: Esta é uma força pois o tema é real e impacta a qualidade de vida de diversas pessoas, aumentando assim o valor do jogo.
@@ -108,6 +109,7 @@ Mecânica simples e acessível: É uma vantagem pois facilita o aprendizado para
 Plataforma mobile acessível: Este é um ponto forte, pois o jogo tem um maior alcance de muitos jogadores.
 Orientação de uma marca global consolidada e reconhecida: A orientação da Mastercard é positiva pois concede uma maior credibilidade ao jogo.
 Público-alvo bem definido: Com isso, o jogo pode alcançar seu público-alvo desejo de uma forma mais eficaz.
+
 Fraquezas
 
 Número baixo de níveis: É um problema pois reduz o tempo de jogo.
@@ -116,12 +118,14 @@ Tempo de produção limitado: É uma fraqueza pois pode afetar a qualidade do jo
 Conteúdo inicial reduzido: Ponto fraco pois reduz a variedade de experiências que os jogadores podem ter.
 Experiência limitada da equipe: Falha pois pode causar desafios técnicos no jogo.
 Limitações de recursos: É problemático pois podem dificultar melhorias e expansões do jogo.
+
 Oportunidades
 
 Crescimento da educação financeira: Esta é uma oportunidade, pois cria mais demanda pelo jogo, que é uma ferramenta educacional.
 Possibilidade de uso em escolas: Isso se torna positivo pois abre mais possibilidades para o jogo de uma forma educativa.
 Expansão futura do jogo: Vantagem pois o jogo pode ser expandido no futuro.
 Mercado mobile em expansão: Com um maior público, abre mais possibilidades para o jogo.
+
 Ameaças
 
 Concorrência no mercado de jogos de plataforma mobile: Esta é uma ameaça, pois o jogo pode ser substituído por outro.
