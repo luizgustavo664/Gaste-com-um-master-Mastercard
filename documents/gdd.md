@@ -102,7 +102,7 @@ PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results (Linke
 
 A Mastercard possui diversas vantagens competitivas, como marca global consolidada, forte presença no Brasil e expertise tecnológica (NUBANK, 2024), relevantes para a análise e as escolhas do projeto Spend Like a Master (SWOOTEMPLATE, 2025). Contudo, no ambiente interno, apresenta limitações como a dependência de seus bancos parceiros e a ausência de um relacionamento direto com o consumidor final (ADOBE, 2025). No ambiente externo, por sua vez, o mercado apresenta oportunidades significativas como o baixo nível de educação financeira no país (BRASIL, 2024), o uso da gamificação e as iniciativas ESG. Por outro lado, ameaças incluem a ascensão das fintechs educacionais (BRASIL, 2024) a regulamentação e a popularização do PIX, que pode reduzir o uso de cartões (REUTERS, 2024).
 
-### 1.1.3. Missão / Visão / Valores (sprint 2)
+### 1.1.3. Missão / Visão / Valores (sprint 2) <!-- Seção 1.1.3 artefato 4 revisado por Dominique -->
 
 Missão:
 
