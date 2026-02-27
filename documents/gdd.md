@@ -274,6 +274,9 @@ Concept da tela de dados bancários do cliente e sua proposta de compra.
 
 Concept da tela principal de jogo, em que o jogador se localiza atrás de sua mesa para atender os clientes.
 
+<img src="assets/imagenssecao3/conceptDados.png">
+
+Concept da tela de dados tanto do cliente quanto da proposta debatida.
 ### 3.3.5. Trilha sonora (sprint 4)
 
 *Descreva a trilha sonora do jogo, indicando quais músicas serão utilizadas no mundo e nas fases. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
