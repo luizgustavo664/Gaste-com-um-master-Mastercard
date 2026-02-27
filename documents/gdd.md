@@ -312,7 +312,7 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 2 | robô voador | <img src="../assets/inimigo1.PNG"> | a partir da fase 2 | ataca o personagem vindo pelo ar, fazendo movimento em 'V' quando se aproxima | se encostar, o personagem perde 3 pontos de vida | som de hélice
 3 | ... 
 
-## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
+## 3.5. Gameflow (Diagrama de cenas) (sprint 2) 
 
 *Posicione aqui seu "storyboard de programação" - o diagrama de cenas do jogo. Indique, por exemplo, como o jogo começa, quais opções o jogador tem, como ele avança nas fases, quais as condições de 'game over', como o jogo reinicia. Seu diagrama deve representar as classes, atributos e métodos usados no jogo.*
 
@@ -460,7 +460,7 @@ Desenvolver sistema de consequências acumulativas;
 Expandir a variedade de perfis financeiros dos clientes;
 
 Refinar o sistema de bonificação.
-## 4.2. Desenvolvimento básico do jogo (sprint 2)
+## 4.2. Desenvolvimento básico do jogo (sprint 2) <!-- Revisado por Luiz Gustavo-->
 
 Durante o desenvolvimento da versão básica do jogo, foi realizada uma reorganização estrutural do código, com divisão em pastas para separar cenas, classes auxiliares e assets. Também foi implementado um arquivo Boot.js para centralizar o carregamento de recursos e criada uma classe reutilizável para a mecânica de arraste, reduzindo repetição de código e facilitando a manutenção.
 Em termos de jogo, a versão básica já apresenta um menu funcional com animações simples e música de fundo, além da cena principal onde ocorre o atendimento ao cliente. O jogador insere o cartão para visualizar dados bancários, interage com um sistema de diálogo animado com áudio e deve decidir entre aprovar ou negar a solicitação apresentada. A mecânica de lupa e o sistema de feedback visual também já estão implementados, estabelecendo o ciclo principal de gameplay.
