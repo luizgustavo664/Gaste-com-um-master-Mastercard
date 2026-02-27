@@ -471,9 +471,19 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 (PopUp de feedback imediato e aprendizado intuitivo)
 <img src="../assets/imagenssecao4.2/MecânicaLupa.png" width="50%">
 (Interface com a mecânica de lupa, ao selecionar a lupa, aparece um círculo indicando onde há o erro)
+
 <img src="../assets/imagenssecao4.2/proximoDia.png" width="50%">
 (Fala de gratidão do cliente e ícone para encerrar o dia)
-
+<img src="../assets/imagenssecao4.2/boot.png" width="50%">
+(Aquivo Boot.Js -classe para preload de assets)
+<img src="../assets/imagenssecao4.2/organizacaoCodigo.png" width="50%">
+(Organização da estrutura do game)
+<img src="../assets/imagenssecao4.2/hoverAnimacao.png" width="50%">
+(Animação de Hover)
+<img src="../assets/imagenssecao4.2/Mecanica.png" width="50%">
+(Estrutura base do cenário)
+<img src="../assets/imagenssecao4.2/maquinhaDadosEscolha.png" width="50%">
+(Ramificação de decisões, dois botões, um para sim outro para não e aplicação de diálogo)
 
 
 
