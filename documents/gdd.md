@@ -357,7 +357,7 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 
 
 
-<img src="assets/diagramaDeCenas.jpeg">   <!-- Revisado por Luiz Gustavo-->
+<img src="assets/diagramaDeCenas.jpeg">   <!-- Revisado por Luiz Gustavo e Arthur -->
 *O Diagrama explicando e detalhando oque foi implementado nessa sprint.
 
 <img src="assets/diagramaDeCenas2.jpeg">
