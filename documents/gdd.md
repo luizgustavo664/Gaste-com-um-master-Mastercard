@@ -535,7 +535,7 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 <img src="../assets/imagenssecao4.2/maquinhaDadosEscolha.png" width="50%"> (Ramificação de decisões, dois botões, um para sim outro para não e aplicação de diálogo)
  <!-- Revisado por Bento -->
 
-<Img src="../assets/imagenssecao4.2/codigomaquininha.png" width="50%"> <!-- Revisado por Rafael Rivieri>
+<Img src="../assets/imagenssecao4.2/codigomaquininha.png" width="50%"> <!-- Revisado por Rafael Rivieri -->
 (O código responsável pela função da maquininha)
 
 
