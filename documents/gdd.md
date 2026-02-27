@@ -316,11 +316,11 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 
 
 
-<img src="assets/diagramaDeCenas.jpeg">  
-*A primeira imagem é mais especifica
+<img src="assets/diagramaDeCenas.jpeg">   <!-- Revisado por Luiz Gustavo-->
+*O Diagrama explicando e detalhando oque foi implementado nessa sprint.
 
 <img src="assets/diagramaDeCenas2.jpeg">
-*A segunda imagem é mais geral
+* ##EXTRA Wireframe mostrando o fluxo de decisões do jogador no jogo.
 
 ## 3.6. Regras do jogo (sprint 3)
 
