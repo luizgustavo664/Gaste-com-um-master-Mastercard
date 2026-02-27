@@ -553,9 +553,8 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 
 ## 5.1. Casos de Teste (sprints 2 a 4)
 
-*Descreva nesta seção os casos de teste comuns que podem ser executados a qualquer momento para testar o funcionamento e integração das partes do jogo. Utilize tabelas para facilitar a organização.*
+Casos de teste são descrições organizadas de situações usadas para verificar se um sistema está funcionando corretamente. Eles definem uma condição inicial, uma ação que deve ser realizada e o resultado esperado, garantindo que cada funcionalidade cumpra o que foi planejado e ajudando a identificar possíveis erros antes de ter lançado a versão final do jogo
 
-*Exemplo de tabela*
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
 1 | posicionar o jogo na tela de abertura | Testar botão (configurações) da tela de início | Jogo deve transicionar para a tela “em desenvolvimento”
