@@ -186,15 +186,19 @@ Quarantine Zone - Segurança de uma base de quarentena durante um apocalipse zum
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-*Descreva o enredo/história do jogo, criando contexto para os personagens (seção 3.2) e o mundo do jogo (seção 3.3). Uma boa história costuma ter um arco narrativo de contexto, conflito e resolução. Utilize etapas sequenciais para descrever esta história.* 
+A história do nosso jogo se desenrola inteiramente no ambiente de um banco, onde o jogador assume a mesa de um consultor financeiro. O grande objetivo da narrativa é acompanhar o dia a dia desse profissional, que precisa atender clientes (NPCs) com uma dúvida muito prática: "A compra que eu quero fazer realmente faz sentido para a minha realidade financeira?". A partir disso, o jogador precisa analisar o contexto de vida de cada pessoa e dar a melhor orientação possível.
+A progressão da história acontece com o passar dos dias de trabalho. Dependendo da qualidade dos atendimentos e da assertividade das dicas, o consultor tem um bom desempenho e recebe recompensas, como bonificações em dinheiro (moeda do jogo). Esse bônus pode ser usado para a customização do próprio personagem, servindo como um incentivo divertido para manter o jogador engajado e motivado a continuar aprendendo sobre finanças enquanto joga.
 
-*Caso seu jogo não possua enredo/história (ex. jogo Tetris), mencione os motivos de não existir e como o jogador pode se contextualizar com o ambiente do jogo.*
 
 ## 3.2. Personagens (sprints 2 e 3)
 
 ### 3.2.1. Controláveis
-O único personagem que o jogador controla ao longo da experiência toda é o proprio consultor, cujo o nome é indefinido e irrelevante, pois o objetivo do nosso jogo é ensinar sobre educação financeira através de casos de outros personagens. Entretanto, temos expectativas de adicionar uma aparência ao nosso personagem futuramente, e essa é a aparência dele até agora:<br>
+O único personagem que o jogador controla ao longo de toda a experiência é o próprio consultor, cujo nome é indefinido e irrelevante, pois o objetivo do nosso jogo é ensinar educação financeira por meio dos casos de outros personagens. Entretanto, temos a intenção de adicionar uma aparência ao personagem futuramente, e esta é a aparência dele até agora:<br>
+<img src="assets/personagemNeutro.png">
 
+Desejamos adicionar este personagem, com cabelo cacheado, óculos de grau e terno. A habilidade do personagem não será algo irrealista: desenvolvemos um celular que será peça chave e um guia para o player. Como este jogo não necessita de experiência prévia para ser jogado, o celular terá três aplicativos.
+
+O primeiro será uma espécie de “tutorial para consultores”, explicando brevemente o que cada um dos cartões faz e em quais situações utilizá los. O segundo será o aplicativo em que você explica ao cliente por que ele deveria escolher outra forma de pagamento ou por que essa compra não faz sentido naquele momento. E o terceiro será o seu professor. A cada decisão errada que você tomar, ele vai te notificar e explicar por que essa decisão está errada, mas sem brigas, apenas como um conselho para que você continue se desenvolvendo e aprendendo.
 
 
 ### 3.2.2. Non-Playable Characters (NPC)
@@ -203,23 +207,50 @@ O único personagem que o jogador controla ao longo da experiência toda é o pr
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
-Considerando as personagens do game, analise se estas estão alinhadas ao público-alvo do jogo (seção 1.3), e compare-as dentro da realidade da sociedade brasileira. Por fim, discorra sobre qual é o impacto esperado da escolha dessas personagens.
+A construção dos personagens do nosso jogo foi pensada para ser um reflexo fiel do nosso público-alvo: microempreendedores e pessoas de classe média e baixa. Os NPCs trazem para o balcão de atendimento dilemas financeiros reais e muito comuns no dia a dia do brasileiro.
+Temos, por exemplo, um cliente que deseja comprar um smartphone parcelado em várias vezes, mas não tem certeza se a dívida realmente vale a pena. Esse e outros casos que aparecem no jogo são um espelho dos desafios que a classe trabalhadora enfrenta com frequência.
+O grande impacto que queremos causar com esses personagens é gerar um forte sentimento de identificação. Quando o jogador enxerga no jogo uma situação parecida com a sua própria realidade, ele se conecta muito mais rápido com a história. O resultado disso é que o aprendizado sobre educação financeira acontece de uma forma muito mais leve, natural e sem ser entediante.
+
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
-*Descreva o ambiente do jogo, em que locais ele ocorre. Ilustre com imagens. Se houverem mapas, posicione-os aqui, descrevendo as áreas em acordo com o enredo. Se houverem fases, descreva-as também em acordo com o enredo (pode ser um jogo de uma fase só). Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
+O jogador ficara sempre no mesmo ambiente, sentado na mesa de trabalho, enquanto os NPCS vão sendo substituidos quando o jogador ja respondeu suas necessidades.<br>
+
+Futuramente desenvolveremos novos ambientes, como novos escritórios, deixando o jogo mais exploravel.<br>
+
+O jogo não possui mapas justamente pela questão de ser um lugar fixo.
+
+
+
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
-*Descreva como os personagens se movem no mundo criado e as relações entre as locações – como as áreas/fases são acessadas ou desbloqueadas, o que é necessário para serem acessadas etc. Utilize listas ou tabelas para organizar esta seção.*
+- **Ambientação e Navegação:**<br>
+O jogo se passa inteiramente dentro da sala do consultor. A navegação não consiste em andar por mapas, mas sim em interagir com os elementos do escritório e tomar decisões.<br><br>
+
+- **Interação do Jogador:**<br>
+Tudo acontece na mesa de trabalho, no estilo Point and Click (apontar e clicar). O jogador usa o mouse para acessar o computador do jogo, ler fichas com a realidade financeira de cada cliente e escolher as melhores opções de diálogo.<br><br>
+
+- **Dinâmica Principal:**<br>
+A mecânica central é a análise e a tomada de decisão. Em cada atendimento, o jogador precisa entender o que o cliente (NPC) deseja comprar, cruzar essa informação com a situação financeira dele e decidir se a compra faz sentido, orientando-o da melhor forma possível.<br><br>
+
+- **Progressão do Jogo:**<br>
+Como não há mudança de cenário, o avanço é marcado pela passagem do tempo. O jogo é dividido em dias de trabalho ou turnos. Ao final de cada expediente, o jogador recebe um painel de desempenho e então avança para o próximo dia.<br><br>
+
+- **Progresso e Recompensas:**<br>
+Para transmitir evolução ao jogador, o jogo utiliza um sistema de customização. O dinheiro (bônus) obtido ao realizar bons atendimentos pode ser gasto em uma loja virtual acessada pelo computador do escritório, permitindo a compra de itens para personalizar o personagem e trazer novidades visuais à tela.
+
 
 ### 3.3.3. Condições climáticas e temporais (sprints 2 e 3)
 
-*\<opcional\> Descreva diferentes condições de clima que podem afetar o mundo e as fases, se aplicável*
 
-*Caso seja relevante, descreva como o tempo passa, se ele é um fator limitante ao jogo (ex. contagem de tempo para terminar uma fase)*
+A condição climática do jogo não impacta a jogabilidade, pois o personagem principal estará sempre em um local fechado. Nosso jogo é estruturado por fases, e cada fase corresponde a um dia. <br><br>
+
+O tempo do jogo é relativo a cada pessoa. Assim que o jogador finalizar todos os deveres daquele dia, a fase termina, exibindo seu desempenho e sua recompensa.
+
+
 
 ### 3.3.4. Concept Art (sprint 2)
 
