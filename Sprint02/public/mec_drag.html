@@ -1,0 +1,85 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spend_Like_a_Master</title>
+    <!-- Incluindo o Phaser e os arquivos de cena aqui -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
+    <script src="DialogueBox.js"></script>
+    <script src="objetosdraggables/drag.js"></script>
+    <script src="fases/Boot.js"></script>
+    <script src="fases/Mecprinc.js"></script>
+    <script src="fases/menuInicial.js"></script>
+    <script src="fases/EmoBotoesTutorial.js"></script>
+    <script src="fases/EmoFirstYes.js"></script>
+    <script src="fases/EmoFirstNo.js"></script>
+    <script src="fases/EmDesenvolvimento.js"></script>
+    <script src="fases/EmoGratidao.js"></script>
+
+    <!-- Centraliza o jogo na tela -->
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+    </style>
+</head>
+
+<body>
+    <script>
+        // Definindo as dimensões do jogo
+        const larguraJogo = 1280;
+        const alturaJogo = 853;
+
+        // Configuração do Phaser + registro das cenas
+        const config = {
+            type: Phaser.AUTO,
+            // Configurações para manter a proporção e centralizar o jogo na tela, mesmo em resoluções diferentes
+            pixelArt: true,
+            width: larguraJogo,
+            height: alturaJogo,
+
+            scene: [Boot, Mecprinc, MenuInicial, EmoBotoesTutorial, EmoFirstYes, EmoFirstNo, EmDesenvolvimento, EmoGratidao]
+
+        };
+        // Criando a instância do jogo e iniciando a cena do menu inicial.
+        const game = new Phaser.Game(config);
+        game.scene.start('MenuInicial');
+
+
+    </script>
+    <script>
+        // Tenta retomar o contexto de áudio após uma interação do usuário, para contornar bloqueios de autoplay em navegadores.
+        (function resumeAudioAfterGesture() {
+            function tryResume() {
+                try {
+                    // Verifica se o contexto de áudio do Phaser está suspenso e tenta retomar
+                    if (typeof game !== 'undefined' && game.sound && game.sound.context) {
+                        const ctx = game.sound.context;
+                        // Se o contexto de áudio estiver suspenso, retome-o
+                        if (ctx.state === 'suspended') {
+                            ctx.resume().then(() => console.log('AudioContext resumed'));
+                        }
+                    }
+                    // Remove os event listeners após tentar retomar o áudio
+                } catch (e) {
+                    console.warn('resumeAudioAfterGesture error', e);
+                } finally {
+                    // Remove os event listeners para evitar múltiplas tentativas
+                    window.removeEventListener('pointerdown', tryResume);
+                    window.removeEventListener('keydown', tryResume);
+                }
+            }
+            // Adiciona event listeners para detectar a primeira interação do usuário
+            window.addEventListener('pointerdown', tryResume);
+            window.addEventListener('keydown', tryResume);
+        })();
+    </script>
+</body>
+
+</html>
