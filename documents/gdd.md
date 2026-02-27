@@ -179,17 +179,17 @@ O projeto baseia-se na inclusão e acessibilidade, tentando promover responsabil
 
 \# | Requisitos  
 --- | ---
-1 | Implementar sistema de feedback educativo contextualizado        
-2 | Permitir escolhas envolvendo conceitos de débito e crédito.
-3 | Implementar planejamento de gastos.
-4 | Criar mecânica de diálogo com personagens.
-5 | Organizar fila de personagens para consultoria financeira.
-6 | Implementar o personagem principal como consultor financeiro.
-7 | Implementar fases do jogo por meio de um contador de dias.
-8 | Disponibilizar uma ferramenta simples de simulação de juros.
-9| Desenvolver mecânica de bonificação ao usuário.
-10| Implementar sistema de customização para o personagem principal.
-11| Implementar sistema de informações bancárias dos personagens    
+1 | Implementar sistema de feedback educativo contextualizado. - Definir o modelo de feedback educativo.         
+2 | Permitir escolhas envolvendo conceitos de débito e crédito. - Definir as opções de decisão financeira e seus impactos.
+3 | Implementar planejamento de gastos. - Definir categorias de gastos e regra de cálculo.
+4 | Criar mecânica de diálogo com personagens. - Definir estrutura de diálogos e ramificações.
+5 | Organizar fila de personagens para consultoria financeira. - Definir lógica de funcionamento da fila (FIFO).
+6 | Implementar o personagem principal como consultor financeiro. - Definir indicadores do consultor.
+7 | Implementar fases do jogo por meio de um contador de dias. - Definir estrutura de progressão por dias.
+8 | Disponibilizar uma ferramenta simples de simulação de juros. - Definir fórmula e parâmetros de juros.
+9| Desenvolver mecânica de bonificação ao usuário. - Definir critérios de recompensa.
+10| Implementar sistema de customização para o personagem principal. - Definir opções visuais.
+11| Implementar sistema de informações bancárias dos personagens - Definir modelo de dados financeiros dos NPCs.   
 
 
 ## 1.3. Público-alvo do Projeto (sprint 2) <!-- Revisado por luca -->
