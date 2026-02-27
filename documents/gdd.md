@@ -179,7 +179,7 @@ O projeto baseia-se na inclusão e acessibilidade, tentando promover responsabil
 
 \# | Requisitos  
 --- | ---
-1 | Ensinar conceitos de educação financeira para jovens adultos.
+1 | Implementar sistema de feedback educativo contextualizado        
 2 | Permitir escolhas envolvendo conceitos de débito e crédito.
 3 | Implementar planejamento de gastos.
 4 | Criar mecânica de diálogo com personagens.
@@ -188,7 +188,8 @@ O projeto baseia-se na inclusão e acessibilidade, tentando promover responsabil
 7 | Implementar fases do jogo por meio de um contador de dias.
 8 | Disponibilizar uma ferramenta simples de simulação de juros.
 9| Desenvolver mecânica de bonificação ao usuário.
-10|Implementar sistema de customização para o personagem principal.
+10| Implementar sistema de customização para o personagem principal.
+11| Implementar sistema de informações bancárias dos personagens    
 
 
 ## 1.3. Público-alvo do Projeto (sprint 2)
