@@ -469,7 +469,7 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 (Opção de escolha do jogador)
 <img src="../assets/imagenssecao4.2/popUpFeedBack.png" width="50%">
 (PopUp de feedback imediato e aprendizado intuitivo)
-<img src="../assets/imagenssecao4.2/MecânicaLupa.png" width="50%">
+<img src="../assets/imagenssecao4.2/MecânicaLupa.png" width="100%">
 (Interface com a mecânica de lupa, ao selecionar a lupa, aparece um círculo indicando onde há o erro)
 
 <img src="../assets/imagenssecao4.2/proximoDia.png" width="50%">
