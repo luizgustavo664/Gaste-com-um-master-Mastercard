@@ -99,7 +99,7 @@ QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https:/
 PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results (LinkedIn). Disponível em: https://www.linkedin.com/pulse/analysis-comparison-visa-mastercards-latest-results-fiscal-pavic--dzsee. Acesso em: 24 fev. 2026.
 
 ### 1.1.2. Análise SWOT (sprint 2) 
-<!-- Seção 1.1.2 artefato 4 revisado por Dominique -->
+<!-- Seção 1.1.2 artefato 4 revisado por Dominique e Arthur -->
 
 <img src="assets/swot.png">
 
