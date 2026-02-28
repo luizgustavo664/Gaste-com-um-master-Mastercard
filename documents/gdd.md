@@ -157,10 +157,16 @@ Valores:
 
 O projeto baseia-se na inclusão e acessibilidade, tentando promover responsabilidade financeira e tomada de decisões conscientes, estimulando o aprendizado por meio da experiência prática. Além disso, valoriza o desenvolvimento contínuo, buscando a melhoria constante do jogo e da experiência do usuário.
 
+NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 23 fev. 2026.
+MASTERCARD. Encontre um cartão. Disponível em: https://www.mastercard.com/br/pt/personal/find-a-card.html. Acesso em: 23 fev. 2026.
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
 *Posicione aqui o canvas de proposta de valor. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera.*
+
+NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 23 fev. 2026.
+MASTERCARD. Encontre um cartão. Disponível em: https://www.mastercard.com/br/pt/personal/find-a-card.html. Acesso em: 23 fev. 2026.
+
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
