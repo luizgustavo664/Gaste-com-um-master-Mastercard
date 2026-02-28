@@ -165,10 +165,6 @@ MASTERCARD. Encontre um cartão. Disponível em: https://www.mastercard.com/br/p
 
 *Posicione aqui o canvas de proposta de valor. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera.*
 
-NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 23 fev. 2026.
-
-MASTERCARD. Encontre um cartão. Disponível em: https://www.mastercard.com/br/pt/personal/find-a-card.html. Acesso em: 23 fev. 2026.
-
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
