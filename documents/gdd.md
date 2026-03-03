@@ -99,7 +99,7 @@ QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https:/
 PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results (LinkedIn). Disponível em: https://www.linkedin.com/pulse/analysis-comparison-visa-mastercards-latest-results-fiscal-pavic--dzsee. Acesso em: 24 fev. 2026.
 
 ### 1.1.2. Análise SWOT (sprint 2) 
-<!-- Seção 1.1.2 artefato 4 revisado por Dominique -->
+<!-- Seção 1.1.2 artefato 4 revisado por Dominique e Arthur -->
 
 <img src="assets/swot.png">
 
@@ -157,10 +157,14 @@ Valores:
 
 O projeto baseia-se na inclusão e acessibilidade, tentando promover responsabilidade financeira e tomada de decisões conscientes, estimulando o aprendizado por meio da experiência prática. Além disso, valoriza o desenvolvimento contínuo, buscando a melhoria constante do jogo e da experiência do usuário.
 
+NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 23 fev. 2026.
+
+MASTERCARD. Encontre um cartão. Disponível em: https://www.mastercard.com/br/pt/personal/find-a-card.html. Acesso em: 23 fev. 2026.
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
 *Posicione aqui o canvas de proposta de valor. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera.*
+
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
@@ -525,9 +529,9 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 <img src="../assets/imagenssecao4.2/proximoDia.png" width="50%">
 (Fala de gratidão do cliente e ícone para encerrar o dia)
 <img src="../assets/imagenssecao4.2/boot.png" width="50%">
-(Aquivo Boot.Js -classe para preload de assets)
+(Aquivo Boot.Js -classe para preload de assets) <!-- Revisado por Bento -->
 <img src="../assets/imagenssecao4.2/organizacaoCodigo.png" width="50%">
-(Organização da estrutura do game)
+(Organização da estrutura do game) <!-- Revisado por Mateus -->
 <img src="../assets/imagenssecao4.2/hoverAnimacao.png" width="50%">
 (Animação de Hover) <!-- Revisado por Bento -->
 <img src="../assets/imagenssecao4.2/Mecanica.png" width="50%">
