@@ -1,4 +1,4 @@
-<img src="../assets/logointeli.png">
+<img src="./assets/logointeli.png">
 
 
 # GDD - Game Design Document - Módulo 1 - Inteli
@@ -338,8 +338,8 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 *Exemplo de tabela*
 \# | item |  | como obter | função | efeito sonoro
 --- | --- | --- | --- | --- | ---
-1 | moeda | <img src="../assets/coin.png"> | há muitas espalhadas em todas as fases | acumula dinheiro para comprar outros itens | som de moeda
-2 | madeira | <img src="../assets/wood.png"> | há muitas espalhadas em todas as fases | acumula madeira para construir casas | som de madeiras
+1 | moeda | <img src="/assets/coin.png"> | há muitas espalhadas em todas as fases | acumula dinheiro para comprar outros itens | som de moeda
+2 | madeira | <img src="./assets/wood.png"> | há muitas espalhadas em todas as fases | acumula madeira para construir casas | som de madeiras
 3 | ... 
 
 ### 3.4.2. Bestiário
@@ -349,8 +349,8 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 *Exemplo de tabela*
 \# | inimigo |  | ocorrências | função | impacto | efeito sonoro
 --- | --- | --- | --- | --- | --- | ---
-1 | robô terrestre | <img src="../assets/inimigo2.PNG"> |  a partir da fase 1 | ataca o personagem vindo pelo chão em sua direção, com velocidade constante, atirando parafusos | se encostar no inimigo ou no parafuso arremessado, o personagem perde 1 ponto de vida | sons de tiros e engrenagens girando
-2 | robô voador | <img src="../assets/inimigo1.PNG"> | a partir da fase 2 | ataca o personagem vindo pelo ar, fazendo movimento em 'V' quando se aproxima | se encostar, o personagem perde 3 pontos de vida | som de hélice
+1 | robô terrestre | <img src="./assets/inimigo2.PNG"> |  a partir da fase 1 | ataca o personagem vindo pelo chão em sua direção, com velocidade constante, atirando parafusos | se encostar no inimigo ou no parafuso arremessado, o personagem perde 1 ponto de vida | sons de tiros e engrenagens girando
+2 | robô voador | <img src="./assets/inimigo1.PNG"> | a partir da fase 2 | ataca o personagem vindo pelo ar, fazendo movimento em 'V' quando se aproxima | se encostar, o personagem perde 3 pontos de vida | som de hélice
 3 | ... 
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2) 
@@ -513,29 +513,29 @@ Durante o desenvolvimento da versão básica do jogo, foi realizada uma reorgani
 Em termos de jogo, a versão básica já apresenta um menu funcional com animações simples e música de fundo, além da cena principal onde ocorre o atendimento ao cliente. O jogador insere o cartão para visualizar dados bancários, interage com um sistema de diálogo animado com áudio e deve decidir entre aprovar ou negar a solicitação apresentada. A mecânica de lupa e o sistema de feedback visual também já estão implementados, estabelecendo o ciclo principal de gameplay.
 As principais dificuldades envolveram a organização do fluxo entre múltiplas cenas e a integração entre áudio, animações e interações de arraste. Como próximos passos, pretende-se expandir o sistema de consequências, implementar uma tela de progresso do jogador e aprimorar os aspectos visuais e sonoros.
 
-<img src="../assets/imagenssecao4.2/menuPrincipal4.2.png" width="50%">
+<img src="./assets/imagenssecao4.2/menuPrincipal4.2.png" width="50%">
 (Imagem do menu, com hover interativo sobre os botões)
-<img src="../assets/imagenssecao4.2/maquinhaDadosEscolha.png" width="50%">
+<img src="./assets/imagenssecao4.2/maquinhaDadosEscolha.png" width="50%">
 (Opção de escolha do jogador)
-<img src="../assets/imagenssecao4.2/popUpFeedBack.png" width="50%">
+<img src="./assets/imagenssecao4.2/popUpFeedBack.png" width="50%">
 (PopUp de feedback imediato e aprendizado intuitivo)
-<img src="../assets/imagenssecao4.2/MecânicaLupa.png" width="100%">
+<img src="./assets/imagenssecao4.2/MecânicaLupa.png" width="100%">
 (Interface com a mecânica de lupa, ao selecionar a lupa, aparece um círculo indicando onde há o erro)
 
-<img src="../assets/imagenssecao4.2/proximoDia.png" width="50%">
+<img src="./assets/imagenssecao4.2/proximoDia.png" width="50%">
 (Fala de gratidão do cliente e ícone para encerrar o dia)
-<img src="../assets/imagenssecao4.2/boot.png" width="50%">
+<img src="./assets/imagenssecao4.2/boot.png" width="50%">
 (Aquivo Boot.Js -classe para preload de assets)
-<img src="../assets/imagenssecao4.2/organizacaoCodigo.png" width="50%">
+<img src="./assets/imagenssecao4.2/organizacaoCodigo.png" width="50%">
 (Organização da estrutura do game)
-<img src="../assets/imagenssecao4.2/hoverAnimacao.png" width="50%">
+<img src="./assets/imagenssecao4.2/hoverAnimacao.png" width="50%">
 (Animação de Hover) <!-- Revisado por Bento -->
-<img src="../assets/imagenssecao4.2/Mecanica.png" width="50%">
+<img src="./assets/imagenssecao4.2/Mecanica.png" width="50%">
 (Estrutura base do cenário) <!-- Revisado por Bento -->
-<img src="../assets/imagenssecao4.2/maquinhaDadosEscolha.png" width="50%"> (Ramificação de decisões, dois botões, um para sim outro para não e aplicação de diálogo)
+<img src="./assets/imagenssecao4.2/maquinhaDadosEscolha.png" width="50%"> (Ramificação de decisões, dois botões, um para sim outro para não e aplicação de diálogo)
  <!-- Revisado por Bento -->
 
-<Img src="../assets/imagenssecao4.2/codigomaquininha.png" width="50%"> <!-- Revisado por Rafael Rivieri -->
+<Img src="./assets/imagenssecao4.2/codigomaquininha.png" width="50%"> <!-- Revisado por Rafael Rivieri -->
 (O código responsável pela função da maquininha)
 
 
