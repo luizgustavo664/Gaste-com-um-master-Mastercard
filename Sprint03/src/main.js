@@ -1,0 +1,25 @@
+// ponto de entrada principal
+// Phaser é fornecido globalmente pelo script carregado no HTML
+import gameConfig from './config/gameConfig.js';
+
+// cenas principais
+import Boot from './scenes/Boot.js';
+import MenuInicial from './scenes/MenuInicial.js';
+import MecPrinc from './scenes/MecPrinc.js';
+
+// cenas de tutorial e escolhas
+import EmoBotoesTutorial from './scenes/tutorial/EmoBotoesTutorial.js';
+import EmoFirstYes from './scenes/escolhas/EmoFirstYes.js';
+import EmoFirstNo from './scenes/escolhas/EmoFirstNo.js';
+import EmoGratidao from './scenes/escolhas/EmoGratidao.js';
+import EmDesenvolvimento from './scenes/escolhas/EmDesenvolvimento.js';
+import WelcomeScene from './scenes/tutorial/tutorialIntro.js';
+
+// adiciona as cenas ao config do jogo
+gameConfig.scene = [Boot, MenuInicial, WelcomeScene, MecPrinc, EmoBotoesTutorial, EmoFirstYes, EmoFirstNo, EmoGratidao, EmDesenvolvimento,];
+
+// cria e inicia o jogo
+const game = new Phaser.Game(gameConfig);
+
+// exportar para testes ou interações externas se necessário
+export default game;

@@ -1,0 +1,14 @@
+// configuração básica do jogo exportável
+const WIDTH = 1280;
+const HEIGHT = 853;
+
+export default {
+    type: Phaser.AUTO,
+    pixelArt: true,
+    width: WIDTH,
+    height: HEIGHT,
+    // scenes serão atribuídas em main.js para evitar dependência circular
+    scene: []
+};
+
+export { WIDTH, HEIGHT };
