@@ -19,7 +19,7 @@ export default class MenuInicial extends Phaser.Scene {
         //musica
         this.menuMusic = this.sound.add("musicaFundo", { loop: true, volume: 0.5 });
         this.menuMusic.play();
-        
+
         // Adiciona o fundo do menu inicial
         this.add.image(width / 2, height / 2, 'fundo').setScale(1);
 
@@ -46,7 +46,15 @@ export default class MenuInicial extends Phaser.Scene {
             this.clicarMenu.setScale(1);
         });
         this.clicarMenu.on('pointerdown', () => {
-            this.scene.start('MecPrinc');
+
+            this.cameras.main.fadeOut(500, 0, 0, 0);
+
+            this.cameras.main.once("camerafadeoutcomplete", () => {
+
+                this.scene.start("WelcomeScene");
+
+            });
+
         });
 
         //clicar no config
@@ -75,6 +83,6 @@ export default class MenuInicial extends Phaser.Scene {
             this.scene.start('EmDesenvolvimento');
         });
     }
-    update() {}
+    update() { }
 
 }
