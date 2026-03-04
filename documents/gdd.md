@@ -391,19 +391,19 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
 
-<img src="assets/captura1.png">
+<img src="./assets/imagenssecao4/captura1.png">
 
 
-<img src="assets/captura2.png">
+<img src="./assets/imagenssecao4/captura2.png">
 
 
-<img src="assets/captura3.png">
+<img src="./assets/imagenssecao4/captura3.png">
 
 
-<img src="assets/captura4.png">
+<img src="./assets/imagenssecao4/captura4.png">
 
 
-<img src="assets/tela-inicial.png">
+<img src="./assets/imagenssecao4/tela-inicial.png">
 *Imagem da tela inicial do jogo, com botões interativos em que o botão "jogar" leva para a seguinte tela:*
 <img src="assets/tela-desenvolvimento.png">
 *Tela de desenvolvimento com botão "voltar ao menu" interativo que volta para a tela da imagem anterior*
