@@ -239,7 +239,7 @@ A progressão da história acontece com o passar dos dias de trabalho. Dependend
 
 ### 3.2.1. Controláveis
 O único personagem que o jogador controla ao longo de toda a experiência é o próprio consultor, cujo nome é indefinido e irrelevante, pois o objetivo do nosso jogo é ensinar educação financeira por meio dos casos de outros personagens. Entretanto, temos a intenção de adicionar uma aparência ao personagem futuramente, e esta é a aparência dele até agora:<br>
-<img src="assets/personagemNeutro.png">
+<img src="./assets/imagenssecao3/personagemNeutro.png">
 
 Desejamos adicionar este personagem, com cabelo cacheado, óculos de grau e terno. A habilidade do personagem não será algo irrealista: desenvolvemos um celular que será peça chave e um guia para o player. Como este jogo não necessita de experiência prévia para ser jogado, o celular terá três aplicativos.
 
