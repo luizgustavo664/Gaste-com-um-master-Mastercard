@@ -311,7 +311,7 @@ O tempo do jogo é relativo a cada pessoa. Assim que o jogador finalizar todos o
 
 ### 3.3.4. Concept Art (sprint 2)  <!-- Revisado por Luiz Gustavo-->
 
-<img src="assets/tela-dados-exemplo.png">
+<img src="./assets/tela-dados-exemplo.png">
 
 Concept da tela de dados bancários do cliente e sua proposta de compra.
 
@@ -517,29 +517,29 @@ Durante o desenvolvimento da versão básica do jogo, foi realizada uma reorgani
 Em termos de jogo, a versão básica já apresenta um menu funcional com animações simples e música de fundo, além da cena principal onde ocorre o atendimento ao cliente. O jogador insere o cartão para visualizar dados bancários, interage com um sistema de diálogo animado com áudio e deve decidir entre aprovar ou negar a solicitação apresentada. A mecânica de lupa e o sistema de feedback visual também já estão implementados, estabelecendo o ciclo principal de gameplay.
 As principais dificuldades envolveram a organização do fluxo entre múltiplas cenas e a integração entre áudio, animações e interações de arraste. Como próximos passos, pretende-se expandir o sistema de consequências, implementar uma tela de progresso do jogador e aprimorar os aspectos visuais e sonoros.
 
-<img src="./assets/imagenssecao4.2/menuPrincipal4.2.png" width="50%">
+<img src="./assets/imagenssecao4/menuPrincipal4.2.png" width="50%">
 (Imagem do menu, com hover interativo sobre os botões)
-<img src="./assets/imagenssecao4.2/maquinhaDadosEscolha.png" width="50%">
+<img src="./assets/imagenssecao4/maquinhaDadosEscolha.png" width="50%">
 (Opção de escolha do jogador)
-<img src="./assets/imagenssecao4.2/popUpFeedBack.png" width="50%">
+<img src="./assets/imagenssecao4/popUpFeedBack.png" width="50%">
 (PopUp de feedback imediato e aprendizado intuitivo)
-<img src="./assets/imagenssecao4.2/MecânicaLupa.png" width="100%">
+<img src="./assets/imagenssecao4/MecânicaLupa.png" width="100%">
 (Interface com a mecânica de lupa, ao selecionar a lupa, aparece um círculo indicando onde há o erro)
 
-<img src="./assets/imagenssecao4.2/proximoDia.png" width="50%">
+<img src="./assets/imagenssecao4/proximoDia.png" width="50%">
 (Fala de gratidão do cliente e ícone para encerrar o dia)
-<img src="./assets/imagenssecao4.2/boot.png" width="50%">
+<img src="./assets/imagenssecao4/boot.png" width="50%">
 (Aquivo Boot.Js -classe para preload de assets)
-<img src="./assets/imagenssecao4.2/organizacaoCodigo.png" width="50%">
+<img src="./assets/imagenssecao4/organizacaoCodigo.png" width="50%">
 (Organização da estrutura do game)
-<img src="./assets/imagenssecao4.2/hoverAnimacao.png" width="50%">
+<img src="./assets/imagenssecao4/hoverAnimacao.png" width="50%">
 (Animação de Hover) <!-- Revisado por Bento -->
-<img src="./assets/imagenssecao4.2/Mecanica.png" width="50%">
+<img src="./assets/imagenssecao4/Mecanica.png" width="50%">
 (Estrutura base do cenário) <!-- Revisado por Bento -->
-<img src="./assets/imagenssecao4.2/maquinhaDadosEscolha.png" width="50%"> (Ramificação de decisões, dois botões, um para sim outro para não e aplicação de diálogo)
+<img src="./assets/imagenssecao4/maquinhaDadosEscolha.png" width="50%"> (Ramificação de decisões, dois botões, um para sim outro para não e aplicação de diálogo)
  <!-- Revisado por Bento -->
 
-<Img src="./assets/imagenssecao4.2/codigomaquininha.png" width="50%"> <!-- Revisado por Rafael Rivieri -->
+<Img src="./assets/imagenssecao4/codigomaquininha.png" width="50%"> <!-- Revisado por Rafael Rivieri -->
 (O código responsável pela função da maquininha)
 
 
