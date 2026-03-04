@@ -101,7 +101,7 @@ PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results (Linke
 ### 1.1.2. Análise SWOT (sprint 2) 
 <!-- Seção 1.1.2 artefato 4 revisado por Dominique e Arthur -->
 
-<img src="assets/swot.png">
+<img src="./assets/imagenssecao1/swot.png">
 
 Forças
 
@@ -251,13 +251,13 @@ O primeiro será uma espécie de “tutorial para consultores”, explicando bre
 
 | NPC | Perfil / Conceito | Diálogo | Salário | Saldo | Item Desejado | Valor | Classe Financeira | Mecânica Ensinada | Diferencial de Gameplay | Sprite |
 |-----|--------------------|---------|---------|-------|----------------|-------|-------------------|-------------------|--------------------------|---------------|
-| Carlos | Consumidor doméstico com renda limitada | "Consultor, me ajude! Comprei uma geladeira nova e preciso saber como parcelar ela, pois no momento não tenho fundos suficientes para pagar agora." | 2500 | 300 | Geladeira Electrolux | 2300 | Baixa renda com compra essencial | Parcelamento e juros | Ensina a controlar parcelas e juros | <img src="assets/personagemDeficiente.png"> |
-| Marcos | Consumidor indeciso pós-compra | "Socorro! Fiz o investimento em um fogão novo e não sei se foi uma boa decisão…" | 3000 | 400 | Fogão 4 Bocas | 500 | Renda média com dúvida financeira | Avaliação de decisão | Ensina a julgar compras já feitas |<img src="assets/personagemCego.png"> |
-| Jéssica | Mãe responsável com orçamento apertado | "Preciso de ajuda… meus filhos precisam de material escolar e roupas, mas o dinheiro nunca parece suficiente." | 2500 | 600 | Material e roupas | 750 | Renda limitada familiar | Prioridades financeiras | Ensina análise de necessidade vs orçamento | <img src="assets/personagemRuiva.png"> |
-| Julia | Profissional estável planejando futuro | "Quero comprar um apartamento, mas tenho medo de me apertar todo mês." | 6000 | 25000 | Apartamento | 300000 | Classe média planejadora | Planejamento longo prazo | Ensina financiamento e comprometimento de renda | <img src="assets/personagemMulher.png"> |
-| Roberto | Estagiário iniciante | "Preciso de um tênis novo… mas a grana é curta." | 1500 | 500 | Tênis | 400 | Baixa renda iniciante | Consumo consciente | Ensina custo-benefício e prioridade | <img src="assets/personagemMexicano.png"> |
-| Mariana | Consumidora prática e impulsiva | "Quero um smartwatch… mas teria que parcelar. Vale a pena?" | 2800 | 350 | Smartwatch | 1500 | Classe média consumidora | Crédito vs poupança | Ensina riscos do parcelamento | <img src="assets/personagemAndrogena.png"> |
-| Dante | Artista freelancer | "Minha banda conseguiu show… mas preciso de um amplificador e posso ficar sem dinheiro." | 1800 (variável) | 700 | Amplificador | 650 | Renda variável | Investimento vs gasto | Ensina reserva financeira e capital de giro | <img src="assets/personagemEmo.png">|
+| Carlos | Consumidor doméstico com renda limitada | "Consultor, me ajude! Comprei uma geladeira nova e preciso saber como parcelar ela, pois no momento não tenho fundos suficientes para pagar agora." | 2500 | 300 | Geladeira Electrolux | 2300 | Baixa renda com compra essencial | Parcelamento e juros | Ensina a controlar parcelas e juros | <img src="./assets/imagenssecao3/personagemCego.png"> |
+| Marcos | Consumidor indeciso pós-compra | "Socorro! Fiz o investimento em um fogão novo e não sei se foi uma boa decisão…" | 3000 | 400 | Fogão 4 Bocas | 500 | Renda média com dúvida financeira | Avaliação de decisão | Ensina a julgar compras já feitas |<img src="./assets/imagenssecao3/personagemCego.png"> |
+| Jéssica | Mãe responsável com orçamento apertado | "Preciso de ajuda… meus filhos precisam de material escolar e roupas, mas o dinheiro nunca parece suficiente." | 2500 | 600 | Material e roupas | 750 | Renda limitada familiar | Prioridades financeiras | Ensina análise de necessidade vs orçamento | <img src="./assets/imagenssecao3/personagemRuiva.png"> |
+| Julia | Profissional estável planejando futuro | "Quero comprar um apartamento, mas tenho medo de me apertar todo mês." | 6000 | 25000 | Apartamento | 300000 | Classe média planejadora | Planejamento longo prazo | Ensina financiamento e comprometimento de renda | <img src="./assets/imagenssecao3/personagemMulher.png"> |
+| Roberto | Estagiário iniciante | "Preciso de um tênis novo… mas a grana é curta." | 1500 | 500 | Tênis | 400 | Baixa renda iniciante | Consumo consciente | Ensina custo-benefício e prioridade | <img src="./assets/imagenssecao3/personagemMexicano.png"> |
+| Mariana | Consumidora prática e impulsiva | "Quero um smartwatch… mas teria que parcelar. Vale a pena?" | 2800 | 350 | Smartwatch | 1500 | Classe média consumidora | Crédito vs poupança | Ensina riscos do parcelamento | <img src="./assets/imagenssecao3/personagemAndrogena.png"> |
+| Dante | Artista freelancer | "Minha banda conseguiu show… mas preciso de um amplificador e posso ficar sem dinheiro." | 1800 (variável) | 700 | Amplificador | 650 | Renda variável | Investimento vs gasto | Ensina reserva financeira e capital de giro | <img src="./assets/imagenssecao3/personagemEmo.png">|
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
@@ -311,15 +311,15 @@ O tempo do jogo é relativo a cada pessoa. Assim que o jogador finalizar todos o
 
 ### 3.3.4. Concept Art (sprint 2)  <!-- Revisado por Luiz Gustavo-->
 
-<img src="./assets/tela-dados-exemplo.png">
+<img src="./assets/imagenssecao3/tela-dados-exemplo.png">
 
 Concept da tela de dados bancários do cliente e sua proposta de compra.
 
-<img src="assets/tela-mecanica.jpeg">      
+<img src="./assets/imagenssecao3/tela-mecanica.jpeg">      
 
 Concept da tela principal de jogo, em que o jogador se localiza atrás de sua mesa para atender os clientes.
 
-<img src="assets/imagenssecao3/conceptDados.png">
+<img src="./assets/imagenssecao3/conceptDados.png">
 
 Concept da tela de dados tanto do cliente quanto da proposta debatida.
 ### 3.3.5. Trilha sonora (sprint 4)
@@ -342,8 +342,8 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 *Exemplo de tabela*
 \# | item |  | como obter | função | efeito sonoro
 --- | --- | --- | --- | --- | ---
-1 | moeda | <img src="/assets/coin.png"> | há muitas espalhadas em todas as fases | acumula dinheiro para comprar outros itens | som de moeda
-2 | madeira | <img src="./assets/wood.png"> | há muitas espalhadas em todas as fases | acumula madeira para construir casas | som de madeiras
+1 | moeda | <img src="./assets/imagenssecao3/coin.png"> | há muitas espalhadas em todas as fases | acumula dinheiro para comprar outros itens | som de moeda
+2 | madeira | <img src="./assets/imagenssecao3/wood.png"> | há muitas espalhadas em todas as fases | acumula madeira para construir casas | som de madeiras
 3 | ... 
 
 ### 3.4.2. Bestiário
@@ -353,18 +353,18 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 *Exemplo de tabela*
 \# | inimigo |  | ocorrências | função | impacto | efeito sonoro
 --- | --- | --- | --- | --- | --- | ---
-1 | robô terrestre | <img src="./assets/inimigo2.PNG"> |  a partir da fase 1 | ataca o personagem vindo pelo chão em sua direção, com velocidade constante, atirando parafusos | se encostar no inimigo ou no parafuso arremessado, o personagem perde 1 ponto de vida | sons de tiros e engrenagens girando
-2 | robô voador | <img src="./assets/inimigo1.PNG"> | a partir da fase 2 | ataca o personagem vindo pelo ar, fazendo movimento em 'V' quando se aproxima | se encostar, o personagem perde 3 pontos de vida | som de hélice
+1 | robô terrestre | <img src="./assets/imagenssecao3/inimigo2.PNG"> |  a partir da fase 1 | ataca o personagem vindo pelo chão em sua direção, com velocidade constante, atirando parafusos | se encostar no inimigo ou no parafuso arremessado, o personagem perde 1 ponto de vida | sons de tiros e engrenagens girando
+2 | robô voador | <img src="./assets/imagenssecao3/inimigo1.PNG"> | a partir da fase 2 | ataca o personagem vindo pelo ar, fazendo movimento em 'V' quando se aproxima | se encostar, o personagem perde 3 pontos de vida | som de hélice
 3 | ... 
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2) 
 
 
 
-<img src="assets/diagramaDeCenas.jpeg">   <!-- Revisado por Luiz Gustavo e Arthur -->
+<img src="./assets/imagenssecao3/diagramaDeCenas.jpeg">   <!-- Revisado por Luiz Gustavo e Arthur -->
 *O Diagrama explicando e detalhando oque foi implementado nessa sprint.
 
-<img src="assets/diagramaDeCenas2.jpeg">
+<img src="./assets/imagenssecao3/diagramaDeCenas2.jpeg">
 * ##EXTRA Wireframe mostrando o fluxo de decisões do jogador no jogo.
 
 ## 3.6. Regras do jogo (sprint 3)
@@ -391,19 +391,19 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
 
-<img src="assets/captura1.png">
+<img src="./assets/imagenssecao4/captura1.png">
 
 
-<img src="assets/captura2.png">
+<img src="./assets/imagenssecao4/captura2.png">
 
 
-<img src="assets/captura3.png">
+<img src="./assets/imagenssecao4/captura3.png">
 
 
-<img src="assets/captura4.png">
+<img src="./assets/imagenssecao4/captura4.png">
 
 
-<img src="assets/tela-inicial.png">
+<img src="./assets/imagenssecao4/tela-inicial.png">
 *Imagem da tela inicial do jogo, com botões interativos em que o botão "jogar" leva para a seguinte tela:*
 <img src="assets/tela-desenvolvimento.png">
 *Tela de desenvolvimento com botão "voltar ao menu" interativo que volta para a tela da imagem anterior*
