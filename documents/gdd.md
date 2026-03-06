@@ -52,7 +52,7 @@ Rafael Morgado Ferreira
 ## 1.1. Plano Estratégico do Projeto
 
 ### 1.1.1. Contexto da indústria (sprint 2)
-<!-- oi -->
+
 O setor de pagamentos e serviços financeiros digitais, tanto no Brasil quanto internacionalmente, inclui grandes players como Mastercard, Visa e Paypal (IE UNIVERSITY, 2026), além de empresas nacionais e fintechs como Cielo, Nubank e Mercado Pago (DISTRITO, 2026). A indústria atua principalmente no modelo B2B2C (Business-to-Business-to-Consumer), onde as bandeiras conectam bancos, lojas e consumidores para que os pagamentos aconteçam, e geram receita cobrando taxas por transação e oferecendo serviços como segurança e análise de dados (ADOBE, 2025). Com o crescimento dos pagamentos digitais, a digitalização do crédito, o avanço do Embedded Finance e o uso de IA para prevenção de fraudes (DOCK, 2025), o mercado torna-se cada vez mais competitivo, inovador e promissor para a inclusão financeira e o fortalecimento das práticas de sustentabilidade e métricas ESG. 
 
 DISTRITO. Maiores fintechs do mercado brasileiro. Disponível em: https://www.distrito.me/blog/maiores-fintechs-do-mercado-brasileiro. Acesso em: 23 fev. 2026.
