@@ -8,30 +8,30 @@ export default class DialogueBox {
         this.timer = null;
         this.messages = [];
         this.current = 0;
+        this.finished = false;
 
         this.pointerListener = () => this.advance();
         scene.input.on('pointerdown', this.pointerListener);
 
-        this.spaceDown = () => {
-            if (this.timer) this.timer.delay = 10;
-        };
-        this.spaceUp = () => {
-            if (this.timer) this.timer.delay = this.velocidade;
+        this.spaceDown = (event) => {
+            if (event && event.repeat) return;
+            this.advance();
         };
         scene.input.keyboard.on('keydown-SPACE', this.spaceDown);
-        scene.input.keyboard.on('keyup-SPACE', this.spaceUp);
     }
 
     iniciar(texts, onComplete) {
         this.onComplete = onComplete;
         this.messages = Array.isArray(texts) ? texts : [texts];
         this.current = 0;
+        this.finished = false;
         this.nextMessage();
     }
 
     nextMessage() {
         if (this.current >= this.messages.length) {
-            if (this.onComplete) this.onComplete();
+            if (!this.finished && this.onComplete) this.onComplete();
+            this.finished = true;
             return;
         }
         this.textoCompleto = this.messages[this.current];
@@ -79,7 +79,6 @@ export default class DialogueBox {
         if (this.timer) this.timer.remove();
         this.scene.input.off('pointerdown', this.pointerListener);
         this.scene.input.keyboard.off('keydown-SPACE', this.spaceDown);
-        this.scene.input.keyboard.off('keyup-SPACE', this.spaceUp);
         this.texto.destroy();
     }
 }

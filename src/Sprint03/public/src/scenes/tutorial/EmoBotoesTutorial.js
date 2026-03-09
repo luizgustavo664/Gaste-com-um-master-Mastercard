@@ -16,6 +16,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     create() {
+        this.buttonsShown = false;
         this.criarCenario();
         this.criarNPC();
         this.criarUI();
@@ -49,8 +50,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             velocidade: 40,
             som: 'blipEmo'
         });
-        this.blipEmo.iniciar("O que acha dessa decisão, consultor? Aprova ou reprova a compra?");
-        this.time.delayedCall(5000, () => {
+        this.blipEmo.iniciar("O que acha dessa decisão, consultor? Aprova ou reprova a compra?", () => {
             this.showButtons();
         });
     }
@@ -62,6 +62,9 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     showButtons() {
+        if (this.buttonsShown) return;
+        this.buttonsShown = true;
+
         const { width, height } = this.scale;
         this.buttonNoRed = this.add.image(width - 130, height - 100, 'buttonNoRed').setScale(0.7);
         this.buttonNoRed.setInteractive().on('pointerdown', () => this.scene.start('EmoFirstNo'));

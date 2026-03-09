@@ -15,6 +15,7 @@ export default class EmoGratidao extends Phaser.Scene {
     }
 
     create() {
+        this.botaoHomeMostrado = false;
         this.criarCenario();
         this.criarNPC();
         this.criarUI();
@@ -38,11 +39,13 @@ export default class EmoGratidao extends Phaser.Scene {
             velocidade: 40,
             som: 'blipEmo'
         });
-        this.blipEmo.iniciar("Hmm, entendi! Muito obrigado, agora irei esperar para comprar o amplificador de sinal, para não correr o risco de ficar sem dinheiro para pagar minhas contas. Agradeço muito por me ajudar a perceber isso!");
-        this.time.delayedCall(5000, () => this.mostrarBotaoHome());
+        this.blipEmo.iniciar("Hmm, entendi! Muito obrigado, agora irei esperar para comprar o amplificador de sinal, para não correr o risco de ficar sem dinheiro para pagar minhas contas. Agradeço muito por me ajudar a perceber isso!", () => this.mostrarBotaoHome());
     }
 
     mostrarBotaoHome() {
+        if (this.botaoHomeMostrado) return;
+        this.botaoHomeMostrado = true;
+
         const { width, height } = this.scale;
         this.buttonHome = this.add.image(width * 0.625, 650, 'buttonHome').setScale(10);
         this.buttonHome.setInteractive().on('pointerdown', () => this.scene.start('EmDesenvolvimento'));

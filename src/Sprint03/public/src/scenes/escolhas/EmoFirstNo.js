@@ -18,6 +18,7 @@ export default class EmoFirstNo extends Phaser.Scene {
     }
 
     create() {
+        this.opcoesMostradas = false;
         this.criarCenario();
         this.criarNPC();
         this.criarUI();
@@ -41,15 +42,18 @@ export default class EmoFirstNo extends Phaser.Scene {
             velocidade: 40,
             som: 'blipEmo'
         });
-        this.blipEmo.iniciar("Nossa, mas por que você reprovou a compra? Parecia uma escolha tão boa...");
-        this.time.delayedCall(5000, () => this.mostrarOpcoes());
+        this.blipEmo.iniciar("Nossa, mas por que você reprovou a compra? Parecia uma escolha tão boa...", () => this.mostrarOpcoes());
     }
 
     mostrarOpcoes() {
+        if (this.opcoesMostradas) return;
+        this.opcoesMostradas = true;
+
         const { width, height } = this.scale;
 
         this.buttonTouch = this.add.image(width - 100, height - 100, 'buttonTouch').setScale(10);
         this.buttonTouch.setInteractive().on('pointerdown', () => this.scene.start('EmoGratidao'));
+        this.input.keyboard.once('keydown-SPACE', () => this.scene.start('EmoGratidao'));
 
         this.tweens.add({
             targets: this.buttonTouch,
@@ -70,31 +74,24 @@ export default class EmoFirstNo extends Phaser.Scene {
             zoomFactor: 1.5
         });
 
-        // lupa clicável
         this.lupa = this.add.image(470, 440, 'lupa')
             .setScale(0.25)
             .setDepth(2)
             .setInteractive({ cursor: 'pointer' });
 
-        // círculo de erro (inicialmente escondido)
-        this.erroCirculo = this.add.image(667, 654, 'erroCirculo')
-            .setScale(0.25)
-            .setDepth(3)
-            .setVisible(false);
+        // animação constante da lupa
+        this.tweens.add({
+            targets: this.lupa,
+            scale: 0.28,
+            duration: 600,
+            yoyo: true,
+            repeat: -1,
+            ease: 'Sine.easeInOut'
+        });
 
-        // clique na lupa mostra o círculo
+        // clique apenas mostra o círculo
         this.lupa.on('pointerdown', () => {
             this.erroCirculo.setVisible(true);
-
-            // pequena animação para destacar
-            this.tweens.add({
-                targets: this.lupa,
-                scale: 0.28,
-                duration: 600,
-                yoyo: true,
-                repeat: -1,
-                ease: 'Sine.easeInOut'
-            });
         });
     }
 
