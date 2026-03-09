@@ -13,7 +13,7 @@ import EmoFirstYes from './scenes/escolhas/EmoFirstYes.js';
 import EmoFirstNo from './scenes/escolhas/EmoFirstNo.js';
 import EmoGratidao from './scenes/escolhas/EmoGratidao.js';
 import EmDesenvolvimento from './scenes/escolhas/EmDesenvolvimento.js';
-import WelcomeScene from './scenes/tutorial/tutorialIntro.js';
+import WelcomeScene from './scenes/tutorial/WelcomeScene.js';
 import CutsceneInicial from './scenes/cutscene/cutsceneInicial.js';
 
 // adiciona as cenas ao config do jogo
