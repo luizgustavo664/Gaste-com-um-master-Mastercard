@@ -51,7 +51,7 @@ export default class MenuInicial extends Phaser.Scene {
 
             this.cameras.main.once("camerafadeoutcomplete", () => {
 
-                this.scene.start("WelcomeScene");
+                this.scene.start("CutsceneInicial");
 
             });
 
@@ -86,3 +86,4 @@ export default class MenuInicial extends Phaser.Scene {
     update() { }
 
 }
+

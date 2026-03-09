@@ -27,6 +27,29 @@ export default class Boot extends Phaser.Scene {
         //Personagem - ASSETS COMPARTILHADOS
         this.load.image('npcEmo', 'assets/images/personagens/personagemEmo.png');
 
+        // Cutscene inicial (imagens):
+        // os frames já estão na resolução final do jogo; apenas carregamos as texturas.
+        this.load.image('cenaUm', 'assets/images/cutscene/cenaUm.png');
+        this.load.image('cenaDois', 'assets/images/cutscene/cenaDois.png');
+        this.load.image('cenaTres', 'assets/images/cutscene/cenaTres.png');
+        this.load.image('cenaQuatro', 'assets/images/cutscene/cenaQuatro.png');
+        this.load.image('cenaCinco', 'assets/images/cutscene/cenaCinco.png');
+        // Botão visual para pular cutscene (substitui o texto antigo).
+        this.load.image('botaoPular', 'assets/images/cutscene/botao-pular.png');
+        // Cutscene inicial (áudios):
+        // cada arquivo é carregado separadamente para permitir controle fino de duração por código.
+        // Observação: no projeto a pasta é "sonsdojogo" (sem espaço no caminho físico).
+        this.load.audio('despertador', 'assets/images/cutscene/sonsdojogo/cenaAcordando/despertador.mp3');
+        this.load.audio('somSusto', 'assets/images/cutscene/sonsdojogo/cenaAcordando/somSusto.mp3');
+        this.load.audio('arrumandoCama', 'assets/images/cutscene/sonsdojogo/cenaAcordando/arrumandoCama.mp3');
+        this.load.audio('correndo', 'assets/images/cutscene/sonsdojogo/cenaCarro/correndo.mp3');
+        this.load.audio('abrindoCarro', 'assets/images/cutscene/sonsdojogo/cenaCarro/abrindoCarro.mp3');
+        this.load.audio('somCarroAndando', 'assets/images/cutscene/sonsdojogo/cenaTransito/somCarroAndando.mp3');
+        this.load.audio('somEngarrafamento', 'assets/images/cutscene/sonsdojogo/cenaTransito/engarrafamento.mp3');
+        this.load.audio('somTrabalho', 'assets/images/cutscene/sonsdojogo/cenaTrabalho/somTrabalho.mp3');
+        this.load.audio('somAlivio', 'assets/images/cutscene/sonsdojogo/cenaTrabalho/somAlivio.mp3');
+        this.load.audio('somElevador', 'assets/images/cutscene/sonsdojogo/cenaElevador/somElevador.mp3');
+
         //Elementos - ASSETS COMPARTILHADOS
         this.load.image('cartao', 'assets/images/ui/cartao.png');
         this.load.image('caixaDialogo', 'assets/images/ui/CaixaDialogoBlanck.png');
@@ -54,3 +77,4 @@ export default class Boot extends Phaser.Scene {
         this.scene.start('MenuInicial');
     }
 }
+
