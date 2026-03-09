@@ -44,12 +44,12 @@ export default class EmoGratidao extends Phaser.Scene {
 
     mostrarBotaoHome() {
         const { width, height } = this.scale;
-        this.buttonHome = this.add.image(width * 0.625, 650, 'buttonHome').setScale(1);
+        this.buttonHome = this.add.image(width * 0.625, 650, 'buttonHome').setScale(10);
         this.buttonHome.setInteractive().on('pointerdown', () => this.scene.start('EmDesenvolvimento'));
         this.tweens.add({
             targets: this.buttonHome,
-            scaleX: 1.2,
-            scaleY: 1.2,
+            scaleX: 5,
+            scaleY: 5,
             duration: 600,
             yoyo: true,
             repeat: -1,
