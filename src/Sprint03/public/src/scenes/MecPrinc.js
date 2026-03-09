@@ -39,8 +39,7 @@ export default class MecPrinc extends Phaser.Scene {
             velocidade: 40,
             som: 'blipEmo'
         });
-        this.blipEmo.iniciar("Olá, consultor, preciso comprar um amplificador, aqui estão meus dados.");
-        this.time.delayedCall(5000, () => {
+        this.blipEmo.iniciar("Olá, consultor, preciso comprar um amplificador, aqui estão meus dados.", () => {
             this.scene.start('EmoBotoesTutorial');
         });
     }

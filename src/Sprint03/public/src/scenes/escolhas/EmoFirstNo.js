@@ -3,6 +3,7 @@
 import DialogueBox from '../../objects/DialogueBox.js';
 import Draggable from '../../objects/Draggable.js';
 import { createBaseScene } from '../../utils/sceneHelpers.js';
+import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
 
 export default class EmoFirstNo extends Phaser.Scene {
     constructor() {
@@ -17,6 +18,7 @@ export default class EmoFirstNo extends Phaser.Scene {
     }
 
     create() {
+        this.opcoesMostradas = false;
         this.criarCenario();
         this.criarNPC();
         this.criarUI();
@@ -28,7 +30,7 @@ export default class EmoFirstNo extends Phaser.Scene {
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 
-    criarNPC() {}
+    criarNPC() { }
 
     criarUI() {
         const { width, height } = this.scale;
@@ -40,14 +42,19 @@ export default class EmoFirstNo extends Phaser.Scene {
             velocidade: 40,
             som: 'blipEmo'
         });
-        this.blipEmo.iniciar("Nossa, mas por que você reprovou a compra? Parecia uma escolha tão boa...");
-        this.time.delayedCall(5000, () => this.mostrarOpcoes());
+        this.blipEmo.iniciar("Nossa, mas por que você reprovou a compra? Parecia uma escolha tão boa...", () => this.mostrarOpcoes());
     }
 
     mostrarOpcoes() {
+        if (this.opcoesMostradas) return;
+        this.opcoesMostradas = true;
+
         const { width, height } = this.scale;
+
         this.buttonTouch = this.add.image(width - 100, height - 100, 'buttonTouch').setScale(10);
         this.buttonTouch.setInteractive().on('pointerdown', () => this.scene.start('EmoGratidao'));
+        this.input.keyboard.once('keydown-SPACE', () => this.scene.start('EmoGratidao'));
+
         this.tweens.add({
             targets: this.buttonTouch,
             scaleX: 5,
@@ -58,21 +65,35 @@ export default class EmoFirstNo extends Phaser.Scene {
             ease: 'Sine.easeInOut'
         });
 
-        this.add.image(width * 0.625, 650, 'dadosBancariosEmo').setScale(0.35);
-        this.lupa = new Draggable(this, 470, 440, 'lupa').setScale(0.25);
-        this.lupa.on('pointerdown', () => {
-            console.log("X:", this.lupa.x, "Y:", this.lupa.y);
+        // imagem dos dados
+        this.dadosBancarios = this.add.image(width * 0.625, 650, 'dadosBancariosEmo')
+            .setScale(0.35)
+            .setDepth(1);
+
+        new ZoomableImageComponent(this, this.dadosBancarios, {
+            zoomFactor: 1.5
         });
 
-        this.erroCirculo = this.add.image(667, 654, 'erroCirculo').setScale(0.25);
-        this.erroCirculo.setVisible(false);
-        this.input.on('dragstart', (pointer, gameObject) => {
-            if (gameObject === this.lupa) this.erroCirculo.setVisible(true);
+        this.lupa = this.add.image(470, 440, 'lupa')
+            .setScale(0.25)
+            .setDepth(2)
+            .setInteractive({ cursor: 'pointer' });
+
+        // animação constante da lupa
+        this.tweens.add({
+            targets: this.lupa,
+            scale: 0.28,
+            duration: 600,
+            yoyo: true,
+            repeat: -1,
+            ease: 'Sine.easeInOut'
         });
-        this.input.on('dragend', (pointer, gameObject) => {
-            if (gameObject === this.lupa) this.erroCirculo.setVisible(false);
+
+        // clique apenas mostra o círculo
+        this.lupa.on('pointerdown', () => {
+            this.erroCirculo.setVisible(true);
         });
     }
 
-    update() {}
+    update() { }
 }

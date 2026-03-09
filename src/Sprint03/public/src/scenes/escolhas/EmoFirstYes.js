@@ -12,6 +12,7 @@ export default class EmoFirstYes extends Phaser.Scene {
     }
 
     create() {
+        this.notificacaoMostrada = false;
         this.criarCenario();
         this.criarNPC();
         this.criarUI();
@@ -34,18 +35,20 @@ export default class EmoFirstYes extends Phaser.Scene {
 
     iniciarDialogo() {
         this.blipEmo = new DialogueBox(this, 500, 150, 600, { velocidade: 40, som: 'blipEmo' });
-        this.blipEmo.iniciar("Nossa, acho que seu celular apitou, você tem certeza que essa decisão está certa?");
-        this.time.delayedCall(5000, () => this.mostrarNotificacao());
+        this.blipEmo.iniciar("Nossa, acho que seu celular apitou, você tem certeza que essa decisão está certa?", () => this.mostrarNotificacao());
     }
 
     mostrarNotificacao() {
+        if (this.notificacaoMostrada) return;
+        this.notificacaoMostrada = true;
+
         const { width } = this.scale;
         this.notificacao = this.add.image(width * 0.625, 650, 'notificacao').setScale(1);
         this.notificacao.setInteractive().on('pointerdown', () => this.scene.start('EmoBotoesTutorial'));
         this.tweens.add({
             targets: this.notificacao,
-            scaleX: 8,
-            scaleY: 8,
+            scaleX: 1.3,
+            scaleY: 1.3,
             duration: 600,
             yoyo: true,
             repeat: -1,

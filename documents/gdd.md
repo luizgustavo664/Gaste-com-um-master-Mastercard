@@ -64,16 +64,17 @@ DOCK. Tendências 2026 no setor financeiro. Disponível em: https://dock.tech/fl
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2) 
 <!-- Seção 1.1.1.1 artefato 4 revisado por Dominique -->
 
-Ameaça de Novos Entrantes:
+**Ameaça de Novos Entrantes:**
 A ameaça de novos entrantes no setor em que o jogo da Mastercard está inserido pode ser considerada baixa. Criar uma empresa que concorra diretamente com a Mastercard exige alto investimento em tecnologia, segurança cibernética e infraestrutura global de processamento de pagamentos (DOCK, 2024). 
 Além disso, existem barreiras regulatórias impostas por órgãos como o Banco Central do Brasil, que regulam arranjos de pagamento e exigem forte conformidade regulatória (BANCO CENTRAL DO BRASIL, 2026; MATTOS FILHO, 2026). Outro fator relevante é a confiança da marca e as parcerias com bancos emissores no mundo todo. Segundo relatório da própria Mastercard, a empresa opera em mais de 200 países e territórios (MASTERCARD, 2026), o que demonstra elevada escala global e forte barreira de entrada. Assim, embora outras fintechs possam criar soluções digitais, competir diretamente no nível de bandeira global é difícil.
 
-Análise da Ameaça de Produtos ou Serviços Substitutos: 
+**Análise da Ameaça de Produtos ou Serviços Substitutos:** 
+
 A ameaça de substitutos, por outro lado, é mais significativa. No Brasil, o sistema de pagamentos instantâneos Pix, já representa parcela relevante das transações financeiras e reduz a dependência do cartão em algumas situações  (BANCO CENTRAL DO BRASIL, 2026). 	
 Somando a isso, carteiras digitais como PayPal e Apple Pay ampliam as opções de pagamento disponíveis ao consumidor (CAPITALONESHOPPING, 2026). Segundo estatísticas globais de redes de pagamento, alternativas digitais e métodos emergentes tendem a crescer em volume e participação de mercado (COINLAW, 2026). Criptomoedas também surgem como alternativa em determinados nichos.
 Esses substitutos podem reduzir parcialmente o poder das bandeiras tradicionais, especialmente em pagamentos do dia a dia. Portanto, a ameaça de substitutos é alta, pois oferecem conveniência e, em alguns casos, custos menores.
 
-Poder de barganha dos fornecedores:
+**Poder de barganha dos fornecedores:**
 O poder de barganha dos fornecedores é moderado. No caso da Mastercard, os principais fornecedores incluem bancos emissores, empresas de tecnologia, infraestrutura digital e desenvolvedores de software. Embora a Mastercard tenha grande poder econômico, ela depende de bancos parceiros para emitir cartões e expandir sua base de clientes  (WISE, 2026). 	
 Ademais, plataformas tecnológicas globais e sistemas de nuvem possuem relevância estratégica para a operação (DOCK, 2024). No entanto, devido ao porte da Mastercard e à sua capacidade de negociar em escala global, esses fornecedores dificilmente conseguem pressioná-la de forma significativa. Assim, o poder de barganha existe, mas é limitado.
 
@@ -81,8 +82,8 @@ Poder de barganha dos clientes:
 Já o poder de barganha dos clientes pode ser considerado moderado. A Mastercard, sendo uma rede de processamento de pagamentos e não um banco emissor  (WISE, 2026), considera seus clientes as instituições financeiras, fintechs e grandes corporações que emitem seus cartões e utilizam sua tecnologia. Bancos podem optar por trabalhar com mais de uma bandeira, como Visa e Mastercard simultaneamente, aumentando seu poder de negociação. Grandes varejistas também pressionam por redução de taxas de transação. 
 Nesse contexto, consumidores finais podem migrar para meios alternativos como Pix ou carteiras digitais (BANCO CENTRAL DO BRASIL, 2026). Dessa forma, embora a Mastercard tenha forte posição de mercado (QUARTR, 2026), seus clientes possuem alternativas viáveis, elevando seu poder de barganha.
 
-Rivalidade entre concorrentes existentes:
-A rivalidade entre os concorrentes no setor de pagamentos é alta, especialmente entre as grandes redes como Visa e Mastercard. Dados de 2025 mostram que a Visa detém cerca de 52,2% do mercado global de cartões por participação de mercado, enquanto a Mastercard representa aproximadamente 21,6% — uma diferença significativa, mas ainda assim indicativa de competição intensa, já que juntas dominam grande parte do setor (QUARTR, 2026).
+**Rivalidade entre concorrentes existentes:**
+A rivalidade entre os concorrentes no setor de pagamentos é alta, especialmente entre as grandes redes como Visa e Mastercard. Dados de 2025 mostram que a Visa detém cerca de 52,2% do mercado global de cartões por participação de mercado, enquanto a Mastercard representa aproximadamente 21,6%, uma diferença significativa, mas ainda assim indicativa de competição intensa, já que juntas dominam grande parte do setor (QUARTR, 2026).
 Essa posição de liderança das duas empresas é tão consolidada que, fora da China, Visa e Mastercard respondem por cerca de 90 % do processamento de pagamentos eletrônicos, ou seja, as duas empresas dominam a maior parte do mercado de forma conjunta, criando um cenário de forte rivalidade entre elas para manter e expandir participação (QUARTR, 2026).
 Adicionalmente, estatísticas de transações e volumes reforçam essa disputa: segundo análises setoriais, em setores de varejo, a Visa processa volumes mais elevados do que a Mastercard com grande domínio em transações físicas e online, ao mesmo tempo em que a Mastercard foca também em segmentos premium e mercados emergentes, o que intensifica a competição por nichos (PAVIC, 2026).
 Mesmo com esse domínio de mercado, outros players como a China UnionPay e fintechs como PayPal e Stripe estão crescendo em segmentos específicos ou integrando-se a novas formas de pagamento, o que pode aumentar a pressão competitiva no futuro. Embora esses concorrentes não superem diretamente Mastercard e Visa em escala global, eles contribuem para um ambiente competitivo mais dinâmico. Portanto a rivalidade é considerada alta (QUARTR, 2026).

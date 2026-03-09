@@ -2,6 +2,7 @@
 import DialogueBox from '../../objects/DialogueBox.js';
 import Draggable from '../../objects/Draggable.js';
 import { createBaseScene } from '../../utils/sceneHelpers.js';
+import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
 
 export default class EmoBotoesTutorial extends Phaser.Scene {
     constructor() {
@@ -15,6 +16,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     create() {
+        this.buttonsShown = false;
         this.criarCenario();
         this.criarNPC();
         this.criarUI();
@@ -27,7 +29,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 
-    criarNPC() {}
+    criarNPC() { }
 
     criarUI() {
         const { width, height } = this.scale;
@@ -48,8 +50,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             velocidade: 40,
             som: 'blipEmo'
         });
-        this.blipEmo.iniciar("O que acha dessa decisão, consultor? Aprova ou reprova a compra?");
-        this.time.delayedCall(5000, () => {
+        this.blipEmo.iniciar("O que acha dessa decisão, consultor? Aprova ou reprova a compra?", () => {
             this.showButtons();
         });
     }
@@ -61,6 +62,9 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     showButtons() {
+        if (this.buttonsShown) return;
+        this.buttonsShown = true;
+
         const { width, height } = this.scale;
         this.buttonNoRed = this.add.image(width - 130, height - 100, 'buttonNoRed').setScale(0.7);
         this.buttonNoRed.setInteractive().on('pointerdown', () => this.scene.start('EmoFirstNo'));
@@ -92,7 +96,11 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     mostrarQuadroDados() {
-        this.quadro = this.add.image(800, 650, 'quadroDados').setScale(0.35);
+
+        this.quadro = this.add.image(800, 650, 'quadroDados')
+            .setScale(0.35)
+            .setAlpha(0)
+
         this.tweens.add({
             targets: this.quadro,
             alpha: 1,
@@ -100,7 +108,11 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             duration: 400,
             ease: 'Back.Out'
         });
-    }
 
+        // comportamento de zoom
+        new ZoomableImageComponent(this, this.quadro, {
+            zoomFactor: 1.5
+        });
+    }
 
 }
