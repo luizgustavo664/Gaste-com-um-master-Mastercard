@@ -2,6 +2,7 @@
 import DialogueBox from '../../objects/DialogueBox.js';
 import Draggable from '../../objects/Draggable.js';
 import { createBaseScene } from '../../utils/sceneHelpers.js';
+import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
 
 export default class EmoBotoesTutorial extends Phaser.Scene {
     constructor() {
@@ -27,7 +28,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 
-    criarNPC() {}
+    criarNPC() { }
 
     criarUI() {
         const { width, height } = this.scale;
@@ -92,7 +93,11 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     mostrarQuadroDados() {
-        this.quadro = this.add.image(800, 650, 'quadroDados').setScale(0.35);
+
+        this.quadro = this.add.image(800, 650, 'quadroDados')
+            .setScale(0.35)
+            .setAlpha(0)
+
         this.tweens.add({
             targets: this.quadro,
             alpha: 1,
@@ -100,7 +105,11 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             duration: 400,
             ease: 'Back.Out'
         });
-    }
 
+        // comportamento de zoom
+        new ZoomableImageComponent(this, this.quadro, {
+            zoomFactor: 1.5
+        });
+    }
 
 }
