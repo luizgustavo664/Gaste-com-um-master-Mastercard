@@ -10,7 +10,7 @@ export default class MecPrinc extends Phaser.Scene {
 
     preload() {
         // carrega apenas assets exclusivos desta cena; o resto vem de Boot.js
-        this.load.image('quadroDados', 'assets/images/ui/quadro-dados.png');
+        this.load.image('quadroDados', 'assets/images/ui/quadroDados.png');
     }
 
     create() {
@@ -39,12 +39,16 @@ export default class MecPrinc extends Phaser.Scene {
             velocidade: 40,
             som: 'blipEmo'
         });
-        this.blipEmo.iniciar("Olá, consultor, preciso comprar um amplificador, aqui estão meus dados.", () => {
+        this.blipEmo.iniciar([
+            "Ei, você deve ser o novo consultor. Bem-vindo à empresa, eu sou sua chefe, me chamo Kátia.",
+            "Nosso trabalho é simples: os clientes vêm até você com um problema, e você precisa analisar as informações antes de tomar uma decisão.",
+            "Parece fácil… mas um pequeno erro pode custar caro.",
+        ], () => {
             this.scene.start('EmoBotoesTutorial');
         });
     }
 
-    update() {}
+    update() { }
 
 
 

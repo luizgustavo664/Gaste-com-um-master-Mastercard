@@ -56,7 +56,7 @@ export default class Boot extends Phaser.Scene {
         this.load.image('maquininha', 'assets/images/ui/maquininha.png');
         this.load.image('quadroDados', 'assets/images/ui/quadroDados.png');
         this.load.image("buttonTouch", "assets/images/ui/buttonTouch.png");
-        this.load.image('dadosBancariosEmo', 'assets/images/personagens/dadosBancariosEmo.png');
+        this.load.image('dadosBancariosEmo', 'assets/images/ui/quadroDados.png');
         this.load.image('lupa', 'assets/images/ui/lupa.png');
         this.load.image('erroCirculo', 'assets/images/ui/erroCirculo.png');
         this.load.image('buttonHome', 'assets/images/ui/buttonHome.png');

@@ -42,9 +42,9 @@ export default class ZoomableImageComponent {
             0x000000,
             0.5
         )
-        .setOrigin(0)
-        .setDepth(999)
-        .setInteractive({ cursor: 'pointer' })
+            .setOrigin(0)
+            .setDepth(999)
+            .setInteractive({ cursor: 'pointer' })
 
         this.overlay.on('pointerdown', () => this.zoomOut())
 
@@ -59,6 +59,8 @@ export default class ZoomableImageComponent {
             duration: 250,
             ease: 'Cubic.easeOut'
         })
+
+        this.scene.events.emit('zoomOpened')
 
     }
 
@@ -80,9 +82,12 @@ export default class ZoomableImageComponent {
                 this.image.setDepth(0)
 
                 this.isZoomed = false
+
+                // dispara evento para a scene
+                this.scene.events.emit('zoomClosed')
+
             }
         })
 
     }
-
 }
