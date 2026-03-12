@@ -13,7 +13,7 @@ export default class EmoFirstNo extends Phaser.Scene {
     preload() {
         // Assets comuns carregados em Boot.js
         //Elementos específicos desta cena
-        this.load.image('dadosBancariosEmo', 'assets/images/personagens/dadosBancariosEmo.png');
+        this.load.image('dadosBancariosEmo', 'assets/images/ui/quadroDados.png');
         this.load.image('lupa', 'assets/images/ui/lupa.png');
     }
 

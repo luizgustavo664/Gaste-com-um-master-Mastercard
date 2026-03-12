@@ -10,9 +10,6 @@ export default class DialogueBox {
         this.current = 0;
         this.finished = false;
 
-        this.pointerListener = () => this.advance();
-        scene.input.on('pointerdown', this.pointerListener);
-
         this.spaceDown = (event) => {
             if (event && event.repeat) return;
             this.advance();
@@ -77,7 +74,6 @@ export default class DialogueBox {
 
     destroy() {
         if (this.timer) this.timer.remove();
-        this.scene.input.off('pointerdown', this.pointerListener);
         this.scene.input.keyboard.off('keydown-SPACE', this.spaceDown);
         this.texto.destroy();
     }
