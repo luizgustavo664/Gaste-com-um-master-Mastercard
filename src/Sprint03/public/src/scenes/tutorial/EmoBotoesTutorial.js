@@ -1,4 +1,3 @@
-// Cena tutorial mostrando Emo com botões sim/não; jogador aprende a aprovar ou reprovar uma compra
 import DialogueBox from '../../objects/DialogueBox.js';
 import Draggable from '../../objects/Draggable.js';
 import { createBaseScene } from '../../utils/sceneHelpers.js';
