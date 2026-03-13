@@ -697,6 +697,26 @@ Durante a Sprint 3, o foco do desenvolvimento foi a implementação do tutorial 
 O tutorial foi projetado como um treinamento dentro da narrativa do jogo, conduzido pela chefe Kátia, personagem responsável por orientar o novo consultor financeiro em seu primeiro dia de trabalho. Durante essa sequência, o jogador aprende a utilizar os principais elementos da interface, como a análise de dados bancários, interação com objetos da mesa e o sistema de decisão entre aprovar ou rejeitar uma proposta financeira.
 
 A estrutura do tutorial foi inspirada em jogos de análise documental, como Papers, Please, nos quais o jogador aprende as mecânicas gradualmente por meio de interações diretas com o ambiente de trabalho e instruções de um personagem guia.
+## Estrutura do código da cutscene
+<Img src="./assets/imagenssecao4/tela1.png"
+
+<Img src="./assets/imagenssecao4/tela2.png"
+
+<Img src="./assets/imagenssecao4/tela3.png"
+
+<Img src="./assets/imagenssecao4/tela5.png"
+
+<Img src="./assets/imagenssecao4/tela6.png"
+
+<Img src="./assets/imagenssecao4/cena7.png"
+
+<Img src="./assets/imagenssecao4/cena8.png"
+
+<Img src="./assets/imagenssecao4/cena9.png"
+
+<Img src="./assets/imagenssecao4/cena10.png"
+
+<Img src="./assets/imagenssecao4/cena11.png"
 
 O desing de Kátia foi feito a partir de um pacote assets e editado em editores online <br>
 Assets utilizados:<br>
