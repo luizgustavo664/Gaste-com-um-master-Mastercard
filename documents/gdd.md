@@ -746,9 +746,13 @@ Observação: <br>
 O tutorial está sujeito a alterações e à adição de novas mecânicas conforme o desenvolvimento do jogo evoluir.
 
 Código da mecânica de zoom:
+
+
 <img src= "./assets/imagenssecao3/zoom1.png">
 <img src= "./assets/imagenssecao3/zoom2.png">
 <img src= "./assets/imagenssecao3/zoom3.png">
+
+
 Exemplo da mecânica de zoom:
 <img src= "./assets/imagenssecao3/mecanicaZoom.png">
 
