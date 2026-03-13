@@ -204,29 +204,26 @@ Para tornar a experiência mais próxima da realidade, o jogo apresenta diferent
 
 # <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)    
 <!-- Seção 2 artefato 3 revisado por Dominique -->
-## 2.1. Objetivos do Jogo (sprint 2)
+O objetivo desta seção é contextualizar a experiência do jogo, apresentando sua visão geral, incluindo objetivos, principais características, gênero, plataforma, número de jogadores e inspirações utilizadas na construção da proposta.
 
-*O objetivo geral do jogo é educar financeiramente o jogador por meio de situações simuladas de decisão de compra, ensinando de forma interativa e lúdica como administrar seu dinheiro,escolher a forma de pagamento mais adequada e compreender suas vantagens e desvantagens.*
+## 2.1. Objetivos do Jogo (sprint 2)
+O objetivo geral do jogo é educar financeiramente o jogador por meio de situações simuladas de decisão de compra, ensinando de forma interativa e lúdica como administrar seu dinheiro,escolher a forma de pagamento mais adequada e compreender suas vantagens e desvantagens.
 
 ## 2.2. Características do Jogo (sprint 2)
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
-
-*Simulação, point and click, educacional e deskjob.*
+O gênero do jogo foi feito a partir da combinação de alguns estilos, que tornam a experiência proposta mais completa. O jogo inclui elementos de simulação, pois retrata situações financeiras que podem ocorrer diariamente. Também apresenta características de point and click, uma vez que o jogador interage com a interface através de escolhas feitas na tela para tomar decisões com base na análise de informações. Além disso, possui um caráter educacional, pois tem como objetivo ensinar conceitos de educação financeira no decorrer da experiência. Gaste como um Master também se aproxima do estilo deskjob, no qual o jogador cumpre atividades relacionadas a um ambiente de trabalho, recriando a rotina de um consultor financeiro que avalia situações de clientes.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
-
-*Mobile,para android e apple.*
+O jogo foi desenvolvido para plataforma web, permitindo que seja acessado diretamente pelo navegador. A escolha dessa plataforma foi feita por conta da facilidade de acesso e principalmente pela possibilidade de alcançar o público-alvo de forma ampla, sem a necessidade de instalação de aplicativos. Esse tipo de formato traz alguns tipos de vantagem, sendo uma delas como proporcionar uma experiência muito mais interativa e acessível para os jogadores. 
 
 ### 2.2.3. Número de jogadores (sprint 2)
-
-*Um jogador.*
+O jogo foi projetado para um único jogador, que assume o papel de um consultor financeiro responsável por analisar as solicitações de diferentes clientes. Durante a experiência, o jogador deve avaliar e entender as informações financeiras apresentadas e tomar decisões que podem impactar positivamente ou negativamente os indicadores como satisfação do cliente, risco de endividamento e reputação profissional. Desse jeito, a experiência se torna focada unicamente na tomada de decisão individual e no aprendizado contínuo do jogador.
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
-
-*Papers Please - Jogador controla um agente de fronteira que analisa documentos para decidir a entrada de uma pessoa no país. Nos inspiramos na mecânica de análise de documentos para criar a mecânica principal do nosso jogo.
-Quarantine Zone - Segurança de uma base de quarentena durante um apocalipse zumbi que verifica uma fila de pessoas que querem entrar na base. Seguimos a mesma ideia de uma fila de personagens que esperam por uma análise, mas no nosso caso será uma análise para uma possível compra.*
-
+Unimos elementos de dois jogos diferentes que consideramos interessantes para o desenvolvimento do Gaste como um Master. Usamos características específicas de cada um com o objetivo de adaptar as mecânicas para um contexto educacional. 
+A primeira inspiração para o jogo foi Papers, Please, onde o jogador assume o papel de um agente de imigração responsável por analisar documentos e decidir se uma pessoa (NPC’s) pode ou não entrar em um país. A mecânica de análise de informações e tomada de decisão foi a principal referência para a construção da mecânica do nosso jogo.
+Outra inspiração foi Quarantine Zone, no qual o jogador atua como segurança de uma base durante um apocalipse zumbi, analisando uma fila de pessoas que desejam entrar no local. A dinâmica de observar personagens em fila e avaliar cada caso individualmente inspirou a estrutura de atendimento do jogo, onde diferentes clientes aguardam para que o consultor avalie suas demandas.
 
 # <a name="c3"></a>3. Game Design (sprints 2 e 3)
 
@@ -371,8 +368,7 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 
 ## 3.6. Regras do jogo (sprint 3)
 
-1. Objetivo do Jogo
-- O jogador assume o papel de um consultor financeiro e deve orientar clientes na tomada de decisões financeiras responsáveis, buscando equilibrar:
+1. Objetivo do Jogo - O jogador assume o papel de um consultor financeiro e deve orientar clientes na tomada de decisões financeiras responsáveis, buscando equilibrar:
     - Satisfação do cliente
     - Risco de endividamento
     - Sustentabilidade financeira
