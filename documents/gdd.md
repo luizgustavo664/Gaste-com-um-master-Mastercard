@@ -514,7 +514,7 @@ maquininha para fazer a efetuação de um pagamento.
   
 Celular: O celular é a ferramenta que ajuda o jogador a entender as opções disponíveis e tomar decisões conscientes durante as fases. Sempre que surgir uma situação financeira, o jogador poderá usar o celular para consultar explicações rápidas sobre cada forma de pagamento e seus impactos. Na tela de mecânicas, aparecem as opções de Crédito, Débito, Pré-pago e Juros. Ao tocar em cada botão, o jogador recebe uma explicação clara sobre como aquela opção funciona, quando é mais indicada e quais podem ser suas consequências. O botão Crédito explica sobre compras parceladas e a possibilidade de cobrança de juros. O débito mostra que o valor sai diretamente do saldo disponível. O Pré-pago apresenta a ideia de gastar apenas o valor previamente carregado. Já a opção Juros explica o que acontece quando há atraso ou uso excessivo do crédito.
 
-
+<img src="documents/assets/mecanicas-secao3/mec-celular.png">
 Lupa: O jogador consegue usar a lupa para observar o erro de uma decisão e ter uma observação maior a partir do uso da notificação do celular.
 
 Zoom: O jogador consegue inspecionar os dados do cliente para conferir com maior clareza suas informações e melhor visibilidade.
