@@ -746,12 +746,12 @@ Observação: <br>
 O tutorial está sujeito a alterações e à adição de novas mecânicas conforme o desenvolvimento do jogo evoluir.
 
 Código da mecânica de zoom:
-<Img src= "./assets/imagenssecao4/zoom1.png">
-<Img src= "./assets/imagenssecao4/zoom2.png">
-<Img src= "./assets/imagenssecao4/zoom3.png">
+<Img src="./assets/imagenssecao3/zoom1.png"
+<Img src="./assets/imagenssecao3/zoom2.png"
+<Img src="./assets/imagenssecao3/zoom3.png"
 
 Exemplo da mecânica de zoom:
-<Img src= "./assets/imagenssecao4/mecanicaZoom.png">
+<img src= "./assets/imagenssecao3/mecanicaZoom.png">
 
 A mecânica de zoom foi Implementada para auxiliar o jogador a enxergar os dados do cliente, e decidir se aprovará ou reprovará o pedido.
  
