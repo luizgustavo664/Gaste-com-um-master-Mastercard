@@ -47,7 +47,7 @@ Rafael Morgado Ferreira
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprints 1 a 4)
+# <a name="c1"></a>1. Introdução (sprints 1 a 4) <!-- Seção 1 revisada por Luca após feedback da sprint 2 -->
 
 ## 1.1. Plano Estratégico do Projeto
 
