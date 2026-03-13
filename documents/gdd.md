@@ -684,7 +684,7 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
-<img src="./assets/imagenssecao3/DiagramaFinal.png">   <!-- Revisado por Luiz Gustavo e Arthur -->
+<img src="./assets/imagenssecao3/DiagramaFinal.png">   <!-- Revisado por Luiz Gustavo, Arthur e Dominique -->
 
 Diagrama do que foi implementado nessa sprint
 
