@@ -762,9 +762,9 @@ A mecânica de zoom foi Implementada para auxiliar o jogador a enxergar os dados
  
 ## Implementação do botão de voltar
 O botão permite que o jogador retorne à do menu principal. Sua função principal é facilitar a navegação, corrigir escolhas rapidamente e melhorar a usabilidade do sistema. Ao ser acionado, o botão cancela a ação atual de navegação e restaura a tela anterior, mantendo a experiência mais intuitiva e organizada.
-<img src="./assets/imagemsecao4/codigo_1_botao.png">
-<img src="./assets/imagemsecao4/codigo_2_botao.png">
-<img src="./assets/imagemsecao4/tela_vscode_em_desenvolvimento.png">
+<img src="./documents/assets/imagenssecao4/Código_1_botão.png">
+<img src="./documents/assets/imagenssecao4/Código_2_botão.png">
+<img src="./documents/assets/imagenssecao4/Tela_Vscode_em_desenvolvimento.png">
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
