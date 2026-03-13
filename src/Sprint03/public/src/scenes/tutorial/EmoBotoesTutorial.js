@@ -10,12 +10,10 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
 
     preload() {
         // Assets comuns carregados em Boot.js
-        this.load.image('quadroDados', 'assets/images/ui/quadroDados.png');
-        this.load.image('seta', 'assets/images/ui/seta.png');
+
     }
 
     create() {
-        this.cartao = null;
         this.cartao = null;
         this.buttonsShown = false;
         this.criarCenario();
@@ -65,24 +63,11 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         this.blipEmo.iniciar([
             "Antes de aprovar qualquer coisa, confira se os dados estão corretos.",
             "Compare as informações e veja se não há inconsistências.",
-            "Se estiver tudo certo, você aprova. Se algo parecer errado… você rejeita."
+            "Se estiver tudo certo, pressione o botão verde para aprovar.",
+            "Se encontrar algum problema, pressione o botão vermelho para rejeitar."
         ], () => {
 
-            this.simularCliente();
-
-        });
-
-    }
-
-    simularCliente() {
-
-        this.blipEmo.iniciar([
-            "Certo, vamos fazer um teste rápido.",
-            "Vou fingir que sou um cliente.",
-            "Analise o pedido dele e tome uma decisão."
-        ], () => {
-
-            this.showButtons(); // libera os botões depois da explicação
+            this.showButtons();
 
         });
 
@@ -109,20 +94,12 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             .setScale(0.12)
             .setDepth(2);
 
-
-        // cartão acima da seta
-        this.cartao = new Draggable(this, 200, 650, 'cartao')
-            .setScale(0.12)
-            .setDepth(2);
-
         this.cartao.angle = 90;
-
 
         this.quadroAberto = false;
     }
 
     showButtons() {
-
         if (this.buttonsShown) return;
         this.buttonsShown = true;
 
@@ -143,8 +120,42 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             ease: 'Back.Out'
         });
 
-        this.buttonNoRed.setInteractive().on('pointerdown', () => this.scene.start('EmoFirstNo'));
-        this.buttonYesGreen.setInteractive().on('pointerdown', () => this.scene.start('EmoFirstYes'));
+        this.buttonNoRed.setInteractive().on('pointerdown', () => {
+            this.scene.start('SimularCli');
+        });
+        this.buttonYesGreen.setInteractive().on('pointerdown', () => {
+            this.scene.start('SimularCli');
+        });
+    }
+
+    mostrarQuadroDados() {
+
+        this.quadro = this.add.image(800, 650, 'quadroDados')
+            .setScale(0.35)
+            .setAlpha(0)
+
+        this.tweens.add({
+            targets: this.quadro,
+            alpha: 1,
+            scale: 0.35,
+            duration: 400,
+            ease: 'Back.Out'
+        });
+
+        new ZoomableImageComponent(this, this.quadro, {
+            zoomFactor: 1.5
+        });
+
+        // espera o jogador fechar o zoom
+        this.events.once('zoomClosed', () => {
+
+            // avança o diálogo
+            this.blipEmo.advance();
+
+            // inicia a explicação da mecânica
+            this.explicarMecanica();
+
+        });
 
     }
 
@@ -176,34 +187,5 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             }
         }
     }
-    mostrarQuadroDados() {
 
-        this.quadro = this.add.image(800, 650, 'quadroDados')
-            .setScale(0.35)
-            .setAlpha(0)
-
-        this.tweens.add({
-            targets: this.quadro,
-            alpha: 1,
-            scale: 0.35,
-            duration: 400,
-            ease: 'Back.Out'
-        });
-
-        new ZoomableImageComponent(this, this.quadro, {
-            zoomFactor: 1.5
-        });
-
-        // espera o jogador fechar o zoom
-        this.events.once('zoomClosed', () => {
-
-            // avança o diálogo
-            this.blipEmo.advance();
-
-            // inicia a explicação da mecânica
-            this.explicarMecanica();
-
-        });
-
-    }
 }
