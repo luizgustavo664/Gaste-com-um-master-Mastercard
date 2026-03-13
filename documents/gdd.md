@@ -334,6 +334,18 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 
 ## 3.4. Inventário e Bestiário (sprint 3)
 
+No estado atual do projeto, o jogo não possui sistema de inventário nem bestiário implementados.
+
+O design do jogo foi focado em mecânicas centrais de gameplay, não sendo necessário armazenar itens coletáveis nem registrar criaturas ou inimigos encontrados pelo jogador.
+
+Dessa forma:
+
+Inventário: Não há coleta ou armazenamento de itens durante a jogabilidade.
+
+Bestiário: O jogo não possui sistema de registro ou catalogação de inimigos/criaturas.
+
+Esses sistemas podem ser considerados para versões futuras caso haja expansão do conteúdo ou introdução de novos elementos de progressão.
+
 ### 3.4.1. Inventário
 
 *\<opcional\> Caso seu jogo utilize itens ou poderes para os personagens obterem, descreva-os aqui, indicando títulos, imagens, meios de obtenção e funções no jogo. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
