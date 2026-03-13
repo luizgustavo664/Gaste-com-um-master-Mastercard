@@ -465,7 +465,7 @@ Indica o nível de exposição do cliente a problemas financeiros com base nas d
     - Itens de customização
     - Pontuação bônus
 
- 10. Barra de Progressão
+10. Barra de Progressão
 - O jogo possui uma barra de progressão que representa o desempenho do jogador ao longo de cada dia de atendimento.
 - A barra começa vazia no início do dia e é preenchida conforme o jogador toma decisões corretas durante os atendimentos.
 - Cada decisão correta preenche 20% da barra. Decisões incorretas não aumentam o progresso.
@@ -674,6 +674,45 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 Durante o desenvolvimento da versão intermediária do jogo, foi realizada uma organização estrutural das pastas, separadas por sprint, além de uma organização das imagens, separadas por seção, e uma separação das classes auxiliares. Em relação ao jogo, foi implementada uma mecânica de zoom, adicionada para auxiliar o usuário a ler os dados do cliente, sendo acionada quando clicada. Foi adicionada também uma cutscene, implementada logo após o usuário clicar no botão de jogar, na tela inicial, ela tem o propósito de dar uma maior fluidez ao jogo, mantendo o jogador engajado. Após a cutscene, foi implementado um tutorial, que explica as mecânicas do jogo e dar uma imersão inicial ao jogador no mercado financeiro. Como próximos passos, pretendemos implementar novos NPCs, e com eles novos diálogos, além da tela de fim do dia, incluindo uma tela de feedback.
+## Reorganização do código/estrutura de pasta
+Logo no início da sprint a estrutura de pasta do jogo foi reorganizada, tanto para o GDD quanto para o código foi adicionado uma pasta com subpastas para a melhor distribuição de assets e o código foi otimizado e padronizado em CamelCase. <br>
+Exemplo: <Img src="./assets/imagenssecao4/Estruturadeassets.png" width="25%">
+## Tutorial <!--Feito por Luiz-->
+Durante a Sprint 3, o foco do desenvolvimento foi a implementação do tutorial inicial do jogo, responsável por introduzir o jogador às mecânicas principais de interação e análise financeira. Essa etapa é fundamental para garantir que o jogador compreenda o funcionamento do sistema antes de iniciar os atendimentos reais com os clientes.
+
+O tutorial foi projetado como um treinamento dentro da narrativa do jogo, conduzido pela chefe Kátia, personagem responsável por orientar o novo consultor financeiro em seu primeiro dia de trabalho. Durante essa sequência, o jogador aprende a utilizar os principais elementos da interface, como a análise de dados bancários, interação com objetos da mesa e o sistema de decisão entre aprovar ou rejeitar uma proposta financeira.
+
+A estrutura do tutorial foi inspirada em jogos de análise documental, como Papers, Please, nos quais o jogador aprende as mecânicas gradualmente por meio de interações diretas com o ambiente de trabalho e instruções de um personagem guia.
+
+O desing de Kátia foi feito a partir de um pacote assets e editado em editores online <br>
+Assets utilizados:<br>
+BATAREYA. Pixel Art Retro Portraits – Human Pack (50 Portraits). Disponível em:
+https://batareya.itch.io/pixel-art-retro-portraits-human-pack-50-portraits
+Acesso em: 10 mar. 2026.
+
+Ferramentas utilizadas <br>
+Photopea. Editor de imagens online utilizado para modificar a aparência da personagem Kátia. <br>
+Piskel. Editor de imagens online e usado para criar sprites, foi também usado para alterar a aparência da personagem Kátia.
+<br>
+Kátia: <Img src="./assets/imagenssecao4/chefeKatia.png" width="25%">  Exemplo de diálogo: <Img src="./assets/imagenssecao4/exemploDialogo.png" width="35%"> 
+
+Estrura de pasta do tutorial: src/ <br>
+Sprint03/ <br>
+public/<br>
+src/<br>
+scenes/<br>
+tutorial/<br>
+EmoBotoesTutorial.js<br>
+FeedbackBom.js<br>
+FeedbackRuim.js<br>
+SimularCli.js<br>
+WelcomeScene.js<br>
+
+Observação: <br>
+O tutorial está sujeito a alterações e à adição de novas mecânicas conforme o desenvolvimento do jogo evoluir.
+
+
+
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
 *Descreva e ilustre aqui o desenvolvimento da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e planos futuros.*
