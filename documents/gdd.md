@@ -506,11 +506,22 @@ Indica o nível de exposição do cliente a problemas financeiros com base nas d
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
-*Descreva aqui as formas de controle e interação que o jogador tem sobre o jogo: quais os comandos disponíveis, quais combinações de comandos, e quais as ações consequentes desses comandos. Utilize listas ou tabelas para organizar esta seção.*
+Arraste do cartão: O jogador consegue arrastar o cartão do cliente para dentro da
+maquininha para fazer a efetuação de um pagamento.
 
-*Ex. Em um jogo de plataforma 2D para desktop, o jogador pode usar as teclas WASD para mecânicas de andar, mirar para cima, agachar, e as teclas JKL para atacar, correr, arremesar etc.*
+Celular: O celular é a ferramenta que ajuda o jogador a entender as opções disponíveis e tomar decisões conscientes durante as fases. Sempre que surgir uma situação financeira, o jogador poderá usar o celular para consultar explicações rápidas sobre cada forma de pagamento e seus impactos. Na tela de mecânicas, aparecem as opções de Crédito, Débito, Pré-pago e Juros. Ao tocar em cada botão, o jogador recebe uma explicação clara sobre como aquela opção funciona, quando é mais indicada e quais podem ser suas consequências. O botão Crédito explica sobre compras parceladas e a possibilidade de cobrança de juros. O débito mostra que o valor sai diretamente do saldo disponível. O Pré-pago apresenta a ideia de gastar apenas o valor previamente carregado. Já a opção Juros explica o que acontece quando há atraso ou uso excessivo do crédito.
+Lupa: O jogador consegue usar a lupa para observar o erro de uma decisão e ter uma observação maior a partir do uso da notificação do celular.
 
-*Ex. Em um jogo de puzzle para celular, o jogador pode tocar e arrastar sobre uma peça para movê-la sobre o tabuleiro, ou fazer um toque simples para rotacioná-la*
+Zoom: O jogador consegue inspecionar os dados do cliente para conferir com maior clareza suas informações e melhor visibilidade.
+
+Escolha de decisão: O jogador consegue aprovar a decisão do cliente como certa ou errada.
+
+Sistema do fim do dia: O jogador consegue ver sua devida pontuação após passar por todos os clientes do dia, sendo visível se ajudou ou não o cliente, quantos foram ajudados e dinheiro ganho.
+
+Clique: O jogador consegue interagir com certos objetos ao clicar na tela.
+
+Apertar espaço para avançar diálogos: Com isso, o jogador pode ler os diálogos com calma e pular quando quiser.
+
 
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
