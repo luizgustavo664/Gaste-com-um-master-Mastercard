@@ -62,7 +62,7 @@ export default class Boot extends Phaser.Scene {
         this.load.image('buttonHome', 'assets/images/ui/buttonHome.png');
         this.load.image('ideia', 'assets/images/ui/lightbulb.png');
         this.load.image('card', 'assets/images/ui/creditCard.png');
-
+        this.load.image('seta', 'assets/images/ui/seta.png');
         //Audio - ASSETS COMPARTILHADOS
         this.load.audio('blipEmo', 'assets/audio/audioEmo.mp3');
         this.load.audio('bipMaquininha', 'assets/audio/bipMaquininha.mp3');

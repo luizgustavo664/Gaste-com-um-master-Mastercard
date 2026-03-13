@@ -15,9 +15,12 @@ import EmoGratidao from './scenes/escolhas/EmoGratidao.js';
 import EmDesenvolvimento from './scenes/escolhas/EmDesenvolvimento.js';
 import WelcomeScene from './scenes/tutorial/WelcomeScene.js';
 import CutsceneInicial from './scenes/cutscene/cutsceneInicial.js';
+import SimularCli from './scenes/tutorial/SimularCli.js';
+import FeedbackBom from './scenes/tutorial/FeedbackBom.js';
+import FeedbackRuim from './scenes/tutorial/FeedbackRuim.js';   
 
 // adiciona as cenas ao config do jogo
-gameConfig.scene = [Boot, MenuInicial, CutsceneInicial, WelcomeScene, MecPrinc, EmoBotoesTutorial, EmoFirstYes, EmoFirstNo, EmoGratidao, EmDesenvolvimento,];
+gameConfig.scene = [Boot, MenuInicial, CutsceneInicial, WelcomeScene, MecPrinc, EmoBotoesTutorial, EmoFirstYes, EmoFirstNo, EmoGratidao, EmDesenvolvimento, SimularCli, FeedbackBom, FeedbackRuim];
 
 // cria e inicia o jogo
 const game = new Phaser.Game(gameConfig);

@@ -1,4 +1,3 @@
-// Cena tutorial mostrando Emo com botões sim/não; jogador aprende a aprovar ou reprovar uma compra
 import DialogueBox from '../../objects/DialogueBox.js';
 import Draggable from '../../objects/Draggable.js';
 import { createBaseScene } from '../../utils/sceneHelpers.js';
@@ -16,6 +15,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     create() {
+        this.cartao = null;
         this.cartao = null;
         this.buttonsShown = false;
         this.criarCenario();
@@ -109,7 +109,14 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             .setScale(0.12)
             .setDepth(2);
 
+
+        // cartão acima da seta
+        this.cartao = new Draggable(this, 200, 650, 'cartao')
+            .setScale(0.12)
+            .setDepth(2);
+
         this.cartao.angle = 90;
+
 
         this.quadroAberto = false;
     }
