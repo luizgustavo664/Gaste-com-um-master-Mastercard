@@ -564,12 +564,16 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 
 \# | pré-condição | descrição do teste | pós-condição 
 --- | --- | --- | --- 
-1 | posicionar o jogo na tela de abertura | Testar botão (configurações) da tela de início | Jogo deve transicionar para a tela “em desenvolvimento”
+1 | Posicionar o jogo na tela de abertura | Testar botão (configurações) da tela de início | Jogo deve transicionar para a tela “em desenvolvimento”
 2 | Jogo deve estar posicionado na tela de desenvolvimento | Clicar no botão “Voltar” da tela de desenvolvimento para ver se está funcional | Jogo deve voltar para a tela inicial
-3 | Posicionar jogo na tela inicial novamente | Ver se botão “Jogar” está completamente funcional | Jogo deve ir para a tela de mecânicas e o diálogo do primeiro cliente deve aparecer com a proposta para o usuário
-4 | Deve estar na tela de analisar a proposta do cliente | Arrastar o cartão para a maquininha do cenário da tela | Aparecer uma tela pop-up com descrições financeiras do cliente e uma opção de aprovar ou reprovar o gasto
-5 | Tela posicionada com as informações do cliente e uma opção de aprovação ou não | Testar se o botão de aprovação está funcional | Caso seja a decisão correta, aparecerá uma janela pop up com as opções do porquê da escolha. Caso seja errada, aparecer uma mensagem do cliente dando um feedback e um botão de tentar novamente
-6 | Tela posicionada na parte onde o usuário explica o porquê da sua escolha | Ver se quando ele escolhe a explicação certa um botão de voltar ao início aparece | Assim que clicar no botão, deve levar a tela “jogo em desenvolvimento”
+3 | Posicionar jogo na tela inicial novamente | Ver se botão “Jogar” está completamente funcional | Jogo deve ir diretamente para a cutscene 
+4 | Tela de cutscene deve estar rodando| Testar botão de "pular" a cutsecene |Jogo deve ir para uma tela preta com "tutorial" escrito no meioe diretamente para a tela de mecânicas e o diálogo de tutorial deve aparecer, com explicações de como o jogo funciona e como usar cada mecânica
+5 | Deve estar na tela de analisar a proposta do cliente | Arrastar o cartão para a maquininha do cenário da tela | Aparecer uma tela pop-up com descrições financeiras do cliente e uma opção de aprovar ou reprovar o gasto
+6 | Tela de mecânicas gerais | Testar a mecânica do zoom para ver se está funcional | Um zoom nos gastos do clinete deveria ser implementado
+7 | Estar no zoom com as informações do cliente | Testar se quando clicar fora é funcional | Deveria voltar a tela geral de mecânicas junto com as informações do cliente
+8 | Posicionar na tela geral das mecânicas | Testar se o botão de aprovação está funcional | Caso esteja, o "guia" deveria simular um cliente para o usuário com um problem como se fosse de um cliente
+9 | Caso seja a decisão correta, aparecerá uma janela pop up com as opções do porquê da escolha. Caso seja errada, aparecer uma mensagem do cliente dando um feedback e um botão de tentar novamente
+10 | Tela posicionada na parte onde o usuário explica o porquê da sua escolha | Ver se quando ele escolhe a explicação certa um botão de voltar ao início aparece | Assim que clicar no botão, deve levar a tela “jogo em desenvolvimento”
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
