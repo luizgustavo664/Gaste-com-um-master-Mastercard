@@ -819,9 +819,7 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 5 | Deve estar na tela de analisar a proposta do cliente | Arrastar o cartão para a maquininha do cenário da tela | Aparecer uma tela pop-up com descrições financeiras do cliente e uma opção de aprovar ou reprovar o gasto
 6 | Tela de mecânicas gerais | Testar a mecânica do zoom para ver se está funcional | Um zoom nos gastos do clinete deveria ser implementado
 7 | Estar no zoom com as informações do cliente | Testar se quando clicar fora é funcional | Deveria voltar a tela geral de mecânicas junto com as informações do cliente
-8 | Posicionar na tela geral das mecânicas | Testar se o botão de aprovação está funcional | Caso esteja, o "guia" deveria simular um cliente para o usuário com um problem como se fosse de um cliente
-9 | Caso seja a decisão correta, aparecerá uma janela pop up com as opções do porquê da escolha. Caso seja errada, aparecer uma mensagem do cliente dando um feedback e um botão de tentar novamente
-10 | Tela posicionada na parte onde o usuário explica o porquê da sua escolha | Ver se quando ele escolhe a explicação certa um botão de voltar ao início aparece | Assim que clicar no botão, deve levar a tela “jogo em desenvolvimento”
+8 | Posicionar na tela geral das mecânicas | Testar se o botão de aprovação está funcional | Caso esteja, o "chefe" deveria falar palavras inspiradoras e que o usuário acertou. Caso contrário, deveria incentivar o jogador a acertar da próxima.
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
