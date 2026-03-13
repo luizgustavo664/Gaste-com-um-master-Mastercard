@@ -754,6 +754,8 @@ Código da mecânica de zoom:
 
 
 Exemplo da mecânica de zoom:
+
+
 <img src= "./assets/imagenssecao3/mecanicaZoom.png">
 
 A mecânica de zoom foi Implementada para auxiliar o jogador a enxergar os dados do cliente, e decidir se aprovará ou reprovará o pedido.
