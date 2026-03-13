@@ -371,11 +371,155 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 
 ## 3.6. Regras do jogo (sprint 3)
 
-*Descreva aqui as regras do seu jogo: objetivos/desafios, meios para se conseguir alcançar*
+1. Objetivo do Jogo
+O jogador assume o papel de um consultor financeiro e deve orientar clientes na tomada de decisões financeiras responsáveis, buscando equilibrar:
+Satisfação do cliente
+Risco de endividamento
+Sustentabilidade financeira
+O objetivo é concluir os 5 dias de consultoria com reputação positiva e risco controlado.
+ 
+2. Estrutura Geral
+O jogo é dividido em 5 dias de atendimento.
+A cada dia, há uma fila de clientes (NPCs).
+Cada cliente apresenta um cenário financeiro podendo envolver: 
+compras
+dívidas
+parcelamentos
+investimentos
+gestão de gastos
+O jogador analisa os dados e toma uma decisão.
+O sistema calcula os impactos automaticamente e apresenta um feedback educativo explicando o resultado.
 
-*Ex. O jogador deve pilotar o carro e conseguir terminar a corrida dentro de um minuto sem bater em nenhum obstáculo.*
+3. Regras Financeiras
+Débito
+Só pode ser utilizado se houver saldo suficiente.
+Não gera juros.
+Reduz saldo imediatamente.
+Crédito à vista
+Pode ser usado dentro do limite de crédito.
+Pode gerar juros se não houver pagamento integral.
+Afeta o risco de endividamento.
+Parcelamento
+Divide valor em parcelas.
+Aplica juros conforme taxa definida.
+Aumenta comprometimento de renda.
+Adiamento
+Mantém saldo atual.
+Pode reduzir satisfação do cliente.
+Pode ser indicado em caso de risco elevado.
+ 
 
-*Ex. O jogador deve concluir a fase dentro do tempo, para obter uma estrela. Se além disso ele coletar todas as moedas, ganha mais uma estrela. E se além disso ele coletar os três medalhões espalhados, ganha mais uma estrela, totalizando três. Ao final do jogo, obtendo três estrelas em todas as fases, desbloqueia o mundo secreto.*  
+4. Regras de Atendimento
+Os clientes são atendidos em ordem FIFO.
+Cada cliente possui um cenário financeiro que influencia nas decisões do jogo:
+renda mensal
+saldo disponível
+limite de crédito
+dívidas existentes
+composição de gastos (moradia, alimentação, lazer, transporte, dívidas)
+Essas informações são exibidas ao jogador durante o atendimento para permitir análise financeira antes da tomada de decisão.
+O jogador pode:
+Aprovar
+Recusar
+Cada decisão ativa cálculo automático.
+
+5. Sistema de Risco Financeiro
+Indica o nível de exposição do cliente a problemas financeiros com base nas decisões tomadas.
+O jogo calcula o nível de risco de endividamento do cliente com base em fatores como:
+comprometimento da renda
+valor da dívida
+taxa de juros
+uso do crédito
+O risco pode ser classificado em quatro níveis:
+Baixo risco
+gastos dentro de uma proporção segura da renda
+uso controlado do crédito
+Médio risco
+parte significativa da renda comprometida
+uso moderado de crédito ou parcelamentos
+Alto risco
+grande parte da renda comprometida
+dependência frequente de crédito
+Risco crítico
+renda muito comprometida
+dívidas elevadas ou juros muito altos
+alta probabilidade de endividamento
+Quanto maior o risco, maior o impacto negativo nas decisões.
+ 
+6. Sistema de Indicadores
+O jogo possui três indicadores principais:
+Saldo / Caixa
+Atualizado conforme decisão.
+Satisfação do Cliente
+Aumenta quando a solução é adequada.
+Diminui quando a decisão prejudica o cliente.
+Reputação do Consultor
+Sobe quando decisões são financeiramente responsáveis.
+Cai quando decisões geram risco elevado.
+ 
+7. Progressão do Jogo
+Cada novo dia aumenta a complexidade:
+Juros maiores
+Clientes mais complexos
+Situações envolvendo microempreendedores
+Novos cenários são desbloqueados conforme avanço.
+
+8. Regras de Penalidade
+Se risco atingir nível crítico → alerta.
+Se reputação chegar a zero → penalidade ou reinício do dia.
+Se satisfação for muito baixa → reputação reduzida.
+
+9. Bonificação
+O jogador pode receber recompensas quando:
+Mantém risco baixo
+Mantém alta satisfação média
+Conclui o dia sem erros graves
+Recompensas possíveis:
+Aumento de reputação
+Itens de customização
+Pontuação bônus
+
+ 10. Barra de Progressão
+O jogo possui uma barra de progressão que representa o desempenho do jogador ao longo de cada dia de atendimento.
+A barra começa vazia no início do dia e é preenchida conforme o jogador toma decisões corretas durante os atendimentos.
+Cada decisão correta preenche 20% da barra. Decisões incorretas não aumentam o progresso.
+Conforme a barra é preenchida, sua cor muda gradualmente para indicar o desempenho do jogador:
+20% – Vermelho
+40% – Amarelo escuro
+60% – Amarelo claro
+80% – Verde claro
+100% – Verde
+Ao final do dia, o nível de preenchimento da barra influencia a pontuação e as bonificações recebidas pelo jogador.
+
+11. Feedback Educativo
+Após cada decisão, o jogo apresenta um feedback explicativo que mostra:
+se a decisão foi adequada ou não
+como os juros impactaram o resultado
+qual seria a alternativa financeira mais adequada
+Esse feedback reforça o aprendizado de educação financeira.
+
+
+12. Sistema de Customização
+O jogador pode personalizar o personagem consultor alterando elementos visuais como:
+roupas
+acessórios
+
+
+A customização pode ser desbloqueada com recompensas obtidas durante o jogo.
+
+13. Encerramento do Dia
+Ao final do dia:
+É exibido um resumo:
+Decisões tomadas
+Impacto financeiro
+Aprendizado aplicado
+O contador de dias é atualizado.
+O próximo dia é desbloqueado.
+
+
+
+
+
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
