@@ -372,23 +372,23 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 ## 3.6. Regras do jogo (sprint 3)
 
 1. Objetivo do Jogo
-O jogador assume o papel de um consultor financeiro e deve orientar clientes na tomada de decisões financeiras responsáveis, buscando equilibrar:
-Satisfação do cliente
-Risco de endividamento
-Sustentabilidade financeira
-O objetivo é concluir os 5 dias de consultoria com reputação positiva e risco controlado.
+- **O jogador assume o papel de um consultor financeiro e deve orientar clientes na tomada de decisões financeiras responsáveis, buscando equilibrar:
+    - Satisfação do cliente
+    - Risco de endividamento
+    - Sustentabilidade financeira
+- **O objetivo é concluir os 5 dias de consultoria com reputação positiva e risco controlado.
  
 2. Estrutura Geral
-O jogo é dividido em 5 dias de atendimento.
-A cada dia, há uma fila de clientes (NPCs).
-Cada cliente apresenta um cenário financeiro podendo envolver: 
-compras
-dívidas
-parcelamentos
-investimentos
-gestão de gastos
-O jogador analisa os dados e toma uma decisão.
-O sistema calcula os impactos automaticamente e apresenta um feedback educativo explicando o resultado.
+- **O jogo é dividido em 5 dias de atendimento.
+- **A cada dia, há uma fila de clientes (NPCs).
+- **Cada cliente apresenta um cenário financeiro podendo envolver: 
+    - compras
+    - dívidas
+    - parcelamentos
+    - investimentos
+    - gestão de gastos
+- **O jogador analisa os dados e toma uma decisão.
+- **O sistema calcula os impactos automaticamente e apresenta um feedback educativo explicando o resultado.
 
 3. Regras Financeiras
 Débito
