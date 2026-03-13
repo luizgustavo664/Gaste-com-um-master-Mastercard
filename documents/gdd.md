@@ -156,7 +156,20 @@ Tornar-se uma ferramenta digital de referência no ensino de educação financei
 
 Valores:
 
-O projeto baseia-se na inclusão e acessibilidade, tentando promover responsabilidade financeira e tomada de decisões conscientes, estimulando o aprendizado por meio da experiência prática. Além disso, valoriza o desenvolvimento contínuo, buscando a melhoria constante do jogo e da experiência do usuário.
+- Inclusão e acessibilidade
+O jogo é desenvolvido para ser acessível a diferentes públicos, garantindo que qualquer pessoa possa aprender e participar da experiência.
+
+- Educação financeira prática
+O aprendizado acontece por meio da prática, incentivando o jogador a tomar decisões financeiras e entender suas consequências.
+
+- Consciência e responsabilidade financeira
+O jogo estimula escolhas conscientes sobre gastos, planejamento e priorização de recursos.
+
+- Pensamento estratégico
+Os jogadores são incentivados a analisar situações, planejar ações e tomar decisões financeiras de forma estratégica.
+
+- Melhoria contínua da experiência
+O projeto busca evoluir constantemente, aprimorando a jogabilidade e a experiência do usuário com base em testes e feedback.
 
 NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 23 fev. 2026.
 
