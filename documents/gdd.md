@@ -368,7 +368,8 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 
 ## 3.6. Regras do jogo (sprint 3)
 
-1. Objetivo do Jogo - O jogador assume o papel de um consultor financeiro e deve orientar clientes na tomada de decisões financeiras responsáveis, buscando equilibrar:
+1. Objetivo do Jogo 
+- O jogador assume o papel de um consultor financeiro e deve orientar clientes na tomada de decisões financeiras responsáveis, buscando equilibrar:
     - Satisfação do cliente
     - Risco de endividamento
     - Sustentabilidade financeira
