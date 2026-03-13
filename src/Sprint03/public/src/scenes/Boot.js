@@ -23,6 +23,7 @@ export default class Boot extends Phaser.Scene {
         
         //Outros botoes
         this.load.image("notificacao", "assets/images/ui/notificacao.png"); //usado em EmoFirstYes
+        this.load.image('buttonBack', 'assets/images/Botões m1/botão voltar 1.png');
 
         //Personagem - ASSETS COMPARTILHADOS
         this.load.image('npcEmo', 'assets/images/personagens/personagemEmo.png');

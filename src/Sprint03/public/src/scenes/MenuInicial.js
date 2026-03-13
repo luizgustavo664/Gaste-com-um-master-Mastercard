@@ -17,8 +17,13 @@ export default class MenuInicial extends Phaser.Scene {
         const { width, height } = this.scale;
 
         //musica
-        this.menuMusic = this.sound.add("musicaFundo", { loop: true, volume: 0.5 });
-        this.menuMusic.play();
+        this.menuMusic = this.sound.get('musicaFundo');
+        if (!this.menuMusic) {
+            this.menuMusic = this.sound.add('musicaFundo', { loop: true, volume: 0.5 });
+        }
+        if (!this.menuMusic.isPlaying) {
+            this.menuMusic.play();
+        }
 
         // Adiciona o fundo do menu inicial
         this.add.image(width / 2, height / 2, 'fundo').setScale(1);
