@@ -687,7 +687,7 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 
 Diagrama do que foi implementado nessa sprint
 
-Durante o desenvolvimento da versão intermediária do jogo, foi realizada uma organização estrutural das pastas, separadas por sprint, além de uma organização das imagens, separadas por seção, e uma separação das classes auxiliares. Em relação ao jogo, foi implementada uma mecânica de zoom, adicionada para auxiliar o usuário a ler os dados do cliente, sendo acionada quando clicada. Foi adicionada também uma cutscene, implementada logo após o usuário clicar no botão de jogar, na tela inicial, ela tem o propósito de dar uma maior fluidez ao jogo, mantendo o jogador engajado. Após a cutscene, foi implementado um tutorial, que explica as mecânicas do jogo e dar uma imersão inicial ao jogador no mercado financeiro. Como próximos passos, pretendemos implementar novos NPCs, e com eles novos diálogos, além da tela de fim do dia, incluindo uma tela de feedback.
+Durante o desenvolvimento da versão intermediária do jogo, foi realizada uma organização estrutural das pastas, separadas por sprint, além de uma organização das imagens, separadas por seção, e uma separação das classes auxiliares. Em relação ao jogo, foi implementada uma mecânica de zoom, adicionada para auxiliar o usuário a ler os dados do cliente, sendo acionada quando clicada. Foi adicionada também uma cutscene, implementada logo após o usuário clicar no botão de jogar, na tela inicial, ela tem o propósito de dar uma maior fluidez ao jogo, mantendo o jogador engajado. Após a cutscene, foi implementado um tutorial, que explica as mecânicas do jogo e dar uma imersão inicial ao jogador no mercado financeiro. Na Sprint 3 também foi implementado um botão de "voltar" na tela de desenvolvimento, acessada após clicar na tela de configuração. Como próximos passos, pretendemos implementar novos NPCs, e com eles novos diálogos, além da tela de fim do dia, incluindo uma tela de feedback.
 ## Reorganização do código/estrutura de pasta
 Logo no início da sprint a estrutura de pasta do jogo foi reorganizada, tanto para o GDD quanto para o código foi adicionado uma pasta com subpastas para a melhor distribuição de assets e o código foi otimizado e padronizado em CamelCase. <br>
 Exemplo: <Img src="./assets/imagenssecao4/Estruturadeassets.png" width="25%">
@@ -745,7 +745,7 @@ WelcomeScene.js<br>
 Observação: <br>
 O tutorial está sujeito a alterações e à adição de novas mecânicas conforme o desenvolvimento do jogo evoluir.
 
-Código da mecânica de zoom:
+## Código da mecânica de zoom:
 
 
 <img src= "./assets/imagenssecao4/zoom1.png">
@@ -760,7 +760,11 @@ Exemplo da mecânica de zoom:
 
 A mecânica de zoom foi Implementada para auxiliar o jogador a enxergar os dados do cliente, e decidir se aprovará ou reprovará o pedido.
  
-
+## Implementação do botão de voltar
+O botão permite que o jogador retorne à do menu principal. Sua função principal é facilitar a navegação, corrigir escolhas rapidamente e melhorar a usabilidade do sistema. Ao ser acionado, o botão cancela a ação atual de navegação e restaura a tela anterior, mantendo a experiência mais intuitiva e organizada.
+<Img src= "./assets/imagemsecao4/Código_1_botão_png">
+<Img src= "./assets/imagemsecao4/Código_2_botão_png">
+<Img src= "./assets/imagemsecao4/Tela_Vscode_em_desenvolvimento.png">
 
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
