@@ -64,7 +64,8 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             "Antes de aprovar qualquer coisa, confira se os dados estão corretos.",
             "Compare as informações e veja se não há inconsistências.",
             "Se estiver tudo certo, pressione o botão verde para aprovar.",
-            "Se encontrar algum problema, pressione o botão vermelho para rejeitar."
+            "Se encontrar algum problema, pressione o botão vermelho para rejeitar.",
+            "Selecione qualquer um dos botões para continuar, não se preocupe, isso é só um tutorial!"
         ], () => {
 
             this.showButtons();

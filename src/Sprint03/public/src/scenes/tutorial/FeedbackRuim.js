@@ -34,10 +34,20 @@ export default class SimularCli extends Phaser.Scene {
             velocidade: 40,
             som: 'blipEmo'
         });
+
         this.blipEmo.iniciar([
-             "Muito bem! O Dante pode até querer investir na banda dele, mas se ele fizer isso vai ficar basicamente sem dinheiro.",
+            "Muito bem! O Dante pode até querer investir na banda dele, mas se ele fizer isso vai ficar basicamente sem dinheiro.",
             "Ele provavelmente não vai conseguir pagar as contas dele, e isso pode acabar prejudicando ele no futuro.",
             "Amanhã é seu primeiro dia de trabalho e eu quero ver você arrasando igual teria feito com o dante, então aproveite para descansar e se preparar."
-        ]);
+        ], () => {
+
+            // quando terminar o diálogo
+            this.cameras.main.fadeOut(500, 0, 0, 0);
+
+            this.cameras.main.once("camerafadeoutcomplete", () => {
+                this.scene.start("EmDesenvolvimento");
+            });
+
+        });
     }
 }

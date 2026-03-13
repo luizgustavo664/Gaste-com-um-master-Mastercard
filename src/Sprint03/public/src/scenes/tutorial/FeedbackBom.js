@@ -34,10 +34,20 @@ export default class SimularCli extends Phaser.Scene {
             velocidade: 40,
             som: 'blipEmo'
         });
+
         this.blipEmo.iniciar([
             "Olha você não fez uma boa escolha, acho que o Dante não iria gostar muito disso...",
             "Mas, relaxe, isso é só o começo, na próxima vez tente analisar melhor os dados do cliente para tomar a melhor decisão possível.",
             "Amanhã é seu primeiro dia de trabalho, então aproveite para descansar e se preparar."
-        ]);
+        ], () => {
+
+            // quando terminar o último diálogo
+            this.cameras.main.fadeOut(500, 0, 0, 0);
+
+            this.cameras.main.once("camerafadeoutcomplete", () => {
+                this.scene.start("EmDesenvolvimento");
+            });
+
+        });
     }
 }
