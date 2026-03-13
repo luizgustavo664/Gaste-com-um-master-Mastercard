@@ -727,25 +727,31 @@ O tutorial foi projetado como um treinamento dentro da narrativa do jogo, conduz
 A estrutura do tutorial foi inspirada em jogos de análise documental, como Papers, Please, nos quais o jogador aprende as mecânicas gradualmente por meio de interações diretas com o ambiente de trabalho e instruções de um personagem guia.
 ## Estrutura do código da cutscene 
 <!-- Cutscene revisado por Dominique -->
+<Img src="./assets/imagenssecao4/cena00.png" width="50%">
+Esta estrutura organiza os arquivos da cutscene, separando imagens e áudios por cena para facilitar o uso no código
 <Img src="./assets/imagenssecao4/tela1.png" width="50%">
-
+Este código gerencia os frames visuais da cutscene, exibindo as imagens com efeito de fade-in e controlando a sobreposição na tela.
 <Img src="./assets/imagenssecao4/tela2.png" width="50%">
-
+Este código inicia o sistema de áudio da cutscene e define como os sons da cena serão reproduzidos.
 <Img src="./assets/imagenssecao4/tela3.png" width="50%">
+Este trecho controla a reprodução dos áudios, permitindo tocar sons em sequência ou simultaneamente e interrompê-los quando necessário.
 
+<Img src="./assets/imagenssecao4/tela4.png" width="50%">
+Este código controla a ordem das cenas da cutscene, exibindo cada frame e iniciando o áudio correspondente.
 <Img src="./assets/imagenssecao4/tela5.png" width="50%">
-
+Este método permite que o jogador pule a cutscene, interrompendo o tempo da cena e todos os áudios ativos.
 <Img src="./assets/imagenssecao4/tela6.png" width="50%">
-
+Este código define as configurações das primeiras etapas da cutscene, incluindo imagens, sons e duração de cada parte.
 <Img src="./assets/imagenssecao4/cena7.png" width="50%">
-
+Este trecho define as cenas finais da cutscene, especificando os sons e as propriedades visuais de cada etapa.
 <Img src="./assets/imagenssecao4/cena8.png" width="50%">
-
+Este código prepara os componentes da cutscene, criando os controladores de imagem, áudio e sequência.
 <Img src="./assets/imagenssecao4/cena9.png" width="50">
-
+Este código cria o botão que permite ao jogador pular a cutscene e adiciona animações quando o mouse passa sobre ele.
 <Img src="./assets/imagenssecao4/cena10.png" width="50%">
-
+Este trecho controla a interação do botão de pular e prepara a transição final da cutscene.
 <Img src="./assets/imagenssecao4/cena11.png" width="50%">
+Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima cena do jogo.
 
 O desing de Kátia foi feito a partir de um pacote assets e editado em editores online <br>
 Assets utilizados:<br>
