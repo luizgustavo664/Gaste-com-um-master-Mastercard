@@ -230,21 +230,29 @@ Outra inspiração foi Quarantine Zone, no qual o jogador atua como segurança d
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-A história do nosso jogo se desenrola inteiramente no ambiente de um banco, onde o jogador assume a mesa de um consultor financeiro. O grande objetivo da narrativa é acompanhar o dia a dia desse profissional, que precisa atender clientes (NPCs) com uma dúvida muito prática: "A compra que eu quero fazer realmente faz sentido para a minha realidade financeira?". A partir disso, o jogador precisa analisar o contexto de vida de cada pessoa e dar a melhor orientação possível.
-A progressão da história acontece com o passar dos dias de trabalho. Dependendo da qualidade dos atendimentos e da assertividade das dicas, o consultor tem um bom desempenho e recebe recompensas, como bonificações em dinheiro (moeda do jogo). Esse bônus pode ser usado para a customização do próprio personagem, servindo como um incentivo divertido para manter o jogador engajado e motivado a continuar aprendendo sobre finanças enquanto joga.
-
+O enredo do jogo é centrado na trajetória de um consultor, um jovem que representa o jogador que trabalha em um banco como especialista em tomada de decisões. Embora ainda esteja no início de sua carreira e não seja o profissional mais experiente da equipe, ele demonstra grande dedicação em ajudar seus clientes a resolverem seus problemas financeiros. Sua rotina é marcada por atendimentos constantes, nos quais diferentes pessoas procuram orientação para lidar com desafios como dívidas, investimentos, financiamentos, planejamento de aposentadoria e riscos relacionados ao mercado financeiro.
+Cada cliente que chega ao banco apresenta uma situação específica, com necessidades e perfis distintos. Cabe ao jogador, no papel do consultor, analisar dados bancários, compreender o contexto apresentado e tomar a decisão mais adequada para cada caso. Para auxiliar nesse processo, o jogador possui um celular corporativo, que funciona como ferramenta de apoio durante os atendimentos. Nesse dispositivo estão disponíveis aplicativos que ajudam o jogador a entender as opções de decisão e fornecem orientações educacionais sobre conceitos financeiros.
+O conflito da narrativa se desenvolve à medida que os desafios se tornam mais complexos. Com o passar dos dias, surgem situações que exigem maior responsabilidade e precisão nas escolhas, além de eventos externos que impactam o ambiente econômico, como quedas na bolsa de valores ou oportunidades inesperadas de investimento. Decisões corretas aumentam a renda do personagem e seu índice de progresso, refletindo crescimento profissional e reconhecimento dentro do banco. Por outro lado, decisões equivocadas podem retardar sua evolução e afetar sua reputação como consultor.
+Além da vida profissional, o jogo também explora a dimensão pessoal do personagem. Ao final de cada expediente, o consultor retorna para casa e precisa administrar suas próprias finanças por meio do monitor, realizando planejamento financeiro e lidando com imprevistos do cotidiano. Eventos aleatórios, como gastos inesperados ou oportunidades de investimento, reforçam o realismo da experiência.
+O clímax da história ocorre quando o consultor passa a lidar com casos mais complexos e clientes mais exigentes, exigindo maior maturidade e domínio dos conhecimentos adquiridos ao longo do jogo. A resolução se dá quando o personagem alcança estabilidade financeira e reconhecimento profissional, podendo resultar em uma promoção no banco ou em uma vida financeira equilibrada.
+O jogo se passa em um ambiente urbano contemporâneo, estruturado principalmente em dois espaços centrais: o banco e a residência do personagem. O banco representa o ambiente profissional, onde ocorrem os atendimentos e os desafios principais do jogo. A residência, por sua vez, representa o espaço pessoal, onde o personagem aplica em sua própria vida os conhecimentos utilizados no trabalho.
+O mundo do jogo busca simular aspectos do sistema financeiro real, incluindo variações de mercado e eventos inesperados. Dessa forma, o ambiente não funciona apenas como um cenário estático, mas como um sistema que reage às escolhas do jogador, reforçando o caráter educativo e estratégico da experiência.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
 ### 3.2.1. Controláveis
-O único personagem que o jogador controla ao longo de toda a experiência é o próprio consultor, cujo nome é indefinido e irrelevante, pois o objetivo do nosso jogo é ensinar educação financeira por meio dos casos de outros personagens. Entretanto, temos a intenção de adicionar uma aparência ao personagem futuramente, e esta é a aparência dele até agora:<br>
+O único personagem controlável pelo jogador é o consultor financeiro, protagonista do jogo. Um jovem profissional que está no início de sua carreira no setor bancário. Seu principal objetivo é auxiliar clientes a tomar decisões financeiras mais conscientes e responsáveis. Ao longo da experiência, o jogador assume o papel de consultor e precisa analisar diferentes situações financeiras apresentadas pelos clientes, oferecendo orientações baseadas nas informações disponíveis.
+O personagem não possui habilidades irreais ou poderes especiais. Em vez disso, ele utiliza ferramentas profissionais comuns no ambiente de trabalho, como o acesso a dados bancários dos clientes e um celular corporativo com aplicativos de apoio educacional.
+O principal recurso disponível no aparelho é a função de guia informativo, contendo informações sobre crédito, débito, pré-pago e juros.
+Visualmente, o personagem é representado como um jovem adulto com cabelo cacheado, óculos de grau e traje formal, reforçando sua identidade profissional dentro do ambiente bancário.<br>
 <img src="./assets/imagenssecao3/personagemNeutro.png">
 
-Desejamos adicionar este personagem, com cabelo cacheado, óculos de grau e terno. A habilidade do personagem não será algo irrealista: desenvolvemos um celular que será peça chave e um guia para o player. Como este jogo não necessita de experiência prévia para ser jogado, o celular terá três aplicativos.
+Criado por: Gemini (Nano Banana)
+Prompt para desenvolvimento do personagem:
+Personagem em pixel art para jogo 2D. Jovem profissional com cabelo cacheado castanho escuro, pele morena clara e óculos retangulares. Ele está vestindo um terno preto, camisa branca e gravata vermelha. Expressão facial neutra, visão frontal. Estilo retrô de pixel art semelhante a jogos clássicos de RPG. Contorno limpo, sombreamento simples e pixels consistentes. Personagem centralizado, fácil de reconhecer em interface de jogo. Escala de sprite 32x32 ou 64x64, fundo transparente.
 
-O primeiro será uma espécie de “tutorial para consultores”, explicando brevemente o que cada um dos cartões faz e em quais situações utilizá los. O segundo será o aplicativo em que você explica ao cliente por que ele deveria escolher outra forma de pagamento ou por que essa compra não faz sentido naquele momento. E o terceiro será o seu professor. A cada decisão errada que você tomar, ele vai te notificar e explicar por que essa decisão está errada, mas sem brigas, apenas como um conselho para que você continue se desenvolvendo e aprendendo.
-
-
+Visual do celular
+<img src="./assets/imagenssecao3/celularInterface.png">
 
 ### 3.2.2 Non-Playable Characters (NPCs)
 
@@ -258,6 +266,9 @@ O primeiro será uma espécie de “tutorial para consultores”, explicando bre
 | Mariana | Consumidora prática e impulsiva | "Quero um smartwatch… mas teria que parcelar. Vale a pena?" | 2800 | 350 | Smartwatch | 1500 | Classe média consumidora | Crédito vs poupança | Ensina riscos do parcelamento | <img src="./assets/imagenssecao3/personagemAndrogena.png"> |
 | Dante | Artista freelancer | "Minha banda conseguiu show… mas preciso de um amplificador e posso ficar sem dinheiro." | 1800 (variável) | 700 | Amplificador | 650 | Renda variável | Investimento vs gasto | Ensina reserva financeira e capital de giro | <img src="./assets/imagenssecao3/personagemEmo.png">|
 
+### 3.2.2.1. Antagonistas
+O jogo não possui vilões e antagonistas tradicionais. Os principais desafios enfrentados pelo jogador são as próprias situações financeiras complexas apresentadas pelos clientes. Esses desafios exigem análise, pensamento crítico e tomada de decisões responsáveis. Dessa forma, o foco da experiência está na resolução de problemas financeiros e no aprendizado prático sobre educação financeira.
+
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 <!-- a-->
 
@@ -265,22 +276,18 @@ A construção dos personagens do nosso jogo foi pensada para ser um reflexo fie
 Temos, por exemplo, um cliente que deseja comprar um smartphone parcelado em várias vezes, mas não tem certeza se a dívida realmente vale a pena. Esse e outros casos que aparecem no jogo são um espelho dos desafios que a classe trabalhadora enfrenta com frequência.
 O grande impacto que queremos causar com esses personagens é gerar um forte sentimento de identificação. Quando o jogador enxerga no jogo uma situação parecida com a sua própria realidade, ele se conecta muito mais rápido com a história. O resultado disso é que o aprendizado sobre educação financeira acontece de uma forma muito mais leve, natural e sem ser entediante.
 
-
 ## 3.3. Mundo do jogo (sprints 2 e 3)
+
+O mundo do jogo se passa em um contexto cotidiano e contemporâneo relacionado ao ambiente financeiro. A experiência é centrada na rotina de trabalho de um consultor financeiro que atende clientes e auxilia na tomada de decisões relacionadas a compras, investimentos e organização financeira.
+A ambientação do jogo alterna principalmente entre dois contextos distintos. O primeiro é o ambiente de trabalho do consultor, representado pelo escritório onde ocorrem os atendimentos aos clientes. Esse espaço possui uma atmosfera mais corporativa, focada em análise de dados financeiros, tomada de decisões e interação com os NPCs.
+O segundo ambiente é a tela de Fim do Dia, que representa o momento em que o personagem retorna para casa após o expediente. Esse espaço possui uma atmosfera mais tranquila e funciona como um momento de pausa na experiência principal, permitindo ao jogador visualizar seu desempenho e realizar atividades relacionadas ao planejamento financeiro do personagem.
+Essa alternância entre os dois ambientes busca representar o equilíbrio entre a vida profissional e a organização financeira pessoal, reforçando a proposta educativa do jogo.
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
-Ambiente Geral: O jogo ocorre inteiramente dentro de um escritório, mais especificamente na mesa de trabalho do consultor. O jogador permanece sentado durante toda a experiência enquanto os NPCs aparecem e são substituídos conforme suas necessidades são atendidas.<br>
-
-Estrutura do Espaço: Todo o sistema de interação acontece nos elementos da mesa, fichas de clientes, opções de diálogo e celular de suporte, que funcionam como ferramentas principais de tomada de decisão.<br>
-
-Mapas: O jogo não possui mapas exploráveis, pois a proposta é manter a experiência em um ambiente fixo e estático, focado apenas na análise e nas escolhas do jogador.<br>
-
-Sistema de Fases: O jogo é dividido em dias de trabalho. Cada fase representa um turno completo e termina quando o jogador finaliza todos os atendimentos e recebe um relatório de desempenho com suas recompensas.<br>
-
-Progressão de Ambiente (Futuro): Está planejada a adição de novos escritórios e variações visuais do ambiente para aumentar a sensação de progressão, melhorar a imersão e enriquecer a experiência geral do jogador.
-
-
+O jogo possui duas principais locações que estruturam a experiência do jogador: o escritório do consultor financeiro e o ambiente de fim de dia.
+O escritório é o cenário onde ocorre a maior parte da jogabilidade. Nesse ambiente, o jogador permanece na mesa de trabalho do consultor enquanto diferentes clientes chegam para apresentar suas situações financeiras. A interação acontece por meio dos elementos presentes na interface do jogo, como fichas com informações financeiras dos NPCs, opções de diálogo e ferramentas de análise utilizadas para orientar as decisões.
+A segunda locação é a tela de Fim do Dia, que representa a casa do personagem após o expediente. Esse ambiente funciona como um espaço complementar ao escritório, no qual o jogador pode visualizar seu desempenho no trabalho e acessar elementos relacionados ao planejamento financeiro do consultor. Diferentes objetos presentes nesse cenário permitem acessar funcionalidades específicas do jogo, como o monitor, e o calendário.
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
