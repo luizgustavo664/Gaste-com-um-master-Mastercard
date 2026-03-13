@@ -517,12 +517,13 @@ Celular: O celular é a ferramenta que ajuda o jogador a entender as opções di
 <img src="documents/assets/mecanicas-secao3/mec-celular.png">
 Lupa: O jogador consegue usar a lupa para observar o erro de uma decisão e ter uma observação maior a partir do uso da notificação do celular.
 
+<img src="documents/assets/mecanicas-secao3/mec-lupa.png">
 Zoom: O jogador consegue inspecionar os dados do cliente para conferir com maior clareza suas informações e melhor visibilidade.
 
-
+<img src="documents/assets/mecanicas-secao3/mec-zoom.png">
 Escolha de decisão: O jogador consegue aprovar a decisão do cliente como certa ou errada.
 
-
+<img src="documents/assets/mecanicas-secao3/mec-escolha.png">
 Sistema do fim do dia: O jogador consegue ver sua devida pontuação após passar por todos os clientes do dia, sendo visível se ajudou ou não o cliente, quantos foram ajudados e dinheiro ganho.
 
 Clique: O jogador consegue interagir com certos objetos ao clicar na tela.
