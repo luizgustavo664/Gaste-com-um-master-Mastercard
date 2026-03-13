@@ -698,25 +698,25 @@ O tutorial foi projetado como um treinamento dentro da narrativa do jogo, conduz
 
 A estrutura do tutorial foi inspirada em jogos de análise documental, como Papers, Please, nos quais o jogador aprende as mecânicas gradualmente por meio de interações diretas com o ambiente de trabalho e instruções de um personagem guia.
 ## Estrutura do código da cutscene
-<Img src="./assets/imagenssecao4/tela1.png"
+<Img src="./assets/imagenssecao4/tela1.png">
 
-<Img src="./assets/imagenssecao4/tela2.png"
+<Img src="./assets/imagenssecao4/tela2.png">
 
-<Img src="./assets/imagenssecao4/tela3.png"
+<Img src="./assets/imagenssecao4/tela3.png">
 
-<Img src="./assets/imagenssecao4/tela5.png"
+<Img src="./assets/imagenssecao4/tela5.png">
 
-<Img src="./assets/imagenssecao4/tela6.png"
+<Img src="./assets/imagenssecao4/tela6.png">
 
-<Img src="./assets/imagenssecao4/cena7.png"
+<Img src="./assets/imagenssecao4/cena7.png">
 
-<Img src="./assets/imagenssecao4/cena8.png"
+<Img src="./assets/imagenssecao4/cena8.png">
 
-<Img src="./assets/imagenssecao4/cena9.png"
+<Img src="./assets/imagenssecao4/cena9.png">
 
-<Img src="./assets/imagenssecao4/cena10.png"
+<Img src="./assets/imagenssecao4/cena10.png">
 
-<Img src="./assets/imagenssecao4/cena11.png"
+<Img src="./assets/imagenssecao4/cena11.png">
 
 O desing de Kátia foi feito a partir de um pacote assets e editado em editores online <br>
 Assets utilizados:<br>
