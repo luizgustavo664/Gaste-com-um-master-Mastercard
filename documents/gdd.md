@@ -194,7 +194,8 @@ MASTERCARD. Encontre um cartão. Disponível em: https://www.mastercard.com/br/p
 8 | Disponibilizar uma ferramenta simples de simulação de juros. - Definir fórmula e parâmetros de juros.
 9| Desenvolver mecânica de bonificação ao usuário. - Definir critérios de recompensa.
 10| Implementar sistema de customização para o personagem principal. - Definir opções visuais.
-11| Implementar sistema de informações bancárias dos personagens - Definir modelo de dados financeiros dos NPCs.   
+11| Implementar sistema de informações bancárias dos personagens - Definir modelo de dados financeiros dos NPCs.
+12| Criar mecânica de gastos para o personagem principal.  
 
 
 ## 1.3. Público-alvo do Projeto (sprint 2) <!-- Revisado por luca -->
