@@ -130,7 +130,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
 
     mostrarQuadroDados() {
 
-        this.quadro = this.add.image(800, 650, 'quadroDados')
+        this.quadro = this.add.image(800, 650, 'KatiaDados')
             .setScale(0.35)
             .setAlpha(0)
 
