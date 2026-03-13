@@ -2,25 +2,37 @@ export default class ZoomableImageComponent {
 
     constructor(scene, image, options = {}) {
 
+        // referência da cena Phaser
         this.scene = scene
+
+        // imagem que terá o efeito de zoom
         this.image = image
 
+        // salva posição original da imagem
         this.originalX = image.x
         this.originalY = image.y
+
+        // salva escala original da imagem
         this.originalScaleX = image.scaleX
         this.originalScaleY = image.scaleY
 
+        // fator de zoom (padrão = 3x)
         this.zoomFactor = options.zoomFactor ?? 3
 
+        // controla se a imagem está ampliada ou não
         this.isZoomed = false
 
+        // torna a imagem clicável
         image.setInteractive({ cursor: 'pointer' })
+
+        // ao clicar na imagem alterna entre zoom in e zoom out
         image.on('pointerdown', () => this.handleImageClick())
 
     }
 
     handleImageClick() {
 
+        // alterna entre ampliar e reduzir
         if (!this.isZoomed) {
             this.zoomIn()
         } else {
@@ -31,9 +43,12 @@ export default class ZoomableImageComponent {
 
     zoomIn() {
 
+        // evita executar se já estiver ampliado
         if (this.isZoomed) return
+
         this.isZoomed = true
 
+        // cria um fundo escuro por trás da imagem
         this.overlay = this.scene.add.rectangle(
             0,
             0,
@@ -43,13 +58,16 @@ export default class ZoomableImageComponent {
             0.5
         )
             .setOrigin(0)
-            .setDepth(999)
+            .setDepth(999) // fica atrás da imagem ampliada
             .setInteractive({ cursor: 'pointer' })
 
+        // clicar no fundo também fecha o zoom
         this.overlay.on('pointerdown', () => this.zoomOut())
 
+        // coloca a imagem acima do overlay
         this.image.setDepth(1000)
 
+        // animação que move a imagem para o centro e aumenta o tamanho
         this.scene.tweens.add({
             targets: this.image,
             x: this.scene.scale.width / 2,
@@ -60,14 +78,17 @@ export default class ZoomableImageComponent {
             ease: 'Cubic.easeOut'
         })
 
+        // dispara evento avisando que o zoom foi aberto
         this.scene.events.emit('zoomOpened')
 
     }
 
     zoomOut() {
 
+        // evita executar se já estiver no estado normal
         if (!this.isZoomed) return
 
+        // animação para voltar ao tamanho e posição original
         this.scene.tweens.add({
             targets: this.image,
             x: this.originalX,
@@ -76,14 +97,20 @@ export default class ZoomableImageComponent {
             scaleY: this.originalScaleY,
             duration: 250,
             ease: 'Cubic.easeOut',
+
+            // quando terminar a animação
             onComplete: () => {
 
+                // remove o fundo escuro
                 this.overlay.destroy()
+
+                // volta o depth da imagem ao normal
                 this.image.setDepth(0)
 
+                // marca que não está mais ampliada
                 this.isZoomed = false
 
-                // dispara evento para a scene
+                // dispara evento avisando que o zoom foi fechado
                 this.scene.events.emit('zoomClosed')
 
             }
