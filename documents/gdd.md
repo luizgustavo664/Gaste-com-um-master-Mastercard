@@ -280,6 +280,7 @@ Visual do celular
 | Dante | Artista freelancer | "Minha banda conseguiu show… mas preciso de um amplificador e posso ficar sem dinheiro." | 1800 (variável) | 700 | Amplificador | 650 | Renda variável | Investimento vs gasto | Ensina reserva financeira e capital de giro | <img src="./assets/imagenssecao3/personagemEmo.png">|
 
 ### 3.2.2.1. Antagonistas
+<!--Revisado por Bento-->
 O jogo não possui vilões e antagonistas tradicionais. Os principais desafios enfrentados pelo jogador são as próprias situações financeiras complexas apresentadas pelos clientes. Esses desafios exigem análise, pensamento crítico e tomada de decisões responsáveis. Dessa forma, o foco da experiência está na resolução de problemas financeiros e no aprendizado prático sobre educação financeira.
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
@@ -290,20 +291,20 @@ Temos, por exemplo, um cliente que deseja comprar um smartphone parcelado em vá
 O grande impacto que queremos causar com esses personagens é gerar um forte sentimento de identificação. Quando o jogador enxerga no jogo uma situação parecida com a sua própria realidade, ele se conecta muito mais rápido com a história. O resultado disso é que o aprendizado sobre educação financeira acontece de uma forma muito mais leve, natural e sem ser entediante.
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
-
+<!---Revisado por Bento-->
 O mundo do jogo se passa em um contexto cotidiano e contemporâneo relacionado ao ambiente financeiro. A experiência é centrada na rotina de trabalho de um consultor financeiro que atende clientes e auxilia na tomada de decisões relacionadas a compras, investimentos e organização financeira.
 A ambientação do jogo alterna principalmente entre dois contextos distintos. O primeiro é o ambiente de trabalho do consultor, representado pelo escritório onde ocorrem os atendimentos aos clientes. Esse espaço possui uma atmosfera mais corporativa, focada em análise de dados financeiros, tomada de decisões e interação com os NPCs.
 O segundo ambiente é a tela de Fim do Dia, que representa o momento em que o personagem retorna para casa após o expediente. Esse espaço possui uma atmosfera mais tranquila e funciona como um momento de pausa na experiência principal, permitindo ao jogador visualizar seu desempenho e realizar atividades relacionadas ao planejamento financeiro do personagem.
 Essa alternância entre os dois ambientes busca representar o equilíbrio entre a vida profissional e a organização financeira pessoal, reforçando a proposta educativa do jogo.
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
-
+<!--Revisado por Bento-->
 O jogo possui duas principais locações que estruturam a experiência do jogador: o escritório do consultor financeiro e o ambiente de fim de dia.
 O escritório é o cenário onde ocorre a maior parte da jogabilidade. Nesse ambiente, o jogador permanece na mesa de trabalho do consultor enquanto diferentes clientes chegam para apresentar suas situações financeiras. A interação acontece por meio dos elementos presentes na interface do jogo, como fichas com informações financeiras dos NPCs, opções de diálogo e ferramentas de análise utilizadas para orientar as decisões.
 A segunda locação é a tela de Fim do Dia, que representa a casa do personagem após o expediente. Esse ambiente funciona como um espaço complementar ao escritório, no qual o jogador pode visualizar seu desempenho no trabalho e acessar elementos relacionados ao planejamento financeiro do consultor. Diferentes objetos presentes nesse cenário permitem acessar funcionalidades específicas do jogo, como o monitor, e o calendário.
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
-
+<!--Revisado por Bento-->
 - **Ambientação e Navegação:**<br>
 O jogo se passa inteiramente dentro da sala do consultor. A navegação não consiste em andar por mapas, mas sim em interagir com os elementos do escritório e tomar decisões.<br><br>
 
