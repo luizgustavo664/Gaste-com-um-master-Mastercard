@@ -279,6 +279,26 @@ Visual do celular
 | Mariana | Consumidora prática e impulsiva | "Quero um smartwatch… mas teria que parcelar. Vale a pena?" | 2800 | 350 | Smartwatch | 1500 | Classe média consumidora | Crédito vs poupança | Ensina riscos do parcelamento | <img src="./assets/imagenssecao3/personagemAndrogena.png"> |
 | Dante | Artista freelancer | "Minha banda conseguiu show… mas preciso de um amplificador e posso ficar sem dinheiro." | 1800 (variável) | 700 | Amplificador | 650 | Renda variável | Investimento vs gasto | Ensina reserva financeira e capital de giro | <img src="./assets/imagenssecao3/personagemEmo.png">|
 
+Referências:
+Carlos
+Referência: Sprite criado com Gemini (Nano Banana Pro) a partir de prompt para geração de personagem em pixel art estilo retrô 16-bits.
+
+Marcos
+Referência: Base de sprite retirada de [https://www.vecteezy.com/free-vector/pixel-avatar](https://www.vecteezy.com/free-vector/pixel-avatar) e modificada com Gemini para representar um personagem cego mantendo o mesmo estilo pixel art.
+
+Jéssica
+Referência: Personagem criado com ChatGPT a partir de prompt para retrato em pixel art estilo retrô 8/16 bits.
+
+Roberto
+Referência: Sprite criado com Gemini (Nano Banana Pro) a partir de prompt para personagem masculino em pixel art 16-bit.
+
+NPC 5 (Financiamento)
+Referência: [https://in.pinterest.com/pin/593771532167070857/](https://in.pinterest.com/pin/593771532167070857/)
+
+Mariana
+Referência: Sprite criado com Gemini (Nano Banana Pro) a partir de prompt para personagem em pixel art estilo retrô 16-bits.
+
+
 ### 3.2.2.1. Antagonistas
 <!--Revisado por Bento-->
 O jogo não possui vilões e antagonistas tradicionais. Os principais desafios enfrentados pelo jogador são as próprias situações financeiras complexas apresentadas pelos clientes. Esses desafios exigem análise, pensamento crítico e tomada de decisões responsáveis. Dessa forma, o foco da experiência está na resolução de problemas financeiros e no aprendizado prático sobre educação financeira.
