@@ -268,6 +268,7 @@ Personagem em pixel art para jogo 2D. Jovem profissional com cabelo cacheado cas
 <br>Visual do celular
 
 ### 3.2.2 Non-Playable Characters (NPCs)
+<!--Revisado por Dominique-->
 
 | NPC | Perfil / Conceito | Diálogo | Salário | Saldo | Item Desejado | Valor | Classe Financeira | Mecânica Ensinada | Diferencial de Gameplay | Sprite |
 |-----|--------------------|---------|---------|-------|----------------|-------|-------------------|-------------------|--------------------------|---------------|
