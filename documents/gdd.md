@@ -282,22 +282,26 @@ Visual do celular
 Referências:
 Carlos
 Referência: Sprite criado com Gemini (Nano Banana Pro) a partir de prompt para geração de personagem em pixel art estilo retrô 16-bits.
+Prompt: "Crie um sprite em pixel art no mesmo estilo retrô 16-bits dos personagens do meu jogo, mantendo a mesma densidade de pixels, bordas limpas e sombreamento simples, sem blur ou efeitos modernos. O personagem se chama Carlos, é um homem de cerca de 30 anos, com cabelo castanho curto, pele clara e olhos verdes, com uma expressão amigável. Ele veste uma camisa social branca e possui um braço robótico metálico com detalhes em azul. O personagem deve aparecer do peito para cima, centralizado, em fundo neutro, mantendo exatamente o mesmo estilo visual dos outros personagens do jogo."<br>
 
 Marcos
 Referência: Base de sprite retirada de [https://www.vecteezy.com/free-vector/pixel-avatar](https://www.vecteezy.com/free-vector/pixel-avatar) e modificada com Gemini para representar um personagem cego mantendo o mesmo estilo pixel art.
+prompt:"Use exatamente o mesmo estilo de pixel art da imagem de referência, mantendo o design do personagem, a paleta de cores, o sombreamento e as proporções originais. O personagem deve permanecer idêntico ao original: mesmo rosto, cabelo castanho curto, tom de pele, expressão amigável e mesmas roupas. O estilo deve continuar sendo pixel art retrô de 16 bits, com densidade de pixels consistente, bordas limpas e sem blur ou efeitos modernos. A única modificação deve ser representar que o personagem é cego. Para isso, altere apenas a região dos olhos, adicionando óculos escuros simples em pixel art ou ajustando os olhos para indicar deficiência visual, sem modificar o restante do personagem. Não redesenhe o personagem, não mude o estilo artístico e não adicione novos elementos além dessa pequena modificação visual."<br>
 
 Jéssica
 Referência: Personagem criado com ChatGPT a partir de prompt para retrato em pixel art estilo retrô 8/16 bits.
+prompt:"Retrato em pixel art de uma jovem mulher em estilo retrô de 8/16 bits. Ela tem um corte de cabelo curto castanho-escuro, estilo chanel, com as pontas levemente desarrumadas e uma franja lateral que cobre parte de um dos olhos. Seu olho visível é azul brilhante. Ela tem pele clara, traços faciais simples em pixel art, lábios pequenos e vermelhos e uma expressão neutra e calma. A personagem é mostrada do peito para cima, olhando para frente. Ela veste uma blusa vermelha simples de mangas curtas. O sprite utiliza contornos pretos nítidos, sombreamento mínimo e paleta de cores clássica de jogos retrô. Fundo transparente com um padrão quadriculado típico de softwares de edição de sprites. Personagem centralizada, bordas de pixel nítidas, tamanho de pixel consistente."<br>
 
 Roberto
 Referência: Sprite criado com Gemini (Nano Banana Pro) a partir de prompt para personagem masculino em pixel art 16-bit.
+prompt: "Homem adulto de bigode em pixel art 16-bit. Ele tem pele bronzeada, cabelo preto cacheado e olhos castanhos. Ele veste uma jaqueta de moletom cinza escura aberta sobre uma camiseta vermelha. Fundo branco puro, pose de busto direta. Estilo retrô detalhado."<br>
 
-NPC 5 (Financiamento)
+Júlia
 Referência: [https://in.pinterest.com/pin/593771532167070857/](https://in.pinterest.com/pin/593771532167070857/)
 
 Mariana
 Referência: Sprite criado com Gemini (Nano Banana Pro) a partir de prompt para personagem em pixel art estilo retrô 16-bits.
-
+Prompt:"Crie um sprite de personagem em pixel art no mesmo estilo retrô 16-bits dos personagens do meu jogo, mantendo a mesma densidade de pixels, bordas limpas e sombreamento simples, sem blur ou efeitos modernos. A personagem se chama Mariana, é uma jovem adulta com cabelo ruivo preso em um coque alto, pele clara e expressão confiante. Ela tem um estilo andrógino e veste uma camiseta branca simples com um pequeno detalhe em cores do arco-íris, representando sua identidade LGBT. O personagem deve aparecer do peito para cima, centralizado, com fundo neutro, mantendo exatamente o mesmo estilo visual dos outros personagens do jogo."<br>
 
 ### 3.2.2.1. Antagonistas
 <!--Revisado por Bento-->
