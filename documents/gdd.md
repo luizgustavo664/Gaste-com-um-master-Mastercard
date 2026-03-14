@@ -581,6 +581,118 @@ Apertar espaço para avançar diálogos: Com isso, o jogador pode ler os diálog
 
 *Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.*
 
+## 3.9. Referências e Processo de Criação dos Elementos Visuais (sprint 3)
+
+1. Tela de Fim de Dia
+
+- Referências:
+    - Arte da série de games: Papa's Freezeria
+    - Jogos de 7 erros
+
+- Ferramentas utilizadas:
+    - Geração de imagem generativa — ChatGPT
+    - Edição gráfica — Photoshop (efeito de hover)
+
+- Processo de criação do cenário (prompt):
+
+    - “fundo de quarto aconchegante em pixel art, estilo jogo indie retrô, parede azul com textura suave, prateleiras de madeira na parede, lâmpada pendente emitindo luz quente, janela redonda mostrando céu noturno com lua crescente e estrelas, pequeno calendário na parede marcando 10 de março, iluminação suave e acolhedora, atmosfera tranquila noturna, cenário vazio sem móveis principais, pixel art detalhado estilo 16-bit, cenário de jogo 2D visto de frente, estética de videogame retrô, background para jogo”
+
+- Elementos criados com IA generativa:
+    - Tela de fundo
+    - Armário aberto e fechado
+    - Livro aberto e fechado
+    - Monitor desligado e ligado
+    - Calendário
+
+- Processo de criação de elementos separados (assets):
+
+    - “objetos de quarto em pixel art estilo jogo indie, assets de jogo em pixel art, mesa de madeira, monitor de computador, livro fechado, gaveteiro, armário de madeira, prateleiras de madeira, lâmpada pendente, janela com lua e estrelas, calendário de parede, cada objeto isolado, fundo transparente ou fundo simples, estilo pixel art 16-bit, arte limpa para assets de jogo, vista frontal, estilo retrô de videogame”
+
+- Edição adicional:
+    - Para o efeito de hover, foi utilizado Photoshop para adicionar uma outline amarela.
+
+---
+
+2. Cutscene
+
+- Ferramentas utilizadas:
+    - Geração de imagem generativa — ChatGPT
+
+- Prompt utilizado:
+
+    - Cena em pixel art mostrando um jovem empresário dentro de um elevador corporativo. Ele usa terno preto e gravata vermelha e olha para o relógio preocupado. O elevador possui painel de botões e indicador de andares. Estilo pixel art retrô com iluminação simples e ambiente minimalista.
+
+---
+
+3. Personagens
+
+- Referências:
+    - Artes produzidas por ChatGPT e Gemini (temporárias, serão substituídas na próxima sprint).
+
+---
+
+4. Celular (Interface In-game)
+
+- Ferramentas utilizadas:
+    - Geração de imagem generativa — ChatGPT
+
+- Prompt utilizado:
+
+    - “Chat, eu quero que você crie a imagem de um celular para o meu jogo Gaste como um Master, mostrando a tela como se fosse um guia financeiro interno do jogo. O design deve parecer parte da interface do game, fundo escuro e botões bem destacados com os títulos ‘Crédito’, ‘Débito’, ‘Pré-pago’ e ‘Juros’. Quero que o celular seja centralizado, com estilo 2D.”
+
+---
+
+5. Barra de Progressão
+
+- Ferramentas utilizadas:
+    - Geração de imagem generativa — ChatGPT
+
+- Prompt utilizado:
+
+    - Interface de jogo em pixel art mostrando várias barras de progresso horizontais com um estilo retrô de RPG. Cada barra possui uma moldura espessa em pixel art laranja com sombreamento mais escuro e um fundo branco no interior. As barras estão dispostas sobre um fundo cinza claro.
+
+    - Na parte superior central, há uma barra de progresso vazia (sem preenchimento).
+
+    - Abaixo dela, há duas barras menores lado a lado:
+        - barra da esquerda preenchida com cerca de 25% de vermelho
+        - barra da direita preenchida com cerca de 40% de amarelo
+
+    - Abaixo delas, há uma barra centralizada preenchida com cerca de 50% de amarelo.
+
+    - Na parte inferior, há duas barras lado a lado:
+        - barra da esquerda preenchida com cerca de 60%, com transição de amarelo para verde claro
+        - barra da direita 100% preenchida com verde brilhante
+
+    - Elementos de interface de usuário em pixel art retrô, bordas limpas, sombreamento minimalista, estilo clássico de barra de vida/mana de RPG.
+
+---
+
+6. Elementos de HUD
+
+- Ferramentas utilizadas:
+    - Geração de imagem generativa — ChatGPT
+
+- Prompt utilizado:
+
+    - Elementos de interface (UI) em pixel art para um jogo de gestão financeira ambientado em um escritório corporativo. Criar vários elementos de gameplay no mesmo estilo visual: barras de progresso, botões de decisão, pop-ups de notificação, ícones de moedas, marcações de acerto (check), símbolos de erro, pequenos gráficos financeiros, ícones de documentos, calculadora e caixas de diálogo de clientes.
+
+    - O estilo deve seguir pixel art retrô de 16-bits, com clusters de pixels limpos, paleta de cores limitada e contornos bem definidos para boa leitura na interface.
+
+    - A ambientação deve remeter a um escritório corporativo aconchegante, com mesas de madeira, computadores, papéis, gráficos financeiros e iluminação suave.
+
+    - Os elementos devem parecer profissionais, mas ao mesmo tempo lúdicos, inspirados em jogos de gerenciamento em pixel art.
+
+---
+
+7. Tela de Feedback
+
+- Ferramentas utilizadas:
+    - Geração de imagem generativa — ChatGPT
+
+- Prompt utilizado:
+
+    - “Utilizando o meu personagem, e na tela verde, informações do salário do personagem e na tela vermelha informações sobre quantos clientes o jogador acertou e errou, refaça a primeira tela.”
+
 # <a name="c4"></a>4. Desenvolvimento do Jogo
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
