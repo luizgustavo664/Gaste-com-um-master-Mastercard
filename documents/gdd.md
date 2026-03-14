@@ -264,8 +264,8 @@ Criado por: Gemini (Nano Banana)
 Prompt para desenvolvimento do personagem:
 Personagem em pixel art para jogo 2D. Jovem profissional com cabelo cacheado castanho escuro, pele morena clara e óculos retangulares. Ele está vestindo um terno preto, camisa branca e gravata vermelha. Expressão facial neutra, visão frontal. Estilo retrô de pixel art semelhante a jogos clássicos de RPG. Contorno limpo, sombreamento simples e pixels consistentes. Personagem centralizado, fácil de reconhecer em interface de jogo. Escala de sprite 32x32 ou 64x64, fundo transparente.
 
-Visual do celular
 <img src="./assets/imagenssecao3/celularInterface.png">
+<br>Visual do celular
 
 ### 3.2.2 Non-Playable Characters (NPCs)
 
