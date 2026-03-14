@@ -848,7 +848,7 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 (O código responsável pela função da maquininha)
 
 
-## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
+## 4.3. Desenvolvimento intermediário do jogo (sprint 3) 
 <img src="./assets/imagenssecao3/DiagramaFinal.png">   <!-- Revisado por Luiz Gustavo, Arthur e Dominique -->
 
 Diagrama do que foi implementado nessa sprint
