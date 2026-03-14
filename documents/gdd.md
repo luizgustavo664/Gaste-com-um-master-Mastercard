@@ -398,7 +398,7 @@ Esses sistemas podem ser considerados para versões futuras caso haja expansão 
 
 
 
-<img src="./assets/imagenssecao3/diagramaDeCenas.png">   <!-- Revisado por Luiz Gustavo e Arthur -->
+<img src="./assets/imagenssecao3/diagramaDeCenas.png">   <!-- Revisado por Luiz Gustavo, Arthur e Dominique-->
 *O Diagrama explicando e detalhando oque foi implementado nessa sprint.
 
 <!--<img src="./assets/imagenssecao3/diagramaDeCenas2.jpeg">
