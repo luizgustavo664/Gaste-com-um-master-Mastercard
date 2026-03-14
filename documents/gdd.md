@@ -581,7 +581,7 @@ Apertar espaço para avançar diálogos: Com isso, o jogador pode ler os diálog
 
 *Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.*
 
-## 3.9. Referências e Processo de Criação dos Elementos Visuais (sprint 3)
+## 3.9. Referências e Processo de Criação dos Elementos Visuais (adicionado na sprint 3)
 
 1. Tela de Fim de Dia
 
