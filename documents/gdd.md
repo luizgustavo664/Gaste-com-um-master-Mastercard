@@ -750,33 +750,6 @@ Durante a Sprint 3, o foco do desenvolvimento foi a implementação do tutorial 
 O tutorial foi projetado como um treinamento dentro da narrativa do jogo, conduzido pela chefe Kátia, personagem responsável por orientar o novo consultor financeiro em seu primeiro dia de trabalho. Durante essa sequência, o jogador aprende a utilizar os principais elementos da interface, como a análise de dados bancários, interação com objetos da mesa e o sistema de decisão entre aprovar ou rejeitar uma proposta financeira.
 
 A estrutura do tutorial foi inspirada em jogos de análise documental, como Papers, Please, nos quais o jogador aprende as mecânicas gradualmente por meio de interações diretas com o ambiente de trabalho e instruções de um personagem guia.
-## Estrutura do código da cutscene 
-<!-- Cutscene revisado por Dominique -->
-<Img src="./assets/imagenssecao4/cena00.png" width="50%">
-Esta estrutura organiza os arquivos da cutscene, separando imagens e áudios por cena para facilitar o uso no código <br>
-<Img src="./assets/imagenssecao4/tela1.png" width="50%">
-Este código gerencia os frames visuais da cutscene, exibindo as imagens com efeito de fade-in e controlando a sobreposição na tela.<br>
-<Img src="./assets/imagenssecao4/tela2.png" width="50%">
-Este código inicia o sistema de áudio da cutscene e define como os sons da cena serão reproduzidos.<br>
-<Img src="./assets/imagenssecao4/tela3.png" width="50%">
-Este trecho controla a reprodução dos áudios, permitindo tocar sons em sequência ou simultaneamente e interrompê-los quando necessário.<br>
-
-<Img src="./assets/imagenssecao4/tela4.png" width="50%">
-Este código controla a ordem das cenas da cutscene, exibindo cada frame e iniciando o áudio correspondente.<br>
-<Img src="./assets/imagenssecao4/tela5.png" width="50%">
-Este método permite que o jogador pule a cutscene, interrompendo o tempo da cena e todos os áudios ativos.<br>
-<Img src="./assets/imagenssecao4/tela6.png" width="50%">
-Este código define as configurações das primeiras etapas da cutscene, incluindo imagens, sons e duração de cada parte.<br>
-<Img src="./assets/imagenssecao4/cena7.png" width="50%">
-Este trecho define as cenas finais da cutscene, especificando os sons e as propriedades visuais de cada etapa.<br>
-<Img src="./assets/imagenssecao4/cena8.png" width="50%">
-Este código prepara os componentes da cutscene, criando os controladores de imagem, áudio e sequência.<br>
-<Img src="./assets/imagenssecao4/cena9.png" width="50">
-Este código cria o botão que permite ao jogador pular a cutscene e adiciona animações quando o mouse passa sobre ele.<br>
-<Img src="./assets/imagenssecao4/cena10.png" width="50%">
-Este trecho controla a interação do botão de pular e prepara a transição final da cutscene.<br>
-<Img src="./assets/imagenssecao4/cena11.png" width="50%">
-Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima cena do jogo.<br>
 
 O desing de Kátia foi feito a partir de um pacote assets e editado em editores online <br>
 Assets utilizados:<br>
@@ -825,6 +798,34 @@ O botão permite que o jogador retorne à do menu principal. Sua função princi
 ![Código 1](assets/imagenssecao4/Código_1_botão.png)
 ![Código 2](assets/imagenssecao4/Código_2_botão.png)
 ![Tela VSCode](assets/imagenssecao4/Tela_Vscode_em_desenvolvimento.png)
+
+## Estrutura do código da cutscene 
+<!-- Cutscene revisado por Dominique -->
+<Img src="./assets/imagenssecao4/cena00.png" width="50%">
+Esta estrutura organiza os arquivos da cutscene, separando imagens e áudios por cena para facilitar o uso no código <br>
+<Img src="./assets/imagenssecao4/tela1.png" width="50%">
+Este código gerencia os frames visuais da cutscene, exibindo as imagens com efeito de fade-in e controlando a sobreposição na tela.<br>
+<Img src="./assets/imagenssecao4/tela2.png" width="50%">
+Este código inicia o sistema de áudio da cutscene e define como os sons da cena serão reproduzidos.<br>
+<Img src="./assets/imagenssecao4/tela3.png" width="50%">
+Este trecho controla a reprodução dos áudios, permitindo tocar sons em sequência ou simultaneamente e interrompê-los quando necessário.<br>
+
+<Img src="./assets/imagenssecao4/tela4.png" width="50%">
+Este código controla a ordem das cenas da cutscene, exibindo cada frame e iniciando o áudio correspondente.<br>
+<Img src="./assets/imagenssecao4/tela5.png" width="50%">
+Este método permite que o jogador pule a cutscene, interrompendo o tempo da cena e todos os áudios ativos.<br>
+<Img src="./assets/imagenssecao4/tela6.png" width="50%">
+Este código define as configurações das primeiras etapas da cutscene, incluindo imagens, sons e duração de cada parte.<br>
+<Img src="./assets/imagenssecao4/cena7.png" width="50%">
+Este trecho define as cenas finais da cutscene, especificando os sons e as propriedades visuais de cada etapa.<br>
+<Img src="./assets/imagenssecao4/cena8.png" width="50%">
+Este código prepara os componentes da cutscene, criando os controladores de imagem, áudio e sequência.<br>
+<Img src="./assets/imagenssecao4/cena9.png" width="50">
+Este código cria o botão que permite ao jogador pular a cutscene e adiciona animações quando o mouse passa sobre ele.<br>
+<Img src="./assets/imagenssecao4/cena10.png" width="50%">
+Este trecho controla a interação do botão de pular e prepara a transição final da cutscene.<br>
+<Img src="./assets/imagenssecao4/cena11.png" width="50%">
+Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima cena do jogo.<br>
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
