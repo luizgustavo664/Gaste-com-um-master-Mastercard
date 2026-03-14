@@ -694,6 +694,20 @@ Apertar espaço para avançar diálogos: Com isso, o jogador pode ler os diálog
 
     - “Utilizando o meu personagem, e na tela verde, informações do salário do personagem e na tela vermelha informações sobre quantos clientes o jogador acertou e errou, refaça a primeira tela.”
 
+---
+### 3.9.1 Concepts que precisam de mudanças
+
+1. Concepts dos NPC's (alinhar os estilos para manter uma ordem visual);
+
+2. Cenário do banco na tela principal de atendimento;
+
+3. Tela de feedback;
+
+4. Personagem principal;
+
+5. Ampliação das imagens da cutscene no Photoshop.
+
+
 # <a name="c4"></a>4. Desenvolvimento do Jogo
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
