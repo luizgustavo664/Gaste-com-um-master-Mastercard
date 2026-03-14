@@ -356,7 +356,8 @@ O tempo do jogo é relativo a cada pessoa. Assim que o jogador finalizar todos o
 
 ### 3.3.4. Concept Art (sprint 2)  <!-- Revisado por Luiz Gustavo-->
 
-<img src="./assets/imagenssecao3/tela-dados-exemplo.png">
+[Link de acesso para Concept Art](https://drive.google.com/file/d/1xXAa-S_cixaoNk7KpCmvlZYygJ52QH2y/view?usp=sharing)
+<!--<img src="./assets/imagenssecao3/tela-dados-exemplo.png">
 
 Concept da tela de dados bancários do cliente e sua proposta de compra.
 
@@ -391,16 +392,16 @@ Inventário: Não há coleta ou armazenamento de itens durante a jogabilidade.
 Bestiário: O jogo não possui sistema de registro ou catalogação de inimigos/criaturas.
 
 Esses sistemas podem ser considerados para versões futuras caso haja expansão do conteúdo ou introdução de novos elementos de progressão.
-
+-->
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2) 
 
 
 
-<img src="./assets/imagenssecao3/diagramaDeCenas.jpeg">   <!-- Revisado por Luiz Gustavo e Arthur -->
+<img src="./assets/imagenssecao3/diagramaDeCenas.png">   <!-- Revisado por Luiz Gustavo e Arthur -->
 *O Diagrama explicando e detalhando oque foi implementado nessa sprint.
 
-<img src="./assets/imagenssecao3/diagramaDeCenas2.jpeg">
-* ##EXTRA Wireframe mostrando o fluxo de decisões do jogador no jogo.
+<!--<img src="./assets/imagenssecao3/diagramaDeCenas2.jpeg">
+* ##EXTRA Wireframe mostrando o fluxo de decisões do jogador no jogo.-->
 
 ## 3.6. Regras do jogo (sprint 3)
 
@@ -555,20 +556,20 @@ Indica o nível de exposição do cliente a problemas financeiros com base nas d
 Arraste do cartão: O jogador consegue arrastar o cartão do cliente para dentro da
 maquininha para fazer a efetuação de um pagamento.
 
-<img src="documents/assets/mecanicas-secao3/mec-arraste.png">
+<!--img src="documents/assets/mecanicas-secao3/mec-arraste.png">-->
   
 Celular: O celular é a ferramenta que ajuda o jogador a entender as opções disponíveis e tomar decisões conscientes durante as fases. Sempre que surgir uma situação financeira, o jogador poderá usar o celular para consultar explicações rápidas sobre cada forma de pagamento e seus impactos. Na tela de mecânicas, aparecem as opções de Crédito, Débito, Pré-pago e Juros. Ao tocar em cada botão, o jogador recebe uma explicação clara sobre como aquela opção funciona, quando é mais indicada e quais podem ser suas consequências. O botão Crédito explica sobre compras parceladas e a possibilidade de cobrança de juros. O débito mostra que o valor sai diretamente do saldo disponível. O Pré-pago apresenta a ideia de gastar apenas o valor previamente carregado. Já a opção Juros explica o que acontece quando há atraso ou uso excessivo do crédito.
 
-<img src="documents/assets/mecanicas-secao3/mec-celular.png">
+<!--<img src="documents/assets/mecanicas-secao3/mec-celular.png"> -->
 Lupa: O jogador consegue usar a lupa para observar o erro de uma decisão e ter uma observação maior a partir do uso da notificação do celular.
 
-<img src="documents/assets/mecanicas-secao3/mec-lupa.png">
+<!--<img src="documents/assets/mecanicas-secao3/mec-lupa.png"> -->
 Zoom: O jogador consegue inspecionar os dados do cliente para conferir com maior clareza suas informações e melhor visibilidade.
 
-<img src="documents/assets/mecanicas-secao3/mec-zoom.png">
+<!--<img src="documents/assets/mecanicas-secao3/mec-zoom.png"> -->
 Escolha de decisão: O jogador consegue aprovar a decisão do cliente como certa ou errada.
 
-<img src="documents/assets/mecanicas-secao3/mec-escolha.png">
+<!--<img src="documents/assets/mecanicas-secao3/mec-escolha.png"> -->
 Sistema do fim do dia: O jogador consegue ver sua devida pontuação após passar por todos os clientes do dia, sendo visível se ajudou ou não o cliente, quantos foram ajudados e dinheiro ganho.
 
 Clique: O jogador consegue interagir com certos objetos ao clicar na tela.
