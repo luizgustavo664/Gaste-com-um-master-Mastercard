@@ -9,12 +9,14 @@ export default class MinigameCarrinho extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('barra',         'assets/images/cenarios/TelaMinigame/barra.png');
-        this.load.image('controle',      'assets/images/cenarios/TelaMinigame/controle.png');
+        this.load.image('barra','   assets/images/cenarios/TelaMinigame/barra.png');
+        this.load.image('controle','assets/images/cenarios/TelaMinigame/controle.png');
         this.load.image('dica',          'assets/images/cenarios/TelaMinigame/dica.png');
         this.load.image('fundoHud',      'assets/images/cenarios/TelaMinigame/fundoHud.png');
         this.load.image('fundoMinigame', 'assets/images/cenarios/TelaMinigame/fundoMinigame.png');
         this.load.image('objetivo',      'assets/images/cenarios/TelaMinigame/objetivo.png');
+        this.load.image('porcentagemDeDesconto',  'assets/images/cenarios/TelaMinigame/porcentagemDeDesconto.png');
+
 
         // ── ESTILINGUE EM 2 CAMADAS ──────────────────────────────────
         // depth 1 → parte de trás (tronco + base) — fica atrás do produto
@@ -48,14 +50,15 @@ export default class MinigameCarrinho extends Phaser.Scene {
 
         this.add.image(width / 2, height / 2, 'fundoMinigame').setDepth(0);
         this.add.image(width / 2, 720, 'fundoHud').setScale(1).setDepth(10);
+        this.add.image(width / 2, 90, 'porcentagemDeDesconto').setScale(1).setDepth(10);
 
-        this.add.text(width / 2, 15, 'Porcentagem de desconto', {
+        /*this.add.text(width / 2, 15, 'Porcentagem de desconto', {
             fontSize: '32px', fill: '#ffffff',
             fontStyle: 'bold', fontFamily: 'Courier'
-        }).setOrigin(0.5).setDepth(10);
+        }).setOrigin(0.5).setDepth(10); */
 
-        this.textoDesconto = this.add.text(width / 2, 70, 'DESCONTO: 0%', {
-            fontSize: '24px', fill: '#00ff00', fontFamily: 'Courier'
+        this.textoDesconto = this.add.text(width / 2, 100, 'DESCONTO: 0%', {
+            fontSize: '24px', fill: '#000000', fontFamily: 'Courier'
         }).setOrigin(0.5).setDepth(10);
 
         this.textoContador = this.add.text(20, 110, 'LANÇAMENTOS: 0 / 4', {
