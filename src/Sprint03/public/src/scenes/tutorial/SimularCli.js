@@ -79,16 +79,8 @@ export default class SimularCli extends Phaser.Scene {
             opcaoCorreta: 'red',
             recompensa: 150,
             penalidade: 50,
-            feedbackAcerto: [
-                "Muito bem! O Dante pode ate querer investir na banda dele, mas se ele fizer isso vai ficar basicamente sem dinheiro.",
-                "Ele provavelmente nao vai conseguir pagar as contas dele, e isso pode acabar prejudicando ele no futuro.",
-                "Amanha vai ser seu primeiro dia de trabalho e eu quero ver voce arrasando igual teria feito com o Dante, entao aproveite para descansar e se preparar."
-            ],
-            feedbackErro: [
-                "Olha voce nao fez uma boa escolha, acho que o Dante nao iria gostar muito disso...",
-                "Mas relaxe, isso e so o comeco. Na proxima vez, tente analisar melhor os dados do cliente para tomar a melhor decisao possivel.",
-                "Amanha e seu primeiro dia de trabalho, entao aproveite para descansar e se preparar."
-            ]
+           
+            
         });
 
         // falas do cliente Dante
