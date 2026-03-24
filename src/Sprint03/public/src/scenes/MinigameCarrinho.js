@@ -16,6 +16,7 @@ export default class MinigameCarrinho extends Phaser.Scene {
         this.load.image('fundoMinigame', 'assets/images/cenarios/TelaMinigame/fundoMinigame.png');
         this.load.image('objetivo',      'assets/images/cenarios/TelaMinigame/objetivo.png');
         this.load.image('porcentagemDeDesconto',  'assets/images/cenarios/TelaMinigame/porcentagemDeDesconto.png');
+        this.load.image('lancamento',    'assets/images/cenarios/TelaMinigame/lancamentos.png');
 
 
         // ── ESTILINGUE EM 2 CAMADAS ──────────────────────────────────
@@ -51,30 +52,19 @@ export default class MinigameCarrinho extends Phaser.Scene {
         this.add.image(width / 2, height / 2, 'fundoMinigame').setDepth(0);
         this.add.image(width / 2, 720, 'fundoHud').setScale(1).setDepth(10);
         this.add.image(width / 2, 90, 'porcentagemDeDesconto').setScale(1).setDepth(10);
-
-        /*this.add.text(width / 2, 15, 'Porcentagem de desconto', {
-            fontSize: '32px', fill: '#ffffff',
-            fontStyle: 'bold', fontFamily: 'Courier'
-        }).setOrigin(0.5).setDepth(10); */
+        this.add.image(width/7.5, 120, 'lancamento').setScale(0.7).setDepth(11);
 
         this.textoDesconto = this.add.text(width / 2, 100, 'DESCONTO: 0%', {
             fontSize: '24px', fill: '#000000', fontFamily: 'Courier'
         }).setOrigin(0.5).setDepth(10);
 
-        this.textoContador = this.add.text(20, 110, 'LANÇAMENTOS: 0 / 4', {
-            fontSize: '20px', fill: '#ffffff', fontFamily: 'Courier'
-        }).setDepth(10);
+        this.textoContador = this.add.text(175, 107, '0 / 4', {
+            fontSize: '24px', fill: '#2C180F', fontFamily: 'Courier'
+        }).setDepth(12);
 
         this.add.image(150,         height - 80, 'controle').setScale(0.8).setDepth(10);
         this.add.image(width / 2,   height - 80, 'objetivo').setScale(0.8).setDepth(10);
         this.add.image(width - 190, height - 80, 'dica').setScale(0.8).setDepth(10);
-
-        this.textoInstrucao = this.add.text(width / 2, height - 160, 'PRESSIONE SPACE PARA LANÇAR', {
-            fontSize: '20px', fill: '#ffffff',
-            backgroundColor: '#eeff00',
-            padding: { x: 10, y: 5 },
-            fontFamily: 'Courier'
-        }).setOrigin(0.5).setDepth(10);
 
         // ── 2. ANIMAÇÕES ─────────────────────────────────────────────
         // Criadas para as duas camadas com a mesma lógica de frames
@@ -175,7 +165,7 @@ export default class MinigameCarrinho extends Phaser.Scene {
         const barraY      = height - 235;
         const barraWidth  = 600;
         const barraHeight = 32;
-        const barraX      = width / 2  - 20; // ← mude só esse valor para deslocar horizontalmente
+        const barraX      = width / 2  - 20;
 
         const graphics = this.add.graphics().setDepth(15);
 
@@ -236,7 +226,6 @@ export default class MinigameCarrinho extends Phaser.Scene {
     // ────────────────────────────────────────────────────────────────
     iniciarAnimacaoEstilingue() {
         this.state = 'PULLING';
-        this.textoInstrucao.setVisible(false);
 
         const distCentro = Math.abs(this.marcador.x - this.centroBarra);
 
@@ -360,14 +349,13 @@ export default class MinigameCarrinho extends Phaser.Scene {
 
         const descontoAtual = this.acertos * 5;
         this.textoDesconto.setText(`DESCONTO: ${descontoAtual}%`);
-        this.textoContador.setText(`LANÇAMENTOS: ${this.totalLancados} / ${this.totalLancamentos}`);
+        this.textoContador.setText(`${this.totalLancados} / ${this.totalLancamentos}`);
 
         console.log(`Lançamento ${this.totalLancados}: ${this.resultado} | dist: ${dist.toFixed(0)} | acertos: ${this.acertos}`);
 
         if (this.totalLancados < this.totalLancamentos) {
             this.time.delayedCall(800, () => {
                 this.produto = this.criarProdutoAleatorio();
-                this.textoInstrucao.setVisible(true);
                 this.state = 'AIMING';
             });
         } else {

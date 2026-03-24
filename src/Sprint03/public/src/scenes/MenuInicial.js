@@ -77,8 +77,11 @@ export default class MenuInicial extends Phaser.Scene {
         // Quando o botão é clicado
         this.clicarMenu.on('pointerdown', () => {
 
-            // Inicia o teste
+            
+            
+            //Inicia o teste do MinigameCarrinho
             this.scene.start("MinigameCarrinho");
+            
             
             // Faz um fade out da câmera
             this.cameras.main.fadeOut(500, 0, 0, 0);
@@ -87,9 +90,6 @@ export default class MenuInicial extends Phaser.Scene {
             // Após o fade terminar, inicia o Minigame (ou a Cutscene, dependendo do fluxo desejado)
             this.cameras.main.once("camerafadeoutcomplete", () => {
                 this.scene.start("CutsceneInicial");
-                
-                // --- MODO TESTE: Indo direto para o Minigame ---
-                this.scene.start("MinigameCarrinho");
                 
                 // Original:
                 // this.scene.start("CutsceneInicial");
