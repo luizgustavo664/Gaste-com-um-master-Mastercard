@@ -20,8 +20,7 @@ import WelcomeDiaUm from './diaUm/WelcomediaUM.js';
 import IntroCarlos from './diaUm/introCarlos.js';
 
 // adiciona as cenas ao config do jogo
-gameConfig.scene = [Boot, MenuInicial, CutsceneInicial, WelcomeScene, WelcomeDiaUm, MecPrinc, EmoBotoesTutorial, EmDesenvolvimento, SimularCli, FeedbackBom, FeedbackRuim, IntroCarlos];
-gameConfig.scene = [Boot, MenuInicial, MinigameCarrinho, CutsceneInicial, WelcomeScene, MecPrinc, EmoBotoesTutorial, EmDesenvolvimento, SimularCli, FeedbackBom, FeedbackRuim];
+gameConfig.scene = [Boot, MenuInicial, MinigameCarrinho, CutsceneInicial, WelcomeScene, WelcomeDiaUm, MecPrinc, EmoBotoesTutorial, EmDesenvolvimento, SimularCli, FeedbackBom, FeedbackRuim, IntroCarlos];
 
 // cria e inicia o jogo
 const game = new Phaser.Game(gameConfig);

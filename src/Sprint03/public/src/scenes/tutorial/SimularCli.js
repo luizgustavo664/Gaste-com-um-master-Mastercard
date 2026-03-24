@@ -18,7 +18,7 @@ export default class SimularCli extends Phaser.Scene {
 
     preload() {
         // carrega assets usados apenas nesta cena
-         this.load.image('npcEmo', 'assets/images/personagens/npcEmo.png');
+        this.load.image('npcEmo', 'assets/images/personagens/npcEmo.png');
     }
 
     // Prepara o estado inicial da cena e inicia o fluxo principal.
@@ -30,10 +30,6 @@ export default class SimularCli extends Phaser.Scene {
         this.iniciarDialogo();
 
         this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcEmo').setScale(4.0);
-
-
-    }
-
     }
 
     // Centraliza as propriedades mutaveis da cena.
@@ -169,13 +165,13 @@ export default class SimularCli extends Phaser.Scene {
     }
 
     // Callbacks reservados para futuras reacoes especificas de cada app.
-    onCelularCredito() {}
+    onCelularCredito() { }
 
-    onCelularDebito() {}
+    onCelularDebito() { }
 
-    onCelularJuros() {}
+    onCelularJuros() { }
 
-    onCelularPrePago() {}
+    onCelularPrePago() { }
 
     // Exibe o quadro com os dados e libera o fluxo final apos o zoom.
     mostrarQuadroDados() {
