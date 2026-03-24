@@ -13,7 +13,9 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
 
     preload() {
         // Assets comuns carregados em Boot.js.
-        // Esta cena so usa assets ja disponiveis no cache.
+        // Esta cena só usa assets já disponíveis no cache.
+        this.load.image('npcEmo', 'assets/images/personagens/npcEmo.png');
+
     }
 
     create() {
@@ -27,6 +29,8 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         this.criarNPC();
         this.criarUI();
         this.iniciarDialogo();
+        this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcEmo').setScale(4.0);
+
     }
 
     criarCenario() {

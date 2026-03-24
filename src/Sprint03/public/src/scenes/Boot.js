@@ -1,6 +1,8 @@
 // Cena de boot: executa uma vez no início para carregar todos os assets compartilhados
 // Manter texturas, áudio e cursores comuns em um único lugar evita
 // recarregamentos e conflitos de chave em cenas posteriores.
+
+import { DEBUG, DEBUG_SCENE } from '../config/debugConfig.js';
 export default class Boot extends Phaser.Scene {
 
     constructor() {
@@ -20,13 +22,14 @@ export default class Boot extends Phaser.Scene {
         //Elementos gerais - ASSETS COMPARTILHADOS
         this.load.image('buttonNoRed', 'assets/images/ui/buttonNoRed.png');
         this.load.image('buttonYesGreen', 'assets/images/ui/buttonYesGreen.png');
-        
+
         //Outros botoes
         this.load.image("notificacao", "assets/images/ui/notificacao.png"); //usado em EmoFirstYes
         this.load.image('buttonBack', 'assets/images/Botões m1/botão voltar 1.png');
 
         //Personagem - ASSETS COMPARTILHADOS
         this.load.image('npcEmo', 'assets/images/personagens/personagemEmo.png');
+        this.load.image('carlos', 'assets/images/personagens/carlos.png');
 
         // Cutscene inicial (imagens):
         // os frames já estão na resolução final do jogo; apenas carregamos as texturas.
@@ -78,11 +81,23 @@ export default class Boot extends Phaser.Scene {
     }
 
     create() {
-        // ajustar cursor padrão para uma imagem personalizada
         this.input.setDefaultCursor('url("assets/images/ui/cursor.png"), pointer');
-        
-        // iniciar imediatamente o menu assim que o carregamento terminar
-        this.scene.start('MenuInicial');
+
+        const hasDebugScene = Boolean(
+            DEBUG_SCENE && this.scene?.manager?.keys && this.scene.manager.keys[DEBUG_SCENE]
+        );
+
+        if (DEBUG && DEBUG_SCENE && hasDebugScene) {
+            this.scene.start(DEBUG_SCENE); // vai direto pra fase
+            return;
+        }
+
+        if (DEBUG && DEBUG_SCENE && !hasDebugScene) {
+            // Ajuda a diagnosticar quando a key não bate com `super({ key: '...' })`.
+            console.warn(`[DEBUG] Cena "${DEBUG_SCENE}" não encontrada. Iniciando fluxo normal.`);
+        }
+
+        this.scene.start('MenuInicial'); // fluxo normal do jogo
     }
 }
 

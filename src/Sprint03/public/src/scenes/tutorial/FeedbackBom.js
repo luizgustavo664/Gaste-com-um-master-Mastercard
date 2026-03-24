@@ -8,6 +8,12 @@ export default class FeedbackBom extends Phaser.Scene {
         super({ key: 'feedbackBom' });
     }
 
+    preload() {
+        // Carrega assets específicos desta cena, se necessário.
+        // (Outros assets comuns já estão disponíveis no cache.)
+        this.load.image('npcEmo', 'assets/images/personagens/npcEmo.png');
+    }
+
     create() {
         // Propriedades mantidas para consistência com outras cenas do projeto.
         this.cartao = null;
@@ -17,6 +23,7 @@ export default class FeedbackBom extends Phaser.Scene {
         this.criarCenario();
         this.criarUI();
         this.iniciarDialogo();
+        this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcEmo').setScale(4.0);
     }
 
     criarCenario() {
@@ -44,10 +51,10 @@ export default class FeedbackBom extends Phaser.Scene {
             "Amanhã é seu primeiro dia de trabalho, então aproveite para descansar e se preparar."
         ], () => {
             // Quando terminar o último diálogo, transiciona para o placeholder "EmDesenvolvimento".
-            this.cameras.main.fadeOut(500, 0, 0, 0);
+            this.cameras.main.fadeOut(900, 0, 0, 0);
 
             this.cameras.main.once('camerafadeoutcomplete', () => {
-                this.scene.start('EmDesenvolvimento');
+                this.scene.start('WelcomeDiaUm');
             });
         });
     }

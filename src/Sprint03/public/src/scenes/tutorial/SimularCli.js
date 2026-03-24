@@ -16,6 +16,11 @@ export default class SimularCli extends Phaser.Scene {
         super({ key: 'SimularCli' });
     }
 
+    preload() {
+        // carrega assets usados apenas nesta cena
+         this.load.image('npcEmo', 'assets/images/personagens/npcEmo.png');
+    }
+
     // Prepara o estado inicial da cena e inicia o fluxo principal.
     create() {
         this.initializeState();
@@ -23,6 +28,12 @@ export default class SimularCli extends Phaser.Scene {
         this.criarCenario();
         this.criarUI();
         this.iniciarDialogo();
+
+        this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcEmo').setScale(4.0);
+
+
+    }
+
     }
 
     // Centraliza as propriedades mutaveis da cena.
