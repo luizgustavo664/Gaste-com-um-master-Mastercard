@@ -76,7 +76,6 @@ export default class MenuInicial extends Phaser.Scene {
 
         // Quando o botão é clicado
         this.clicarMenu.on('pointerdown', () => {
-
             // Faz um fade out da câmera
             this.cameras.main.fadeOut(500, 0, 0, 0);
 

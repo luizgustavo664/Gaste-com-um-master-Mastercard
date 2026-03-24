@@ -43,11 +43,11 @@ export default class FeedbackBom extends Phaser.Scene {
             "Mas, relaxe, isso é só o começo, na próxima vez tente analisar melhor os dados do cliente para tomar a melhor decisão possível.",
             "Amanhã é seu primeiro dia de trabalho, então aproveite para descansar e se preparar."
         ], () => {
-            // Quando terminar o último diálogo, transiciona para o placeholder "EmDesenvolvimento".
+            // Quando terminar o último diálogo, avança para a tela de fim do dia.
             this.cameras.main.fadeOut(500, 0, 0, 0);
 
             this.cameras.main.once('camerafadeoutcomplete', () => {
-                this.scene.start('EmDesenvolvimento');
+                this.scene.start('FimDoDia');
             });
         });
     }
