@@ -15,13 +15,13 @@ import CutsceneInicial from './scenes/cutscene/cutsceneInicial.js';
 import SimularCli from './scenes/tutorial/SimularCli.js';
 import FeedbackBom from './scenes/tutorial/FeedbackBom.js';
 import FeedbackRuim from './scenes/tutorial/FeedbackRuim.js';   
+import TelaFeedback from './scenes/TelaFeedback.js';
 
 // adiciona as cenas ao config do jogo
-gameConfig.scene = [Boot, MenuInicial, CutsceneInicial, WelcomeScene, MecPrinc, EmoBotoesTutorial, EmDesenvolvimento, SimularCli, FeedbackBom, FeedbackRuim];
+gameConfig.scene = [Boot, MenuInicial, CutsceneInicial, WelcomeScene, MecPrinc, EmoBotoesTutorial, EmDesenvolvimento, SimularCli, FeedbackBom, FeedbackRuim, TelaFeedback];
 
 // cria e inicia o jogo
 const game = new Phaser.Game(gameConfig);
 
 // exportar para testes ou interações externas se necessário
 export default game;
-

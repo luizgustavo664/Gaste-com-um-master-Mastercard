@@ -1,28 +1,31 @@
-// importa a caixa de diálogo usada para mostrar falas
+// importa a caixa de diÃ¡logo usada para mostrar falas
 import DialogueBox from '../../objects/DialogueBox.js';
 
-// importa o objeto arrastável (cartão que o jogador move)
+// importa o objeto arrastÃ¡vel (cartÃ£o que o jogador move)
 import Draggable from '../../objects/Draggable.js';
 
-// função que cria o cenário base do jogo
+// funÃ§Ã£o que cria o cenÃ¡rio base do jogo
 import { createBaseScene } from '../../utils/sceneHelpers.js';
 
 // componente que permite dar zoom em uma imagem
 import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
 
+// Importa o gerenciador de estado do jogo
+import GameState from '../../utils/GameState.js';
+
 export default class SimularCli extends Phaser.Scene {
 
     constructor() {
-        // define a chave da cena para poder chamá-la com scene.start()
+        // define a chave da cena para poder chamÃ¡-la com scene.start()
         super({ key: 'SimularCli' });
     }
 
     create() {
 
-        // variável que guardará o cartão arrastável
+        // variÃ¡vel que guardarÃ¡ o cartÃ£o arrastÃ¡vel
         this.cartao = null;
 
-        // controla se os botões de decisão já apareceram
+        // controla se os botÃµes de decisÃ£o jÃ¡ apareceram
         this.buttonsShown = false;
 
         // cria partes da cena
@@ -33,7 +36,7 @@ export default class SimularCli extends Phaser.Scene {
     }
 
     criarCenario() {
-        // cria o cenário padrão (mesa, npc, etc)
+        // cria o cenÃ¡rio padrÃ£o (mesa, npc, etc)
         createBaseScene(this);
 
         // adiciona a maquininha na tela
@@ -43,33 +46,50 @@ export default class SimularCli extends Phaser.Scene {
     criarUI() {
         const { width, height } = this.scale;
 
-        // adiciona a imagem da caixa de diálogo
+        // adiciona a imagem da caixa de diÃ¡logo
         this.add.image(width * 0.625, 200, 'caixaDialogo').setScale(1.25);
 
     }
 
     iniciarDialogo() {
 
-        // cria o sistema de diálogo
+        // cria o sistema de diÃ¡logo
         this.blipEmo = new DialogueBox(this, 500, 150, 600, {
             velocidade: 40, // velocidade de escrita do texto
             som: 'blipEmo'  // som enquanto o texto aparece
         });
 
-        // inicia o primeiro diálogo
+        // inicia o primeiro diÃ¡logo
         this.blipEmo.iniciar([
             "Agora vamos fazer um teste.",
             "Eu vou simular um cliente para você analisar.",
             "Imagine que estou no lugar dele."
         ], () => {
 
-            // quando o diálogo termina, inicia a simulação do cliente
+            // quando o diÃ¡logo termina, inicia a simulaÃ§Ã£o do cliente
             this.simularDante();
 
         });
     }
 
     simularDante() {
+        GameState.configurarDecisao({
+            id: 'tutorial-dante',
+            titulo: 'Caso Dante',
+            opcaoCorreta: 'red',
+            recompensa: 150,
+            penalidade: 50,
+            feedbackAcerto: [
+                "Muito bem! O Dante pode ate querer investir na banda dele, mas se ele fizer isso vai ficar basicamente sem dinheiro.",
+                "Ele provavelmente nao vai conseguir pagar as contas dele, e isso pode acabar prejudicando ele no futuro.",
+                "Amanha vai ser seu primeiro dia de trabalho e eu quero ver voce arrasando igual teria feito com o Dante, entao aproveite para descansar e se preparar."
+            ],
+            feedbackErro: [
+                "Olha voce nao fez uma boa escolha, acho que o Dante nao iria gostar muito disso...",
+                "Mas relaxe, isso e so o comeco. Na proxima vez, tente analisar melhor os dados do cliente para tomar a melhor decisao possivel.",
+                "Amanha e seu primeiro dia de trabalho, entao aproveite para descansar e se preparar."
+            ]
+        });
 
         // falas do cliente Dante
         this.blipEmo.iniciar([
@@ -128,18 +148,20 @@ export default class SimularCli extends Phaser.Scene {
 
         // ação ao clicar no botão vermelho
         this.buttonNoRed.setInteractive().on('pointerdown', () => {
-            this.scene.start('feedbackRuim');
+            const resultado = GameState.registrarEscolha('red');
+            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim');
         });
 
         // ação ao clicar no botão verde
         this.buttonYesGreen.setInteractive().on('pointerdown', () => {
-            this.scene.start('feedbackBom');
+            const resultado = GameState.registrarEscolha('green');
+            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim');
         });
     }
 
     mostrarQuadroDados() {
 
-        // cria o quadro com informações do cliente
+        // cria o quadro com informaçõs do cliente
         this.quadro = this.add.image(800, 650, 'quadroDados')
             .setScale(0.35)
             .setAlpha(0)
@@ -162,10 +184,10 @@ export default class SimularCli extends Phaser.Scene {
         this.events.once('zoomClosed', () => {
 
             if (this.blipEmo) {
-                // espaço reservado caso queira usar diálogo depois
+                // espaÃ§o reservado caso queira usar diÃ¡logo depois
             }
 
-            // mostra os botões de decisão
+            // mostra os botÃµes de decisÃ£o
             this.showButtons();
         });
 
@@ -173,10 +195,10 @@ export default class SimularCli extends Phaser.Scene {
 
     update() {
 
-        // se o cartão ainda não existe, não faz nada
+        // se o cartÃ£o ainda nÃ£o existe, nÃ£o faz nada
         if (!this.cartao) return;
 
-        // calcula a distância entre o cartão e a maquininha
+        // calcula a distÃ¢ncia entre o cartÃ£o e a maquininha
         const distancia = Phaser.Math.Distance.Between(
             this.cartao.x,
             this.cartao.y,
@@ -184,7 +206,7 @@ export default class SimularCli extends Phaser.Scene {
             this.maquininha.y
         );
 
-        // se o cartão estiver perto da maquininha
+        // se o cartÃ£o estiver perto da maquininha
         if (!this.quadroAberto && distancia < 70) {
 
             // evita abrir o quadro mais de uma vez
@@ -196,7 +218,7 @@ export default class SimularCli extends Phaser.Scene {
             // toca som da maquininha
             this.sound.play('bipMaquininha');
 
-            // move o cartão automaticamente para a maquininha
+            // move o cartÃ£o automaticamente para a maquininha
             this.tweens.add({
                 targets: this.cartao,
                 x: this.maquininha.x,
