@@ -6,6 +6,7 @@ import gameConfig from './config/gameConfig.js';
 import Boot from './scenes/Boot.js';
 import MenuInicial from './scenes/MenuInicial.js';
 import MecPrinc from './scenes/MecPrinc.js';
+import TelaDicas from './scenes/teladicas.js';
 
 // cenas de tutorial e escolhas
 import EmoBotoesTutorial from './scenes/tutorial/EmoBotoesTutorial.js';
@@ -17,7 +18,7 @@ import FeedbackBom from './scenes/tutorial/FeedbackBom.js';
 import FeedbackRuim from './scenes/tutorial/FeedbackRuim.js';   
 
 // adiciona as cenas ao config do jogo
-gameConfig.scene = [Boot, MenuInicial, CutsceneInicial, WelcomeScene, MecPrinc, EmoBotoesTutorial, EmDesenvolvimento, SimularCli, FeedbackBom, FeedbackRuim];
+gameConfig.scene = [Boot, MenuInicial, TelaDicas, CutsceneInicial, WelcomeScene, MecPrinc, EmoBotoesTutorial, EmDesenvolvimento, SimularCli, FeedbackBom, FeedbackRuim];
 
 // cria e inicia o jogo
 const game = new Phaser.Game(gameConfig);
