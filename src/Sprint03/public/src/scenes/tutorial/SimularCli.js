@@ -1,136 +1,152 @@
-// importa a caixa de diÃ¡logo usada para mostrar falas
+// Importa a caixa de dialogo responsavel por exibir textos com efeito de digitacao.
 import DialogueBox from '../../objects/DialogueBox.js';
 
-// importa o objeto arrastÃ¡vel (cartÃ£o que o jogador move)
+// Importa o objeto arrastavel usado para representar o cartao do cliente.
 import Draggable from '../../objects/Draggable.js';
 
-// funÃ§Ã£o que cria o cenÃ¡rio base do jogo
+// Importa o helper que monta o cenario base compartilhado.
 import { createBaseScene } from '../../utils/sceneHelpers.js';
 
-// componente que permite dar zoom em uma imagem
+// Importa o componente que abre o quadro de dados em zoom.
 import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
 
-// Importa o gerenciador de estado do jogo
+// Importa o singleton que controla saldo, acertos, erros e resultado da decisao.
 import GameState from '../../utils/GameState.js';
 
-export default class SimularCli extends Phaser.Scene {
+// Importa os dados externos dos NPCs para deixar a cena generica.
+import NpcData from '../../utils/NpcData.js';
 
+export default class SimularCli extends Phaser.Scene {
+    // Construtor padrao da cena.
     constructor() {
-        // define a chave da cena para poder chamÃ¡-la com scene.start()
+        // Define a chave usada pelo Phaser para iniciar esta cena.
         super({ key: 'SimularCli' });
     }
 
-    create() {
+    // Recebe os dados enviados por scene.start('SimularCli', data).
+    // Se nenhum dado for informado, o caso "dante" sera usado como padrao.
+    init(data = {}) {
+        // Permite iniciar a cena com uma chave curta, como { npc: 'carlos' }.
+        const npcKey = data.npc || data.npcId || 'dante';
 
-        // variÃ¡vel que guardarÃ¡ o cartÃ£o arrastÃ¡vel
-        this.cartao = null;
+        // Busca no arquivo externo um NPC correspondente a chave recebida.
+        const npcPorChave = NpcData[npcKey];
 
-        // controla se os botÃµes de decisÃ£o jÃ¡ apareceram
-        this.buttonsShown = false;
+        // Tambem aceita um objeto completo pronto, caso outra cena queira montar tudo dinamicamente.
+        const npcPorObjeto = data.npcDados;
 
-        // cria partes da cena
-        this.criarCenario();
-        this.criarUI();
-        this.iniciarDialogo();
+        // Define os dados finais da cena, priorizando:
+        // 1. objeto recebido diretamente
+        // 2. NPC encontrado pela chave
+        // 3. fallback do Dante para nao quebrar o tutorial
+        this.npcDados = npcPorObjeto || npcPorChave || NpcData.dante;
 
+        // Garante compatibilidade com NPCs que ainda nao tenham configuracao visual propria.
+        this.npcDados.spriteCliente = this.npcDados.spriteCliente || 'npcEmo';
+        this.npcDados.imagemDados = this.npcDados.imagemDados || 'quadroDados';
     }
 
-    criarCenario() {
-        // cria o cenÃ¡rio padrÃ£o (mesa, npc, etc)
-        createBaseScene(this);
+    // Metodo chamado automaticamente pelo Phaser ao criar a cena.
+    create() {
+        // Guarda referencia do cartao arrastavel do cliente.
+        this.cartao = null;
 
-        // adiciona a maquininha na tela
+        // Evita mostrar os botoes mais de uma vez.
+        this.buttonsShown = false;
+
+        // Monta o cenario visual da fase.
+        this.criarCenario();
+
+        // Cria elementos de interface fixos.
+        this.criarUI();
+
+        // Inicia a sequencia de dialogos iniciais.
+        this.iniciarDialogo();
+    }
+
+    // Cria o ambiente base da cena.
+    criarCenario() {
+        // Monta os elementos compartilhados do banco usando o sprite do NPC atual.
+        createBaseScene(this, {
+            spriteCliente: this.npcDados.spriteCliente
+        });
+
+        // Adiciona a maquininha onde o jogador aproximara o cartao.
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 
+    // Cria elementos fixos da interface.
     criarUI() {
-        const { width, height } = this.scale;
+        // Pega a largura da tela para posicionar a caixa de dialogo.
+        const { width } = this.scale;
 
-        // adiciona a imagem da caixa de diÃ¡logo
+        // Renderiza a caixa grafica por tras do texto.
         this.add.image(width * 0.625, 200, 'caixaDialogo').setScale(1.25);
-
     }
 
+    // Inicia os textos de abertura antes do cliente apresentar o caso.
     iniciarDialogo() {
-
-        // cria o sistema de diÃ¡logo
+        // Instancia a caixa de dialogo com velocidade e som padrao.
         this.blipEmo = new DialogueBox(this, 500, 150, 600, {
-            velocidade: 40, // velocidade de escrita do texto
-            som: 'blipEmo'  // som enquanto o texto aparece
+            velocidade: 40,
+            som: 'blipEmo'
         });
 
-        // inicia o primeiro diÃ¡logo
-        this.blipEmo.iniciar([
-            "Agora vamos fazer um teste.",
-            "Eu vou simular um cliente para você analisar.",
-            "Imagine que estou no lugar dele."
-        ], () => {
-
-            // quando o diÃ¡logo termina, inicia a simulaÃ§Ã£o do cliente
-            this.simularDante();
-
+        // Usa os textos vindos do arquivo de dados do NPC.
+        // Quando terminar, continua para o atendimento principal.
+        this.blipEmo.iniciar(this.npcDados.intro, () => {
+            this.iniciarAtendimento();
         });
     }
 
-    simularDante() {
-        GameState.configurarDecisao({
-            id: 'tutorial-dante',
-            titulo: 'Caso Dante',
-            opcaoCorreta: 'red',
-            recompensa: 150,
-            penalidade: 50,
-           
-            
-        });
+    // Metodo generico que substitui a antiga simulacao fixa do Dante.
+    iniciarAtendimento() {
+        // Envia ao GameState toda a configuracao dinamica deste caso.
+        GameState.configurarDecisao(this.npcDados.configDecisao);
 
-        // falas do cliente Dante
-        this.blipEmo.iniciar([
-            "Olá meu nome é Dante",
-            "Cara... a minha banda finalmente conseguiu uma gig legal...",
-            "Só que eu não sei se devo gastar com isso agora",
-            "Me de sua opinião, por favor.",
-        ]);
+        // Exibe as falas principais do NPC carregado.
+        this.blipEmo.iniciar(this.npcDados.falasNPC);
 
-        // após meio segundo cria o cartão do cliente
+        // Aguarda um pequeno tempo para entao liberar o cartao.
         this.time.delayedCall(500, () => {
             this.criarCartao();
         });
-
     }
 
+    // Cria o cartao que o jogador arrastara ate a maquininha.
     criarCartao() {
-
-        // cria o cartão que o jogador pode arrastar
+        // Instancia o objeto arrastavel.
         this.cartao = new Draggable(this, 200, 650, 'cartao')
             .setScale(0.12)
             .setDepth(2);
 
-        // gira o cartão 90 graus
+        // Ajusta a rotacao para o visual esperado.
         this.cartao.angle = 90;
 
-        // controla se o quadro de dados já foi aberto
+        // Marca que o quadro ainda nao foi aberto.
         this.quadroAberto = false;
     }
 
+    // Mostra os botoes de decisao quando o jogador ja viu os dados.
     showButtons() {
-
-        // impede que os botões apareçam mais de uma vez
+        // Protecao para nao duplicar botoes.
         if (this.buttonsShown) return;
         this.buttonsShown = true;
 
+        // Recupera as dimensoes da tela para posicionar os botoes.
         const { width, height } = this.scale;
 
-        // botão de resposta negativa
+        // Cria o botao da resposta vermelha.
         this.buttonNoRed = this.add.image(width - 130, height - 100, 'buttonNoRed')
             .setScale(0)
             .setDepth(5);
 
-        // botão de resposta positiva
+        // Cria o botao da resposta verde.
         this.buttonYesGreen = this.add.image(width - 130, height - 400, 'buttonYesGreen')
             .setScale(0)
             .setDepth(5);
 
-        // animação de entrada dos botões
+        // Faz a animacao de entrada dos dois botoes.
         this.tweens.add({
             targets: [this.buttonNoRed, this.buttonYesGreen],
             scale: 0.7,
@@ -138,27 +154,30 @@ export default class SimularCli extends Phaser.Scene {
             ease: 'Back.Out'
         });
 
-        // ação ao clicar no botão vermelho
+        // Quando o jogador clica no vermelho:
+        // 1. registra a escolha no GameState
+        // 2. o proprio GameState compara com opcaoCorreta
+        // 3. a cena escolhe o feedback bom ou ruim com base no resultado
         this.buttonNoRed.setInteractive().on('pointerdown', () => {
             const resultado = GameState.registrarEscolha('red');
             this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim');
         });
 
-        // ação ao clicar no botão verde
+        // Mesmo fluxo para o botao verde, mas registrando a opcao "green".
         this.buttonYesGreen.setInteractive().on('pointerdown', () => {
             const resultado = GameState.registrarEscolha('green');
             this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim');
         });
     }
 
+    // Mostra o quadro com dados do cliente quando o cartao chega na maquininha.
     mostrarQuadroDados() {
-
-        // cria o quadro com informaçõs do cliente
-        this.quadro = this.add.image(800, 650, 'quadroDados')
+        // Cria o quadro inicialmente invisivel usando a imagem configurada para este NPC.
+        this.quadro = this.add.image(800, 650, this.npcDados.imagemDados)
             .setScale(0.35)
-            .setAlpha(0)
+            .setAlpha(0);
 
-        // animação de aparecimento
+        // Anima a aparicao do quadro.
         this.tweens.add({
             targets: this.quadro,
             alpha: 1,
@@ -167,30 +186,23 @@ export default class SimularCli extends Phaser.Scene {
             ease: 'Back.Out'
         });
 
-        // adiciona sistema de zoom na imagem
+        // Ativa o sistema de zoom para o jogador inspecionar o conteudo.
         new ZoomableImageComponent(this, this.quadro, {
             zoomFactor: 1.5
         });
 
-        // espera o jogador fechar o zoom
+        // Quando o zoom for fechado, os botoes de decisao aparecem.
         this.events.once('zoomClosed', () => {
-
-            if (this.blipEmo) {
-                // espaÃ§o reservado caso queira usar diÃ¡logo depois
-            }
-
-            // mostra os botÃµes de decisÃ£o
             this.showButtons();
         });
-
     }
 
+    // Update executa a cada frame e monitora a distancia do cartao ate a maquininha.
     update() {
-
-        // se o cartÃ£o ainda nÃ£o existe, nÃ£o faz nada
+        // Se o cartao ainda nao foi criado, nao ha nada para atualizar.
         if (!this.cartao) return;
 
-        // calcula a distÃ¢ncia entre o cartÃ£o e a maquininha
+        // Calcula a distancia entre o cartao e a maquininha.
         const distancia = Phaser.Math.Distance.Between(
             this.cartao.x,
             this.cartao.y,
@@ -198,19 +210,21 @@ export default class SimularCli extends Phaser.Scene {
             this.maquininha.y
         );
 
-        // se o cartÃ£o estiver perto da maquininha
+        // Quando o cartao chega perto o bastante:
+        // 1. abre o quadro de dados
+        // 2. toca o som da maquininha
+        // 3. encaixa o cartao visualmente
         if (!this.quadroAberto && distancia < 70) {
-
-            // evita abrir o quadro mais de uma vez
+            // Marca o quadro como ja aberto para nao repetir o fluxo.
             this.quadroAberto = true;
 
-            // mostra os dados do cliente
+            // Exibe os dados do cliente.
             this.mostrarQuadroDados();
 
-            // toca som da maquininha
+            // Reproduz o som de leitura do cartao.
             this.sound.play('bipMaquininha');
 
-            // move o cartÃ£o automaticamente para a maquininha
+            // Move o cartao ate a posicao final para reforcar o feedback visual.
             this.tweens.add({
                 targets: this.cartao,
                 x: this.maquininha.x,
@@ -218,10 +232,8 @@ export default class SimularCli extends Phaser.Scene {
                 duration: 200
             });
 
-            // remove a seta de tutorial se existir
+            // Remove a seta de tutorial, caso exista na cena.
             if (this.seta) this.seta.destroy();
-
         }
-
     }
 }
