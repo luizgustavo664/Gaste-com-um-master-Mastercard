@@ -6,6 +6,7 @@ import gameConfig from './config/gameConfig.js';
 import Boot from './scenes/Boot.js';
 import MenuInicial from './scenes/MenuInicial.js';
 import MecPrinc from './scenes/MecPrinc.js';
+import FimDoDia from './scenes/FimDoDia.js';
 import MinigameCarrinho from './scenes/MinigameCarrinho.js';
 
 // cenas de tutorial e escolhas
@@ -20,7 +21,7 @@ import WelcomeDiaUm from './diaUm/WelcomediaUM.js';
 import IntroCarlos from './diaUm/introCarlos.js';
 
 // adiciona as cenas ao config do jogo
-gameConfig.scene = [Boot, MenuInicial, MinigameCarrinho, CutsceneInicial, WelcomeScene, WelcomeDiaUm, MecPrinc, EmoBotoesTutorial, EmDesenvolvimento, SimularCli, FeedbackBom, FeedbackRuim, IntroCarlos];
+gameConfig.scene = [Boot, MenuInicial, CutsceneInicial, MinigameCarrinho WelcomeScene, MecPrinc, EmoBotoesTutorial, EmDesenvolvimento, SimularCli, FeedbackBom, FeedbackRuim, FimDoDia];
 
 // cria e inicia o jogo
 const game = new Phaser.Game(gameConfig);

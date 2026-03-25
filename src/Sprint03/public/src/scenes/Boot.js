@@ -74,6 +74,17 @@ export default class Boot extends Phaser.Scene {
         this.load.image('appJuros', 'assets/images/programacaoCelular/appJuros.png');
         this.load.image('appPrePago', 'assets/images/programacaoCelular/appPrePago.png');
         this.load.image('livro', 'assets/images/programacaoCelular/livro.png');
+        this.load.image('fimDoDiaFundo', 'assets/images/tela-fim-do-dia/fundoFimdeDia.png');
+        this.load.image('fimDoDiaArmario', 'assets/images/tela-fim-do-dia/armarioSemHover.png');
+        this.load.image('fimDoDiaArmarioHover', 'assets/images/tela-fim-do-dia/ArmarioComHover.png');
+        this.load.image('fimDoDiaMonitor', 'assets/images/tela-fim-do-dia/monitorSemHover.png');
+        this.load.image('fimDoDiaMonitorHover', 'assets/images/tela-fim-do-dia/MonitorComHover.png');
+        this.load.image('fimDoDiaLivro', 'assets/images/tela-fim-do-dia/livroSemHover.png');
+        this.load.image('fimDoDiaLivroHover', 'assets/images/tela-fim-do-dia/livroComHover.png');
+        this.load.image('fimDoDiaCalendario', 'assets/images/tela-fim-do-dia/calendarioSemHover.png');
+        this.load.image('fimDoDiaCalendarioHover', 'assets/images/tela-fim-do-dia/calendarioComHover.png');
+        this.load.image('fimDoDiaCalendarioZoom', 'assets/images/tela-fim-do-dia/calendarioZoom.png');
+        
         //Audio - ASSETS COMPARTILHADOS
         this.load.audio('blipEmo', 'assets/audio/audioEmo.mp3');
         this.load.audio('bipMaquininha', 'assets/audio/bipMaquininha.mp3');
@@ -100,4 +111,3 @@ export default class Boot extends Phaser.Scene {
         this.scene.start('MenuInicial'); // fluxo normal do jogo
     }
 }
-

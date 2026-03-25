@@ -19,6 +19,18 @@ export default class ZoomableImageComponent {
         // fator de zoom (padrão = 3x)
         this.zoomFactor = options.zoomFactor ?? 3
 
+        // elementos extras que devem acompanhar o zoom principal
+        this.extraTargets = options.extraTargets ?? []
+
+        this.extraTargetStates = this.extraTargets.map((target) => ({
+            target,
+            originalX: target.x,
+            originalY: target.y,
+            originalScaleX: target.scaleX,
+            originalScaleY: target.scaleY,
+            originalDepth: target.depth ?? 0
+        }))
+
         // controla se a imagem está ampliada ou não
         this.isZoomed = false
 
@@ -67,6 +79,10 @@ export default class ZoomableImageComponent {
         // coloca a imagem acima do overlay
         this.image.setDepth(1000)
 
+        this.extraTargetStates.forEach(({ target }) => {
+            target.setDepth(1001)
+        })
+
         // animação que move a imagem para o centro e aumenta o tamanho
         this.scene.tweens.add({
             targets: this.image,
@@ -76,6 +92,18 @@ export default class ZoomableImageComponent {
             scaleY: this.originalScaleY * this.zoomFactor,
             duration: 250,
             ease: 'Cubic.easeOut'
+        })
+
+        this.extraTargetStates.forEach((state) => {
+            this.scene.tweens.add({
+                targets: state.target,
+                x: this.scene.scale.width / 2 + ((state.originalX - this.originalX) * this.zoomFactor),
+                y: this.scene.scale.height / 2 + ((state.originalY - this.originalY) * this.zoomFactor),
+                scaleX: state.originalScaleX * this.zoomFactor,
+                scaleY: state.originalScaleY * this.zoomFactor,
+                duration: 250,
+                ease: 'Cubic.easeOut'
+            })
         })
 
         // dispara evento avisando que o zoom foi aberto
@@ -107,6 +135,10 @@ export default class ZoomableImageComponent {
                 // volta o depth da imagem ao normal
                 this.image.setDepth(0)
 
+                this.extraTargetStates.forEach((state) => {
+                    state.target.setDepth(state.originalDepth)
+                })
+
                 // marca que não está mais ampliada
                 this.isZoomed = false
 
@@ -114,6 +146,18 @@ export default class ZoomableImageComponent {
                 this.scene.events.emit('zoomClosed')
 
             }
+        })
+
+        this.extraTargetStates.forEach((state) => {
+            this.scene.tweens.add({
+                targets: state.target,
+                x: state.originalX,
+                y: state.originalY,
+                scaleX: state.originalScaleX,
+                scaleY: state.originalScaleY,
+                duration: 250,
+                ease: 'Cubic.easeOut'
+            })
         })
 
     }

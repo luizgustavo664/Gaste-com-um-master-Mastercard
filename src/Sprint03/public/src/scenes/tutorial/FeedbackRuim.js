@@ -50,11 +50,11 @@ export default class FeedbackRuim extends Phaser.Scene {
             "Ele provavelmente não vai conseguir pagar as contas dele, e isso pode acabar prejudicando ele no futuro.",
             "Amanha vai ser seu primeiro dia de trabalho e eu quero ver você arrasando igual teria feito com o dante, então aproveite para descansar e se preparar."
         ], () => {
-            // Quando terminar o diálogo, transiciona para o placeholder "EmDesenvolvimento".
+            // Quando terminar o diálogo, avança para a tela de fim do dia.
             this.cameras.main.fadeOut(500, 0, 0, 0);
 
             this.cameras.main.once('camerafadeoutcomplete', () => {
-                this.scene.start('WelcomeDiaUm');
+                this.scene.start('FimDoDia');
             });
         });
     }
