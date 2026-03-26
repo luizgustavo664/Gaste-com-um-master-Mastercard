@@ -1,3 +1,5 @@
+import Celular from '../objects/celular.js';
+
 // Funcoes auxiliares para reutilizacao entre cenas.
 
 /**
@@ -17,6 +19,18 @@ export function createBaseScene(scene, options = {}) {
     scene.add.image(width / 2, height / 4.8, 'fundoBanco').setScale(1.3);
     scene.add.image(width / 6, height / 1.75, spriteCliente).setScale(4.0);
     scene.add.image(width / 2, height / 1.40, 'desk').setScale(2.25);
+}
+
+/**
+ * Cria e posiciona o celular com callbacks padronizados.
+ * @param {Phaser.Scene} scene
+ * @param {Object} callbacks onCredito, onDebito, onJuros, onPrePago
+ */
+export function createCelular(scene, callbacks = {}) {
+    const { width, height } = scene.scale;
+    const celular = new Celular(scene, width * 0.39, height - 250, callbacks);
+    scene.celular = celular;
+    return celular;
 }
 
 // Outras funcoes utilitarias poderao ser adicionadas aqui no futuro.

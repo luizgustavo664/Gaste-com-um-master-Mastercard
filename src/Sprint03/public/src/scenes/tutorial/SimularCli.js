@@ -5,7 +5,7 @@ import DialogueBox from '../../objects/DialogueBox.js';
 import Draggable from '../../objects/Draggable.js';
 
 // Importa o helper que monta o cenario base compartilhado.
-import { createBaseScene } from '../../utils/sceneHelpers.js';
+import { createBaseScene, createCelular } from '../../utils/sceneHelpers.js';
 
 // Importa o componente que abre o quadro de dados em zoom.
 import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
@@ -15,7 +15,6 @@ import GameState from '../../utils/GameState.js';
 
 // Importa os dados externos dos NPCs para deixar a cena generica.
 import NpcData from '../../utils/NpcData.js';
-import Celular from '../../objects/celular.js';
 
 export default class SimularCli extends Phaser.Scene {
     // Construtor padrao da cena.
@@ -91,17 +90,14 @@ export default class SimularCli extends Phaser.Scene {
 
     // Cria elementos fixos da interface.
     criarUI() {
-        // Pega a largura da tela para posicionar a caixa de dialogo.
-        const { width } = this.scale;
+        // Pega as dimensoes da tela para posicionar a caixa de dialogo e o celular.
+        const { width, height } = this.scale;
 
         // Renderiza a caixa grafica por tras do texto.
         this.add.image(width * 0.625, 200, 'caixaDialogo').setScale(1.25);
-        this.criarCelular(width, height);
-    }
 
-    // Instancia o componente do celular com os callbacks da cena.
-    criarCelular(width, height) {
-        this.celular = new Celular(this, width * 0.39, height - 250, {
+        // Cria o celular via helper compartilhado.
+        createCelular(this, {
             onCredito: () => this.onCelularCredito(),
             onDebito: () => this.onCelularDebito(),
             onJuros: () => this.onCelularJuros(),
