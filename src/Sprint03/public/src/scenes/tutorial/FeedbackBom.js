@@ -54,9 +54,7 @@ export default class FeedbackBom extends Phaser.Scene {
         });
 
         this.blipEmo.iniciar(mensagens, () => {
-            // Quando terminar o ultimo dialogo, mostra a tela de resumo do tutorial.
             this.cameras.main.fadeOut(500, 0, 0, 0);
-
             this.cameras.main.once('camerafadeoutcomplete', () => {
                 this.scene.start('TelaFeedback');
             });

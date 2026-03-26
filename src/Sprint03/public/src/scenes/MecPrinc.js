@@ -67,13 +67,6 @@ export default class MecPrinc extends Phaser.Scene {
         ], () => {
             // quando o diálogo terminar, troca para a próxima cena
             this.scene.start('EmoBotoesTutorial');
-            
         });
     }
-
-    update() {
-        // função chamada a cada frame do jogo
-        // atualmente não está sendo usada
-    }
-
 }
