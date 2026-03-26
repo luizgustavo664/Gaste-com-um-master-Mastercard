@@ -12,46 +12,31 @@ const NpcData = {
 
         // Falas exibidas antes do atendimento propriamente comecar.
         intro: [
-            "Agora vamos fazer um teste.",
-            "Eu vou simular um cliente para voce analisar.",
-            "Imagine que estou no lugar dele."
+            'Agora vamos fazer um teste.',
+            'Eu vou simular um cliente para voce analisar.',
+            'Imagine que estou no lugar dele.'
         ],
 
         // Falas principais do cliente durante a simulacao.
         falasNPC: [
-            "Ola meu nome e Dante",
-            "Cara... a minha banda finalmente conseguiu uma gig legal...",
-            "So que eu nao sei se devo gastar com isso agora",
-            "Me de sua opiniao, por favor."
+            'Ola meu nome e Dante',
+            'Cara... a minha banda finalmente conseguiu uma gig legal...',
+            'So que eu nao sei se devo gastar com isso agora',
+            'Me de sua opiniao, por favor.'
         ],
 
-        // Configuracao completa da decisao que sera enviada ao GameState.
+        // Configuracao da decisao usada pela cena e pelo GameState.
         configDecisao: {
-            // Identificador interno do caso.
             id: 'tutorial-dante',
-
-            // Titulo apresentado nas telas de controle/resumo.
             titulo: 'Caso Dante',
-
-            // Cor correta para a resposta esperada deste caso.
             opcaoCorreta: 'red',
-
-            // Valor que o jogador recebe se acertar a decisao.
-            recompensa: 150,
-
-            // Valor descontado se o jogador errar.
-            penalidade: 50,
-
-            // Mensagens disponiveis para feedback positivo.
             feedbackAcerto: [
-                "Boa decisao. Nem todo gasto deve virar prioridade so porque parece empolgante.",
-                "Voce ajudou Dante a pensar no impacto financeiro antes de agir."
+                'Boa decisao. Nem todo gasto deve virar prioridade so porque parece empolgante.',
+                'Voce ajudou Dante a pensar no impacto financeiro antes de agir.'
             ],
-
-            // Mensagens disponiveis para feedback negativo.
             feedbackErro: [
-                "Essa escolha pode incentivar um gasto fora de hora.",
-                "Dante precisava avaliar melhor o momento financeiro antes de assumir essa despesa."
+                'Essa escolha pode incentivar um gasto fora de hora.',
+                'Dante precisava avaliar melhor o momento financeiro antes de assumir essa despesa.'
             ]
         }
     },
@@ -66,46 +51,66 @@ const NpcData = {
 
         // Introducao usada quando a cena e iniciada com o caso do Carlos.
         intro: [
-            "Temos um novo atendimento para voce analisar.",
-            "Leia a situacao com calma antes de decidir.",
-            "Cada detalhe pode mudar a melhor orientacao."
+            'Pressione espaço para iniciar a conversa'
         ],
 
         // Falas especificas deste cliente.
         falasNPC: [
-            "Oi, eu sou Carlos.",
-            "Recebi uma oferta de emprestimo muito facil no celular.",
-            "A parcela parece pequena, mas eu nem conferi os juros ainda.",
-            "Voce acha que eu devo aceitar agora?"
+            ' Oi, consultor… eu estou tentando organizar melhor minhas finanças.',
+            ' Eu vi uma geladeira por R$ 1.200,00, mas no momento tenho só R$ 300,00 disponíveis.',
+            ' Eu até conseguiria parcelar no crédito… mas isso ia comprometer meu orçamento nos próximos meses.',
+            'Não é uma compra urgente agora, ainda dá pra segurar um pouco.',
+            'Eu estava pensando em esperar e me planejar melhor antes de comprar.',
+            'Você acha que eu devo adiar essa compra por enquanto?'
         ],
 
         // Regras da decisao para este atendimento.
         configDecisao: {
-            // Identificador unico do caso.
             id: 'caso-carlos',
-
-            // Titulo do atendimento.
             titulo: 'Caso Carlos',
-
-            // Resposta correta para este cenario.
-            opcaoCorreta: 'red',
-
-            // Bonus por orientar corretamente.
-            recompensa: 120,
-
-            // Penalidade por orientar incorretamente.
-            penalidade: 60,
-
-            // Textos de acerto para a tela de feedback.
+            opcaoCorreta: 'green',
             feedbackAcerto: [
-                "Correto. Aceitar credito sem avaliar juros e condicoes pode gerar endividamento.",
-                "Carlos precisava analisar o custo total antes de decidir."
+                'Faz sentido… assim eu consigo me organizar antes de assumir esse gasto.',
+                'Posso juntar o dinheiro e evitar parcelamentos desnecessários.',
+                'Isso me dá mais controle sobre o meu orçamento.',
+                ' Nesse caso, planejar antes foi a melhor escolha.'
             ],
-
-            // Textos de erro para a tela de feedback.
             feedbackErro: [
-                "Essa orientacao ignora um risco importante.",
-                "Antes de contratar um emprestimo, Carlos deveria comparar juros e entender o impacto no orçamento."
+                'Entendi… então eu compro agora mesmo.',
+                'Mas isso vai me deixar comprometido com parcelas por vários meses…',
+                'Acho que estou antecipando uma compra sem estar preparado.',
+                'Talvez eu devesse ter me planejado melhor antes.'   
+            ]
+        }
+    },
+
+    marcos: {
+        spriteCliente: 'npcEmo',
+        imagemDados: 'quadroDados',
+        intro: [
+          "pressione espaço para iniciar a conversa"
+        ],
+        falasNPC: [
+            'Oi, meu nome e Marcos.',
+            'Meu fogao quebrou e encontrei um novo por R$ 500,00.',
+            'Tenho o dinheiro para pagar a vista, mas pensei em parcelar.',
+            'Voce acha que eu devo parcelar essa compra?'
+        ],
+        configDecisao: {
+            id: 'caso-marcos',
+            titulo: 'Caso Marcos',
+            opcaoCorreta: 'red',
+            feedbackAcerto: [
+                'Faz sentido… melhor pagar tudo de uma vez.',
+                'Assim eu não crio nenhuma dívida.',
+                'Resolvo isso agora e sigo tranquilo.',
+                'Foi uma decisão mais simples e segura.'
+            ],
+            feedbackErro: [
+                'Entendi… assim eu não gasto tudo agora.',
+                'Mas vou ficar com parcelas sem precisar…',
+                'Acho que acabei complicando algo que era simples.',
+                'Talvez não tenha sido a melhor escolha…'   
             ]
         }
     }

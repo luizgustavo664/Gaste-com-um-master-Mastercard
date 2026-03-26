@@ -68,6 +68,9 @@ export default class TelaFeedback extends Phaser.Scene {
         const pedidosDia = this.resumo.acertosDia + this.resumo.errosDia;
         const escolhaCorreta = this.resultado.opcaoCorreta === 'green' ? 'Verde' : 'Vermelho';
         const escolhaJogador = this.resultado.opcaoSelecionada === 'green' ? 'Verde' : 'Vermelho';
+        const ganhoPorAcerto = this.formatarMoeda(this.resumo.ganhoPorAcerto);
+        const perdaPorErro = this.formatarMoeda(this.resumo.perdaPorErro);
+        const salarioBase = this.formatarMoeda(this.resumo.salarioBase);
 
         this.add.image(width * 0.40, height * 0.40, 'feedbackPranchetaVerde')
             .setScale(0.30)
@@ -103,13 +106,13 @@ export default class TelaFeedback extends Phaser.Scene {
         }).setOrigin(0.5).setDepth(2);
 
         this.add.text(width * 0.79, height * 0.72,
-            `Pedidos hoje: ${pedidosDia}\nAcertos: ${this.resumo.acertos}\nErros: ${this.resumo.erros}\nSaldo: ${this.formatarMoeda(this.resumo.saldo)}`,
+            `Salario base: ${salarioBase}\nGanho por acerto: +${ganhoPorAcerto}\nPerda por erro: -${perdaPorErro}\nPedidos hoje: ${pedidosDia}\nAcertos: ${this.resumo.acertos}\nErros: ${this.resumo.erros}\nSaldo atual: ${this.formatarMoeda(this.resumo.saldo)}`,
             {
                 fontFamily: 'Arial',
-                fontSize: '21px',
+                fontSize: '19px',
                 color: '#442523',
                 align: 'center',
-                lineSpacing: 8
+                lineSpacing: 6
             }
         ).setOrigin(0.5).setDepth(2);
     }

@@ -1,3 +1,7 @@
+const SALARIO_FIXO_INICIAL = 134;
+const GANHO_POR_ACERTO = 6.75;
+const PERDA_POR_ERRO = 3.35;
+
 /**
  * Classe responsavel por guardar e atualizar o estado global do jogo.
  *
@@ -25,7 +29,7 @@ class GameState {
      *
      * Esse metodo e util quando queremos comecar uma nova partida do zero.
      * Tudo volta ao estado inicial:
-     * - saldo zerado
+     * - saldo volta ao salario fixo inicial
      * - contadores zerados
      * - dia volta para 1
      * - nenhuma decisao fica carregada
@@ -33,7 +37,8 @@ class GameState {
      */
     resetar() {
         // Quantidade de dinheiro acumulado pelo jogador.
-        this.saldo = 0;
+        // O jogador sempre comeca com um salario fixo base.
+        this.saldo = SALARIO_FIXO_INICIAL;
 
         // Total geral de respostas corretas ao longo de toda a partida.
         this.acertos = 0;
@@ -69,7 +74,7 @@ class GameState {
      *
      * @param {number} recompensa valor somado ao saldo
      */
-    registrarAcerto(recompensa = 100) {
+    registrarAcerto(recompensa = GANHO_POR_ACERTO) {
         this.acertos++;
         this.acertosDia++;
         this.saldo += recompensa;
@@ -88,7 +93,7 @@ class GameState {
      *
      * @param {number} penalidade valor descontado do saldo
      */
-    registrarErro(penalidade = 50) {
+    registrarErro(penalidade = PERDA_POR_ERRO) {
         this.erros++;
         this.errosDia++;
         this.saldo = Math.max(0, this.saldo - penalidade);
@@ -125,10 +130,10 @@ class GameState {
             opcaoCorreta: config.opcaoCorreta || null,
 
             // Valor ganho se o jogador acertar.
-            recompensa: config.recompensa ?? 100,
+            recompensa: GANHO_POR_ACERTO,
 
             // Valor perdido se o jogador errar.
-            penalidade: config.penalidade ?? 50,
+            penalidade: PERDA_POR_ERRO,
 
             // Lista de mensagens que podem aparecer quando o jogador acerta.
             feedbackAcerto: config.feedbackAcerto || [],
@@ -241,6 +246,9 @@ class GameState {
             erros: this.erros,
             acertosDia: this.acertosDia,
             errosDia: this.errosDia,
+            salarioBase: SALARIO_FIXO_INICIAL,
+            ganhoPorAcerto: GANHO_POR_ACERTO,
+            perdaPorErro: PERDA_POR_ERRO,
             ultimoResultado: this.ultimoResultado
         };
     }
