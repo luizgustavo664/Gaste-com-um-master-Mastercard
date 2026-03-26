@@ -58,8 +58,8 @@ export default class TelaFeedback extends Phaser.Scene {
     criarPersonagem() {
         const { height } = this.scale;
 
-        this.add.image(210, height * 0.63, 'feedbackPersonagem')
-            .setScale(0.9)
+        this.add.image(210, height/2, 'feedbackPersonagem')
+            .setScale(1.5)
             .setDepth(2);
     }
 
@@ -69,15 +69,15 @@ export default class TelaFeedback extends Phaser.Scene {
         const escolhaCorreta = this.resultado.opcaoCorreta === 'green' ? 'Verde' : 'Vermelho';
         const escolhaJogador = this.resultado.opcaoSelecionada === 'green' ? 'Verde' : 'Vermelho';
 
-        this.add.image(width * 0.40, height * 0.40, 'feedbackPranchetaVerde')
-            .setScale(0.30)
+        this.add.image(width * 0.45, height * 0.49, 'feedbackPranchetaVerde')
+            .setScale(0.58)
             .setDepth(1);
 
-        this.add.image(width * 0.50, height * 0.40, 'feedbackPranchetaVermelha')
-            .setScale(0.30)
+        this.add.image(width * 0.73, height * 0.47, 'feedbackPranchetaVermelha')
+            .setScale(0.5)
             .setDepth(1);
 
-        this.add.text(width * 0.67, height * 0.37, 'Resultado do Caso', {
+        this.add.text(width * 0.45, height * 0.37, 'Resultado do Caso', {
             fontFamily: 'Arial Black',
             fontSize: '26px',
             color: '#2c3f1b',
