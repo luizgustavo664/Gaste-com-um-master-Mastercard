@@ -64,7 +64,6 @@ export default class SimularCli extends Phaser.Scene {
 
         // Inicia a sequencia de dialogos iniciais.
         this.iniciarDialogo();
-        this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcEmo').setScale(4.0);
     }
 
     // Centraliza as propriedades mutaveis da cena.

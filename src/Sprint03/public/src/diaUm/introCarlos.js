@@ -20,7 +20,10 @@ export default class IntroCarlos extends Phaser.Scene {
         // carrega assets usados apenas nesta cena
         // (outros assets são carregados em Boot.js)
         this.load.image('quadroDados', 'assets/images/ui/quadroDados.png');
-        this.load.image('npcCarlos', 'assets/images/personagens/carlos.png');
+
+        // Carrega o NPC e seu quadro específico com as chaves corretas do NpcData
+        this.load.image('carlos', 'assets/images/personagens/carlos.png');
+        this.load.image('quadroDadosCarlos', 'assets/images/ui/quadroDadosCarlos.png');
     }
 
     create() {
