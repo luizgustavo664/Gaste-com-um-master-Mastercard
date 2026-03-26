@@ -1,8 +1,9 @@
 import DialogueBox from '../../objects/DialogueBox.js';
 import { createBaseScene } from '../../utils/sceneHelpers.js';
+import GameState from '../../utils/GameState.js';
 
-// Cena de feedback após a simulação.
-// Mostra um diálogo e, no fim, faz fade-out para a cena "EmDesenvolvimento".
+// Cena de feedback apÃ³s a simulaÃ§Ã£o.
+// Mostra um diÃ¡logo e, no fim, faz fade-out para a cena "EmDesenvolvimento".
 export default class FeedbackBom extends Phaser.Scene {
     constructor() {
         super({ key: 'feedbackBom' });
@@ -15,11 +16,11 @@ export default class FeedbackBom extends Phaser.Scene {
     }
 
     create() {
-        // Propriedades mantidas para consistência com outras cenas do projeto.
+        // Propriedades mantidas para consistÃªncia com outras cenas do projeto.
         this.cartao = null;
         this.buttonsShown = false;
 
-        // Monta a cena e inicia o diálogo final.
+        // Monta a cena e inicia o diÃ¡logo final.
         this.criarCenario();
         this.criarUI();
         this.iniciarDialogo();
@@ -27,34 +28,37 @@ export default class FeedbackBom extends Phaser.Scene {
     }
 
     criarCenario() {
-        // Cria o cenário base e posiciona a maquininha (elemento comum no jogo).
+        // Cria o cenÃ¡rio base e posiciona a maquininha (elemento comum no jogo).
         createBaseScene(this);
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 
     criarUI() {
-        // Caixa de diálogo fixa na parte superior.
+        // Caixa de diÃ¡logo fixa na parte superior.
         const { width, height } = this.scale;
         this.add.image(width * 0.625, 200, 'caixaDialogo').setScale(1.25);
     }
 
     iniciarDialogo() {
-        // Configura o diálogo e, ao terminar, faz fade-out e avança para a próxima cena.
+        const resultado = GameState.getUltimoResultado();
+        const mensagens = resultado?.feedback?.length ? resultado.feedback : [
+            "Muito bem! Voce tomou a decisao correta.",
+            "Continue analisando os dados do cliente antes de aprovar ou recusar um pedido.",
+            "Amanha e seu primeiro dia de trabalho, entao aproveite para descansar e se preparar."
+        ];
+
+        // Configura o diÃ¡logo e, ao terminar, faz fade-out e avanÃ§a para a prÃ³xima cena.
         this.blipEmo = new DialogueBox(this, 500, 150, 600, {
             velocidade: 40,
             som: 'blipEmo'
         });
 
-        this.blipEmo.iniciar([
-            "Olha você não fez uma boa escolha, acho que o Dante não iria gostar muito disso...",
-            "Mas, relaxe, isso é só o começo, na próxima vez tente analisar melhor os dados do cliente para tomar a melhor decisão possível.",
-            "Amanhã é seu primeiro dia de trabalho, então aproveite para descansar e se preparar."
-        ], () => {
-            // Quando terminar o último diálogo, avança para a tela de fim do dia.
+        this.blipEmo.iniciar(mensagens, () => {
+            // Quando terminar o ultimo dialogo, mostra a tela de resumo do tutorial.
             this.cameras.main.fadeOut(500, 0, 0, 0);
 
             this.cameras.main.once('camerafadeoutcomplete', () => {
-                this.scene.start('FimDoDia');
+                this.scene.start('TelaFeedback');
             });
         });
     }
