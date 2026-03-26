@@ -89,6 +89,22 @@ export default class Boot extends Phaser.Scene {
         this.load.audio('blipEmo', 'assets/audio/audioEmo.mp3');
         this.load.audio('bipMaquininha', 'assets/audio/bipMaquininha.mp3');
         this.load.audio('musicaFundo', 'assets/audio/musicaDeFundo.mp3');
+
+        //npcs
+        this.load.image('carlos', 'assets/images/npc/carlosNpc.png');
+        this.load.image('marcos', 'assets/images/npc/marcosNpc.png');
+        this.load.image('jéssica', 'assets/images/npc/jessicaNpc.png');
+        this.load.image('roberto', 'assets/images/npc/robertoNpc.png');
+        this.load.image('julia', 'assets/images/npc/juliaNpc.png');
+        this.load.image('alex', 'assets/images/npc/alexNpc.png');
+
+        //quadro dos npcs
+        this.load.image('quadroDadosCarlos', 'assets/images/quadroCarlos.png');
+        this.load.image('quadroDadosMarcos', 'assets/images/quadroMarcos.png');
+        this.load.image('quadroDadosJessica', 'assets/images/quadroJessica.png');
+        this.load.image('quadroDadosRoberto', 'assets/images/quadroRoberto.png');
+        this.load.image('quadroDadosJulia', 'assets/images/quadroJulia.png');
+        this.load.image('quadroDadosAlex', 'assets/images/quadroAlex.png');
     }
 
     create() {

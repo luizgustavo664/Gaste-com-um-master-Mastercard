@@ -44,10 +44,10 @@ const NpcData = {
     // Exemplo de segundo NPC para reaproveitar a mesma cena.
     carlos: {
         // Enquanto nao houver arte propria, este NPC reutiliza o sprite padrao.
-        spriteCliente: 'npcEmo',
+        spriteCliente: 'carlos',
 
         // Enquanto nao houver documento proprio, este NPC reutiliza o quadro padrao.
-        imagemDados: 'quadroDados',
+        imagemDados: 'quadroDadosCarlos',
 
         // Introducao usada quando a cena e iniciada com o caso do Carlos.
         intro: [
@@ -85,8 +85,8 @@ const NpcData = {
     },
 
     marcos: {
-        spriteCliente: 'npcEmo',
-        imagemDados: 'quadroDados',
+        spriteCliente: 'marcos',
+        imagemDados: 'quadroDadosMarcos',
         intro: [
           "pressione espaço para iniciar a conversa"
         ],
@@ -113,7 +113,140 @@ const NpcData = {
                 'Talvez não tenha sido a melhor escolha…'   
             ]
         }
+    },
+
+    jéssica: {
+        spriteCliente: 'jessica',        
+        imagemDados: 'quadroDadosJessica',
+        intro: [
+          "pressione espaço para iniciar a conversa"
+        ],  
+        falasNPC: [
+            'Oi, meu nome e Jéssica.',
+            'Eu preciso comprar material escolar para eles, vai dar cerca de R$ 300,00.',
+            'Esse valor é exatamente o que eu tenho disponível esse mês..',
+            'Eu estou tentando não me desorganizar… porque qualquer erro pode me apertar depois.',
+            'Pensei em usar o cartão pré-pago com esse valor que a escola do meu filho forneceu, para não correr o risco de gastar mais do que posso.',
+            'Você acha que faz sentido usar o cartão pré-pago nesse caso?'
+        ],  
+        configDecisao: {
+            id: 'caso-jessica',
+            titulo: 'Caso Jéssica',
+            opcaoCorreta: 'green',
+            feedbackAcerto: [
+                ' Entendi… assim eu limito exatamente o quanto posso gastar.',      
+                ' Isso me ajuda a não sair do controle, mesmo usando todo o valor.',
+                'Evito gastar além do que eu tenho.',
+                'Nesse caso, o cartão pré-pago me dá mais segurança.'
+            ],
+            feedbackErro: [
+                'Certo… então eu não uso o cartão pré-pago.',
+                'Mas assim eu fico mais sujeita a perder o controle do valor…',
+                'Como meu orçamento está bem justo, qualquer erro pode me prejudicar.',
+                'Acho que nesse caso eu deveria ter buscado mais controle.'
+            ]
+        }
+    },
+
+    roberto: {
+        spriteCliente: 'roberto',        
+        imagemDados: 'quadroDadosRoberto',
+        intro: [
+          "pressione espaço para iniciar a conversa"
+        ],          
+        falasNPC: [
+            'Vi um tênis de R$ 400,00 que gostei muito.',
+            'Mas tenho só R$ 200,00 sobrando.',    
+            'Não é uma necessidade agora.',
+            'Você acha que eu devo comprar?'
+        ],
+        configDecisao: {
+            id: 'caso-roberto',
+            titulo: 'Caso Roberto',
+            opcaoCorreta: 'red',
+            feedbackAcerto: [
+                'É… melhor segurar.',
+                'Tenho outras prioridades.',
+                'Posso comprar depois com mais tranquilidade.',
+                'Foi mais consciente esperar.'
+            ],
+            feedbackErro: [
+                'Boa… eu pego agora.',
+                'Mas vou ficar sem dinheiro depois…',
+                'Acho que coloquei vontade na frente do essencial.',
+                'Talvez eu devesse pensar melhor…'
+            ]
+        }
+    },
+
+    alex: {
+        spriteCliente: 'alex',        
+        imagemDados: 'quadroDadosAlex',
+        intro: [
+          "pressione espaço para iniciar a conversa"
+        ],
+        falasNPC: [
+            'Quero comprar um smartwatch de R$ 1.650,00.',
+            'Tenho renda para pagar.',
+            'Mas não tenho reserva de emergência.',
+            'Você acha que eu devo comprar agora?',
+           
+        ],
+        configDecisao: {
+            id: 'caso-alex',
+            titulo: 'Caso Alex',
+            opcaoCorreta: 'red',
+            feedbackAcerto: [
+                'Entendi… então eu compro agora mesmo.',
+                'Mas isso vai me deixar comprometido com parcelas por vários meses…',
+                'Acho que estou antecipando uma compra sem estar preparado.',       
+                'Foi uma escolha mais equilibrada.'
+            ],
+            feedbackErro: [
+                'Consigo pagar sem problema.',
+                'Mas fico sem nenhuma segurança.',
+                'Estou assumindo risco desnecessário.',       
+                'Talvez não seja a melhor decisão…'
+            ]
+        }
+    },
+
+    júlia: {
+        spriteCliente: 'julia',        
+        imagemDados: 'quadroDadosJulia',
+        intro: [
+          "pressione espaço para iniciar a conversa"
+        ],
+        falasNPC: [
+            'Tenho um negócio de lanches.',
+            'Quero comprar uma chapa de R$ 3.500,00.', 
+            'Parcelas de R$ 350,00.',
+            'Isso pode aumentar minha renda.',
+            'Devo investir agora?'
+        ],
+        
+        configDecisao: {
+            id: 'caso-julia',
+            titulo: 'Caso Júlia',
+            opcaoCorreta: 'green',
+            feedbackAcerto: [
+                'Entendi… isso é um investimento.',
+                'Pode aumentar minha produção.',
+                'Não é um gasto, é uma ferramenta.',       
+                'Faz sentido assumir esse investimento.'
+            ],
+            feedbackErro: [
+                'Posso esperar…',
+                'Mas isso pode atrasar meu crescimento.',
+                'Acho que posso estar perdendo uma oportunidade.',       
+                'Talvez eu devesse avaliar melhor isso…'
+            ]
+        }
     }
+
+
+
+
 };
 
 // Exporta o mapa completo de NPCs para qualquer cena ou sistema que precisar.
