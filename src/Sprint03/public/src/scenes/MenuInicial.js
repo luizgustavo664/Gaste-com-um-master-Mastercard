@@ -1,141 +1,133 @@
-// Cena do menu principal: apresenta ao jogador as opções jogar/configuração
+// Cena do menu principal: apresenta ao jogador as opcoes jogar, configuracoes e dicas.
 export default class MenuInicial extends Phaser.Scene {
 
     constructor() {
-        // Define a chave da cena. Essa chave é usada para trocar de cena no jogo
         super({ key: 'MenuInicial' });
     }
 
-    // Carrega os assets usados apenas no menu
     preload() {
-        // Imagem de fundo da tela inicial
-        this.load.image('fundo', 'assets/images/ui/telaInicialSemMenu.jpeg');
+        if (!this.textures.exists('fundo')) {
+            this.load.image('fundo', 'assets/images/ui/Imagem-fundo-menu.png');
+        }
+        if (!this.textures.exists('logo')) {
+            this.load.image('logo', 'assets/images/ui/logo_final.png');
+        }
 
-        // Botão de iniciar o jogo
-        this.load.image('botao', 'assets/images/ui/botaoJogar.png');
+        if (!this.textures.exists('botao')) {
+            this.load.image('botao', 'assets/images/ui/botaoJogar.png');
+        }
 
-        // Botão de configurações
-        this.load.image('config', 'assets/images/ui/botaoConfig.png');
+        if (!this.textures.exists('config')) {
+            this.load.image('config', 'assets/images/ui/botaoConfig.png');
+        }
+
+        if (!this.textures.exists('botaoDicasMenu')) {
+            this.load.image('botaoDicasMenu', 'assets/images/ui/botao-dicas.png');
+        }
     }
 
     create() {
-        // Obtém largura e altura da tela do jogo
         const { width, height } = this.scale;
 
-        // Tenta recuperar a música caso já tenha sido criada anteriormente
         this.menuMusic = this.sound.get('musicaFundo');
 
-        // Caso não exista ainda, cria o objeto de áudio
         if (!this.menuMusic) {
             this.menuMusic = this.sound.add('musicaFundo', { loop: true, volume: 0.5 });
         }
 
-        // Inicia a música apenas se ela ainda não estiver tocando
         if (!this.menuMusic.isPlaying) {
             this.menuMusic.play();
         }
 
-        // Adiciona a imagem de fundo centralizada na tela
         this.add.image(width / 2, height / 2, 'fundo').setScale(1);
 
-        // Cria o botão jogar e posiciona na tela
-        this.clicarMenu = this.add.image(width / 2, height / 1.5, 'botao').setScale(1);
-
-        // Torna o botão interativo (permite clique e hover)
-        this.clicarMenu.setInteractive();
-
-        // Quando o mouse passa por cima do botão
-        this.clicarMenu.on('pointerover', () => {
-
-            // Se já existir uma animação de hover, interrompe
-            if (this.tweenHover) this.tweenHover.stop();
-
-            // Cria uma animação de "pulsação" aumentando e diminuindo o tamanho
-            this.tweenHover = this.tweens.add({
-                targets: this.clicarMenu,
-                scaleX: 1.2,
-                scaleY: 1.2,
-                duration: 400,
-                yoyo: true,
-                repeat: -1
-            });
-        });
-
-        // Quando o mouse sai do botão
-        this.clicarMenu.on('pointerout', () => {
-
-            // Para a animação de hover
-            if (this.tweenHover) {
-                this.tweenHover.stop();
-                this.tweenHover = null;
+        this.criarBotaoMenu({
+            key: 'botao',
+            x: width / 2,
+            y: 540,
+            scale: 0.95,
+            onClick: () => {
+                this.cameras.main.fadeOut(500, 0, 0, 0);
+                this.cameras.main.once('camerafadeoutcomplete', () => {
+                    this.scene.start('CutsceneInicial');
+                });
             }
-
-            // Retorna o botão ao tamanho normal
-            this.clicarMenu.setScale(1);
         });
 
-        // Quando o botão é clicado
-        this.clicarMenu.on('pointerdown', () => {
-
-            // Faz um fade out da câmera
-            this.cameras.main.fadeOut(500, 0, 0, 0);
-
-            // Após o fade terminar, troca para a cena de cutscene inicial
-            // Após o fade terminar, inicia o Minigame (ou a Cutscene, dependendo do fluxo desejado)
-            this.cameras.main.once("camerafadeoutcomplete", () => {
-                this.scene.start("CutsceneInicial");
-                
-                // Original:
-                // this.scene.start("CutsceneInicial");
-            });
-
-        });
-
-        // Cria o botão de configurações
-        this.clicarConfig = this.add.image(width / 2, height / 1.25, 'config').setScale(1);
-
-        // Torna o botão interativo
-        this.clicarConfig.setInteractive();
-
-        // Animação ao passar o mouse
-        this.clicarConfig.on('pointerover', () => {
-
-            // Interrompe animação anterior se existir
-            if (this.tweenHover) this.tweenHover.stop();
-
-            // Cria animação de destaque
-            this.tweenHover = this.tweens.add({
-                targets: this.clicarConfig,
-                scaleX: 1.2,
-                scaleY: 1.2,
-                duration: 400,
-                yoyo: true,
-                repeat: -1
-            });
-        });
-
-        // Quando o mouse sai do botão
-        this.clicarConfig.on('pointerout', () => {
-
-            // Para animação
-            if (this.tweenHover) {
-                this.tweenHover.stop();
-                this.tweenHover = null;
+        this.criarBotaoMenu({
+            key: 'config',
+            x: width / 2,
+            y: 650,
+            scale: 0.95,
+            onClick: () => {
+                this.scene.start('EmDesenvolvimento');
             }
-
-            // Volta ao tamanho padrão
-            this.clicarConfig.setScale(1);
         });
 
-        // Quando o botão é clicado
-        this.clicarConfig.on('pointerdown', () => {
+        this.criarBotaoMenu({
+            key: 'botaoDicasMenu',
+            x: width / 2 + 5,
+            y: height - 88,
+            scale: 0.42,
+            onClick: () => {
+                this.scene.start('TelaDicas');
+            }
+        });
+        this.add.image(width / 2, height / 2 - 180, 'logo').setScale(0.8);
+    
+    }
 
-            // Troca para a cena que indica que a funcionalidade ainda está em desenvolvimento
-            this.scene.start('EmDesenvolvimento');
+    criarBotaoMenu({ key, x, y, scale, onClick }) {
+        const botao = this.add.image(x, y, key)
+            .setScale(scale)
+            .setInteractive({
+                useHandCursor: true,
+                pixelPerfect: true,
+                alphaTolerance: 1
+            });
+
+        botao.baseScale = scale;
+
+        botao.on('pointerover', () => {
+            this.iniciarTweenHover(botao, botao.baseScale * 1.08);
+        });
+
+        botao.on('pointerout', () => {
+            this.restaurarEscala(botao);
+        });
+
+        botao.on('pointerdown', () => {
+            this.restaurarEscala(botao);
+            onClick();
+        });
+
+        return botao;
+    }
+
+    iniciarTweenHover(botao, hoverScale) {
+        if (botao.hoverTween) {
+            botao.hoverTween.stop();
+        }
+
+        botao.hoverTween = this.tweens.add({
+            targets: botao,
+            scaleX: hoverScale,
+            scaleY: hoverScale,
+            duration: 200,
+            yoyo: true,
+            repeat: -1
         });
     }
 
-    // Update não é utilizado nesta cena
-    update() { }
+    restaurarEscala(botao) {
+        if (botao.hoverTween) {
+            botao.hoverTween.stop();
+            botao.hoverTween = null;
+        }
 
+        botao.setScale(botao.baseScale);
+    }
+
+
+    update() { }
 }
