@@ -15,7 +15,7 @@ export function createBaseScene(scene, options = {}) {
     // Se nada for passado, mantem o personagem padrao para compatibilidade.
     const spriteCliente = options.spriteCliente || 'npcEmo';
 
-    scene.add.image(200, 410, 'cabine').setScale(0.4);
+    scene.add.image(200, 410, 'cabine').setScale(6.2);
     scene.add.image(width / 2, height / 4.8, 'fundoBanco').setScale(1.3);
     scene.add.image(width / 6, height / 1.75, spriteCliente).setScale(4.0);
     scene.add.image(width / 2, height / 1.40, 'desk').setScale(2.25);
