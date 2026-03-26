@@ -11,6 +11,8 @@ export default class WelcomeDiaUm extends Phaser.Scene {
     }
 
     create() {
+        // Inicia com fade-in para neutralizar o fade-out da cena anterior
+        this.cameras.main.fadeIn(500, 0, 0, 0);
 
         // adiciona o título "Tutorial" no centro da tela
         this.add.text(this.scale.width / 2, this.scale.height / 2 - 20, 'Dia 1', {

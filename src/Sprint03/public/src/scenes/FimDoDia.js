@@ -173,7 +173,7 @@ export default class FimDoDia extends Phaser.Scene {
                 this.zoomCalendarioAberto = false;
                 this.cameras.main.fadeOut(350, 0, 0, 0);
                 this.cameras.main.once('camerafadeoutcomplete', () => {
-                    this.scene.start('EmDesenvolvimento');
+                    this.scene.start('WelcomeDiaUm');
                 });
             });
         });

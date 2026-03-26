@@ -6,6 +6,9 @@ import DialogueBox from '../objects/DialogueBox.js';
 // importa função auxiliar que cria o cenário base da cena
 import { createBaseScene } from '../utils/sceneHelpers.js';
 
+// Importa os dados dos NPCs
+import NpcData from '../utils/NpcData.js';
+
 export default class IntroCarlos extends Phaser.Scene {
 
     constructor() {
@@ -21,12 +24,16 @@ export default class IntroCarlos extends Phaser.Scene {
     }
 
     create() {
+        // Suaviza a entrada da cena
+        this.cameras.main.fadeIn(500, 0, 0, 0);
+
         // funções separadas para organizar a criação da cena
         this.criarCenario();  // cria fundo e elementos do cenário
         this.criarNPC();      // cria NPCs
         this.criarUI();       // cria elementos de interface
         this.iniciarDialogo();// inicia o diálogo inicial
-        this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcCarlos').setScale(0.5);
+        // Adiciona o sprite do Carlos (ajustado para a escala correta do jogo)
+        this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcCarlos').setScale(1);
     }
 
     criarCenario() {
@@ -59,13 +66,13 @@ export default class IntroCarlos extends Phaser.Scene {
         });
 
         // inicia a sequência de falas
-        this.blipEmo.iniciar([
-            "Ei, você deve ser o novo consultor. Bem-vindo à empresa, eu sou sua chefe, me chamo Kátia.",
-            "Nosso trabalho é simples: os clientes vêm até você com um problema, e você precisa analisar as informações antes de tomar uma decisão.",
-            "Parece fácil… mas um pequeno erro pode custar caro.",
-        ], () => {
-            // quando o diálogo terminar, troca para a próxima cena
-            this.scene.start('EmoBotoesTutorial');
+        // Pegamos a introdução do Carlos diretamente do NpcData
+        const dadosCarlos = NpcData.carlos;
+
+        this.blipEmo.iniciar(dadosCarlos.intro, () => {
+            // Quando o diálogo terminar, vai para a SimularCli passando o ID 'carlos'
+            // Isso fará com que a SimularCli carregue os dados, falas e decisões do Carlos automaticamente
+            this.scene.start('SimularCli', { npc: 'carlos' });
         });
     }
 

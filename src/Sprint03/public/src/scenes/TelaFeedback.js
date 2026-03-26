@@ -33,8 +33,10 @@ export default class TelaFeedback extends Phaser.Scene {
 
     criarCabecalho() {
         const { width } = this.scale;
-        const titulo = this.resultado.acertou ? 'Resumo do Tutorial' : 'Feedback do Tutorial';
-        const subtitulo = this.resultado.acertou
+        const isTutorial = this.resumo.dia === 1;
+        
+        const titulo = isTutorial ? 'Resumo do Tutorial' : `Resumo do Dia ${this.resumo.dia}`;
+        const subtitulo = isTutorial && this.resultado.acertou
             ? 'Voce concluiu o caso e registrou sua decisao.'
             : 'Voce concluiu o caso. Veja onde pode melhorar.';
 
@@ -105,7 +107,7 @@ export default class TelaFeedback extends Phaser.Scene {
             align: 'center'
         }).setOrigin(0.5).setDepth(2);
 
-        this.add.text(width * 0.79, height * 0.72,
+        this.add.text(width * 0.73, height * 0.475,
             `Salario base: ${salarioBase}\nGanho por acerto: +${ganhoPorAcerto}\nPerda por erro: -${perdaPorErro}\nPedidos hoje: ${pedidosDia}\nAcertos: ${this.resumo.acertos}\nErros: ${this.resumo.erros}\nSaldo atual: ${this.formatarMoeda(this.resumo.saldo)}`,
             {
                 fontFamily: 'Arial',
@@ -151,7 +153,7 @@ export default class TelaFeedback extends Phaser.Scene {
         GameState.proximoDia();
         this.cameras.main.fadeOut(400, 0, 0, 0);
         this.cameras.main.once('camerafadeoutcomplete', () => {
-            this.scene.start('EmDesenvolvimento');
+            this.scene.start('FimDoDia');
         });
     });
 }
