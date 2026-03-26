@@ -77,14 +77,14 @@ export default class TelaFeedback extends Phaser.Scene {
             .setScale(0.5)
             .setDepth(1);
 
-        this.add.text(width * 0.45, height * 0.37, 'Resultado do Caso', {
+        this.add.text(width * 0.45, height * 0.3, 'Resultado do Caso', {
             fontFamily: 'Arial Black',
             fontSize: '26px',
             color: '#2c3f1b',
             align: 'center'
         }).setOrigin(0.5).setDepth(2);
 
-        this.add.text(width * 0.67, height * 0.46,
+        this.add.text(width * 0.45, height * 0.42,
             `Status: ${this.resultado.acertou ? 'Acerto' : 'Erro'}\nEscolha: ${escolhaJogador}\nOpcao correta: ${escolhaCorreta}`,
             {
                 fontFamily: 'Arial',
@@ -95,14 +95,14 @@ export default class TelaFeedback extends Phaser.Scene {
             }
         ).setOrigin(0.5).setDepth(2);
 
-        this.add.text(width * 0.79, height * 0.62, 'Resumo Geral', {
+        this.add.text(width * 0.735, height * 0.275, 'Resumo Geral', {
             fontFamily: 'Arial Black',
             fontSize: '25px',
             color: '#5c1f1a',
             align: 'center'
         }).setOrigin(0.5).setDepth(2);
 
-        this.add.text(width * 0.79, height * 0.72,
+        this.add.text(width * 0.735, height * 0.36,
             `Pedidos hoje: ${pedidosDia}\nAcertos: ${this.resumo.acertos}\nErros: ${this.resumo.erros}\nSaldo: ${this.formatarMoeda(this.resumo.saldo)}`,
             {
                 fontFamily: 'Arial',
@@ -115,28 +115,44 @@ export default class TelaFeedback extends Phaser.Scene {
     }
 
     criarBotaoContinuar() {
-        const { width, height } = this.scale;
+    const { width, height } = this.scale;
 
-        const botao = this.add.image(width / 2, height * 0.9, 'feedbackBotaoContinuar')
-            .setScale(0.9)
-            .setInteractive({ cursor: 'pointer' });
+    const escalaNormal = 0.45;
 
-        botao.on('pointerover', () => {
-            botao.setScale(0.96);
+    this.botao = this.add.image(width / 2, height * 0.9, 'feedbackBotaoContinuar')
+        .setScale(escalaNormal)
+        .setInteractive({ cursor: 'pointer' });
+
+    this.botao.on('pointerover', () => {
+        if (this.tweenHover) this.tweenHover.stop();
+
+        this.tweenHover = this.tweens.add({
+            targets: this.botao,
+            scaleX: escalaNormal * 1.2,
+            scaleY: escalaNormal * 1.2,
+            duration: 400,
+            yoyo: true,
+            repeat: -1
         });
+    });
 
-        botao.on('pointerout', () => {
-            botao.setScale(0.9);
-        });
+    this.botao.on('pointerout', () => {
+        if (this.tweenHover) {
+            this.tweenHover.stop();
+            this.tweenHover = null;
+        }
+        this.botao.setScale(escalaNormal);
+    });
 
-        botao.on('pointerdown', () => {
-            GameState.proximoDia();
-            this.cameras.main.fadeOut(400, 0, 0, 0);
-            this.cameras.main.once('camerafadeoutcomplete', () => {
-                this.scene.start('EmDesenvolvimento');
-            });
+    this.botao.on('pointerdown', () => {
+        GameState.proximoDia();
+        this.cameras.main.fadeOut(400, 0, 0, 0);
+        this.cameras.main.once('camerafadeoutcomplete', () => {
+            this.scene.start('EmDesenvolvimento');
         });
-    }
+    });
+}
+
 
     formatarMoeda(valor) {
         return `R$ ${Number(valor).toFixed(2).replace('.', ',')}`;
