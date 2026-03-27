@@ -15,8 +15,8 @@ export default class FimDoDia extends Phaser.Scene {
 
     resetarEstadoInteracoes() {
         this.zoomCalendarioAberto = false;
-        this.marcadorDiaTres = null;
-        this.hoverTweenDiaTres = null;
+        this.marcadorProximoDia = null;
+        this.hoverTweenProximoDia = null;
     }
 
     criarFundo() {
@@ -144,54 +144,75 @@ export default class FimDoDia extends Phaser.Scene {
             const largura = 532 * calendarioZoom.scaleX;
             const altura = 469 * calendarioZoom.scaleY;
 
-            this.marcadorDiaTres = this.add.circle(
-                calendarioZoom.x - (largura * 0.145),
-                calendarioZoom.y - (altura * 0.34),
-                16,
-                0x19ff00
+            // Configurações dinâmicas baseadas no dia que o GameState aponta
+            const diaAtual = GameState.dia;
+            const configDia = {
+                1: { xOffset: -0.145, cor: 0x19ff00, hover: 0x52ff3a }, // Dia 1: Verde
+                2: { xOffset: -0.05,  cor: 0x9400d3, hover: 0xba55d3 }  // Dia 2: Roxo
+            }[diaAtual] || { xOffset: -0.145, cor: 0x19ff00, hover: 0x52ff3a };
+
+            const posX = calendarioZoom.x + (largura * configDia.xOffset);
+            const posY = calendarioZoom.y - (altura * 0.34);
+
+            this.marcadorProximoDia = this.add.circle(
+                posX,
+                posY,
+                20, // Aumentei um pouco o raio para facilitar o clique
+                configDia.cor
             )
                 .setDepth(1002)
                 .setInteractive({ cursor: 'pointer' });
 
-            this.marcadorDiaTres.on('pointerover', () => {
-                this.marcadorDiaTres.setFillStyle(0x52ff3a);
+            this.marcadorProximoDia.on('pointerover', () => {
+                this.marcadorProximoDia.setFillStyle(configDia.hover);
 
-                this.hoverTweenDiaTres?.stop();
-                this.hoverTweenDiaTres = this.tweens.add({
-                    targets: this.marcadorDiaTres,
-                    scale: 1.18,
+                this.hoverTweenProximoDia?.stop();
+                this.hoverTweenProximoDia = this.tweens.add({
+                    targets: this.marcadorProximoDia,
+                    scale: 1.25,
                     duration: 220,
                     ease: 'Sine.easeOut'
                 });
             });
 
-            this.marcadorDiaTres.on('pointerout', () => {
-                this.marcadorDiaTres.setFillStyle(0x19ff00);
+            this.marcadorProximoDia.on('pointerout', () => {
+                this.marcadorProximoDia.setFillStyle(configDia.cor);
 
-                this.hoverTweenDiaTres?.stop();
-                this.hoverTweenDiaTres = this.tweens.add({
-                    targets: this.marcadorDiaTres,
+                this.hoverTweenProximoDia?.stop();
+                this.hoverTweenProximoDia = this.tweens.add({
+                    targets: this.marcadorProximoDia,
                     scale: 1,
                     duration: 180,
                     ease: 'Sine.easeOut'
                 });
             });
 
-            this.marcadorDiaTres.on('pointerdown', () => {
+            this.marcadorProximoDia.on('pointerdown', () => {
+                console.log("Iniciando transição. Dia atual no GameState:", GameState.dia);
                 this.zoomCalendarioAberto = false;
                 this.cameras.main.fadeOut(350, 0, 0, 0);
                 this.cameras.main.once('camerafadeoutcomplete', () => {
-                    this.scene.start('WelcomeDiaUm');
+                    const diaDestino = GameState.dia;
+                    
+                    // Mapeamento explícito de dias para cenas
+                    const cenasPorDia = {
+                        1: 'WelcomeDiaUm',
+                        2: 'WelcomeDiaDois'
+                    };
+
+                    // Tenta iniciar a cena do dia atual, se não existir, volta para o Dia 1 por segurança
+                    const cenaAlvo = cenasPorDia[diaDestino] || 'WelcomeDiaUm';
+                    this.scene.start(cenaAlvo);
                 });
             });
         });
 
         this.events.once('zoomClosed', () => {
             calendarioZoom.destroy();
-            this.hoverTweenDiaTres?.stop();
-            this.hoverTweenDiaTres = null;
-            this.marcadorDiaTres?.destroy();
-            this.marcadorDiaTres = null;
+            this.hoverTweenProximoDia?.stop();
+            this.hoverTweenProximoDia = null;
+            this.marcadorProximoDia?.destroy();
+            this.marcadorProximoDia = null;
             this.zoomCalendarioAberto = false;
         });
 

@@ -19,8 +19,10 @@ import SimularCli from './scenes/tutorial/SimularCli.js';
 import FeedbackBom from './scenes/tutorial/FeedbackBom.js';
 import FeedbackRuim from './scenes/tutorial/FeedbackRuim.js';
 import TelaFeedback from './scenes/TelaFeedback.js';
-import WelcomeDiaUm from './diaUm/WelcomediaUM.js';
-import IntroCarlos from './diaUm/introCarlos.js';
+import WelcomeDiaUm from './dia01/WelcomediaUM.js';
+import IntroCarlos from './dia01/introCarlos.js';
+import WelcomeDiaDois from './dia02/WelcomediaDois.js';
+import Intro02 from './dia02/Intro02.js';
 
 // adiciona as cenas ao config do jogo
 gameConfig.scene = [
@@ -39,7 +41,9 @@ gameConfig.scene = [
     TelaFeedback,
     WelcomeDiaUm,
     IntroCarlos,
-    MinigameCarrinho
+    MinigameCarrinho,
+    WelcomeDiaDois,
+    Intro02
 ];
 
 // cria e inicia o jogo

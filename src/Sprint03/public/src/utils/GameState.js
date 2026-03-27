@@ -66,8 +66,8 @@ class GameState {
         // Armazena a porcentagem de desconto ganha no minigame (0 a 100).
         this.porcentagemDescontoAlimentacao = 0;
 
-        // Dia atual do jogo. O jogo comeca no dia 1.
-        this.dia = 1;
+        // O jogo começa no "Dia 0" (Tutorial).
+        this.dia = 0;
 
         // Fila de NPCs para o dia atual.
         this.filaNPCs = [];

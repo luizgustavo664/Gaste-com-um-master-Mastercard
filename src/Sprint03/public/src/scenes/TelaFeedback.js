@@ -33,7 +33,8 @@ export default class TelaFeedback extends Phaser.Scene {
 
     criarCabecalho() {
         const { width } = this.scale;
-        const isTutorial = this.resumo.dia === 1;
+        // Agora o tutorial é identificado como Dia 0
+        const isTutorial = this.resumo.dia === 0;
         
         const titulo = isTutorial ? 'Resumo do Tutorial' : `Resumo do Dia ${this.resumo.dia}`;
         const subtitulo = isTutorial && this.resultado.acertou
