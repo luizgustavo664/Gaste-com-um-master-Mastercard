@@ -153,8 +153,8 @@ export default class TelaFeedback extends Phaser.Scene {
     this.botao.on('pointerdown', () => {
         this.cameras.main.fadeOut(400, 0, 0, 0);
         this.cameras.main.once('camerafadeoutcomplete', () => {
-            // Fila já terminou, avança o dia e vai para o quarto
             GameState.proximoDia();
+            // Sempre volta para o mesmo quarto, que agora é inteligente
             this.scene.start('FimDoDia');
         });
     });

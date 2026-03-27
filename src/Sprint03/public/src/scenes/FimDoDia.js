@@ -144,27 +144,27 @@ export default class FimDoDia extends Phaser.Scene {
             const largura = 532 * calendarioZoom.scaleX;
             const altura = 469 * calendarioZoom.scaleY;
 
-            // Configurações dinâmicas baseadas no dia que o GameState aponta
-            const diaAtual = GameState.dia;
-            const configDia = {
-                1: { xOffset: -0.145, cor: 0x19ff00, hover: 0x52ff3a }, // Dia 1: Verde
-                2: { xOffset: -0.05,  cor: 0x9400d3, hover: 0xba55d3 }  // Dia 2: Roxo
-            }[diaAtual] || { xOffset: -0.145, cor: 0x19ff00, hover: 0x52ff3a };
+            // Identifica qual o próximo dia e define cor/posição
+            const proximoDia = GameState.dia; 
+            const isDiaDois = proximoDia === 2;
 
-            const posX = calendarioZoom.x + (largura * configDia.xOffset);
+            // Se for dia 1: verde (-0.145). Se for dia 2: roxo (-0.05)
+            const posX = calendarioZoom.x + (largura * (isDiaDois ? -0.05 : -0.145));
             const posY = calendarioZoom.y - (altura * 0.34);
+            const corBola = isDiaDois ? 0x9400d3 : 0x19ff00;
+            const corHover = isDiaDois ? 0xba55d3 : 0x52ff3a;
 
             this.marcadorProximoDia = this.add.circle(
                 posX,
                 posY,
                 20, // Aumentei um pouco o raio para facilitar o clique
-                configDia.cor
+                corBola
             )
                 .setDepth(1002)
                 .setInteractive({ cursor: 'pointer' });
 
             this.marcadorProximoDia.on('pointerover', () => {
-                this.marcadorProximoDia.setFillStyle(configDia.hover);
+                this.marcadorProximoDia.setFillStyle(corHover);
 
                 this.hoverTweenProximoDia?.stop();
                 this.hoverTweenProximoDia = this.tweens.add({
@@ -176,7 +176,7 @@ export default class FimDoDia extends Phaser.Scene {
             });
 
             this.marcadorProximoDia.on('pointerout', () => {
-                this.marcadorProximoDia.setFillStyle(configDia.cor);
+                this.marcadorProximoDia.setFillStyle(corBola);
 
                 this.hoverTweenProximoDia?.stop();
                 this.hoverTweenProximoDia = this.tweens.add({
@@ -192,17 +192,8 @@ export default class FimDoDia extends Phaser.Scene {
                 this.zoomCalendarioAberto = false;
                 this.cameras.main.fadeOut(350, 0, 0, 0);
                 this.cameras.main.once('camerafadeoutcomplete', () => {
-                    const diaDestino = GameState.dia;
-                    
-                    // Mapeamento explícito de dias para cenas
-                    const cenasPorDia = {
-                        1: 'WelcomeDiaUm',
-                        2: 'WelcomeDiaDois'
-                    };
-
-                    // Tenta iniciar a cena do dia atual, se não existir, volta para o Dia 1 por segurança
-                    const cenaAlvo = cenasPorDia[diaDestino] || 'WelcomeDiaUm';
-                    this.scene.start(cenaAlvo);
+                    // Vai para WelcomeDiaUm ou WelcomeDiaDois dependendo do estado
+                    this.scene.start(isDiaDois ? 'WelcomeDiaDois' : 'WelcomeDiaUm');
                 });
             });
         });
