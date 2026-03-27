@@ -178,67 +178,92 @@ MASTERCARD. Encontre um cartão. Disponível em: https://www.mastercard.com/br/p
 ### 1.1.4. Proposta de Valor (sprint 4)
 <!-- Seção 1.1.4. artefato 9 revisado por Dominique -->
 
+<img src="./assets/imagenssecao1/imagemPVC.png">
+
 O Canvas de Proposta de Valor parte da análise de um problema estrutural no contexto brasileiro: a dificuldade de transformar o acesso ao crédito em decisões financeiras eficientes. Dados da Confederação Nacional do Comércio (CNC), por meio da Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC, 2024), indicam que aproximadamente 78% das famílias brasileiras estão endividadas, enquanto a Serasa aponta cerca de 73 milhões de inadimplentes. Esse cenário evidencia que o principal desafio não está na oferta de crédito, mas na forma como ele é utilizado no cotidiano. Complementarmente, dados do Banco Central do Brasil demonstram que o crédito rotativo do cartão pode ultrapassar 300% ao ano, configurando-se como uma das modalidades mais caras do sistema financeiro. Nesse contexto, estudos da OCDE indicam que baixos níveis de educação financeira estão diretamente associados à pior qualidade na tomada de decisão e a maiores níveis de endividamento.
+
+
 No que se refere ao perfil do cliente, as tarefas do usuário (customer jobs) envolvem administrar uma renda limitada, tomar decisões frequentes de consumo, escolher entre diferentes formas de pagamento, controlar o uso do cartão de crédito e organizar prioridades financeiras diante de restrições orçamentárias. Além disso, o usuário precisa planejar gastos futuros e lidar com imprevistos, o que exige uma visão estruturada da própria realidade financeira.
+
+
 Em relação às dores (pains), essas tarefas são frequentemente comprometidas pela dificuldade de compreender o custo total das decisões, especialmente em situações que envolvem juros compostos e parcelamentos. Observa-se também a presença de comportamento impulsivo, com priorização do curto prazo, além do uso recorrente de crédito de alto custo, como o rotativo do cartão. Soma-se a isso a ausência de planejamento financeiro consistente e a dificuldade de visualizar os impactos das decisões no longo prazo. Evidências do Banco Central reforçam que parte significativa da população não compreende plenamente o funcionamento dos juros, enquanto a OCDE aponta a relação direta entre baixa educação financeira e maior vulnerabilidade econômica.
+
+
 No que diz respeito aos ganhos esperados (gains), destaca-se o aumento do controle financeiro, permitindo decisões baseadas no custo total das operações e não apenas no valor das parcelas. Espera-se também a redução do uso de crédito de alto custo, maior previsibilidade financeira e capacidade de antecipar consequências futuras. Além disso, há ganhos relacionados à segurança no uso de instrumentos financeiros, como cartão de crédito e financiamentos, bem como maior autonomia na gestão do dinheiro.
+
+
 No mapa de valor, a solução proposta consiste em um jogo educacional gamificado (produto/serviço) que simula situações financeiras do cotidiano, no qual o usuário assume o papel de um consultor e toma decisões com base em dados financeiros apresentados.
+
+
 Como aliviadores de dores (pain relievers), a solução torna visível o impacto dos juros e do tempo sobre as decisões, reduzindo a abstração desses conceitos. Ao expor o usuário às consequências acumuladas de suas escolhas em um ambiente seguro, o sistema reduz a impulsividade e incentiva uma análise mais criteriosa. Além disso, o feedback educativo contextualizado permite compreender não apenas o resultado da decisão, mas também o raciocínio financeiro envolvido.
+
+
 Como criadores de ganho (gain creators), a solução promove aprendizado ativo por meio da prática e repetição, facilitando a internalização de conceitos financeiros e sua aplicação no cotidiano. A progressão por níveis e o aumento da complexidade dos cenários contribuem para o desenvolvimento de uma visão estruturada sobre o uso do crédito e o planejamento financeiro. Esse processo aumenta a confiança do usuário e reduz a probabilidade de erros recorrentes. Adicionalmente, a abordagem gamificada eleva o engajamento e a retenção do conteúdo, superando limitações comuns de métodos tradicionais de educação financeira.
+
+
 Dessa forma, observa-se um alinhamento consistente entre as dores do cliente e os elementos da solução proposta. O problema central, relacionado à baixa qualidade das decisões financeiras, é diretamente abordado por meio da simulação prática e da experimentação em ambiente controlado, permitindo que o usuário compreenda, de forma concreta, os impactos de suas escolhas. Esse direcionamento está alinhado ao contexto estratégico da Mastercard, ao incentivar o uso consciente do crédito, reduzir o risco de inadimplência e contribuir para a formação de consumidores mais preparados, fortalecendo a sustentabilidade do sistema financeiro.
 
 
+REFERÊNCIAS
 
-Referências
 
-CONFEDERAÇÃO NACIONAL DO COMÉRCIO (CNC).<br>
-Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC), 2024.<br>
+CONFEDERAÇÃO NACIONAL DO COMÉRCIO (CNC). Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC), 2024. Disponível em: https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor
+. Acesso em: 27 mar. 2026.
 
-https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor <br>
-Serasa – Indicadores de inadimplência<br>
 
-https://www.serasa.com.br/imprensa/<br>
-Banco Central do Brasil – Relatório de Economia Bancária<br>
+SERASA. Indicadores de inadimplência no Brasil. Disponível em: https://www.serasa.com.br/imprensa/
+. Acesso em: 27 mar. 2026.
 
-https://www.bcb.gov.br/publicacoes/relatorioeconomiabancaria<br>
-OCDE – Educação Financeira<br>
- 
-https://www.oecd.org/financial/education/<br>
+
+BANCO CENTRAL DO BRASIL. Relatório de Economia Bancária. Disponível em: https://www.bcb.gov.br/publicacoes/relatorioeconomiabancaria
+. Acesso em: 27 mar. 2026.
+
+
+ORGANISATION FOR ECONOMIC CO-OPERATION AND DEVELOPMENT (OCDE). Educação financeira. Disponível em: https://www.oecd.org/financial/education/
+. Acesso em: 27 mar. 2026.
+
 
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
 Descrição da solução
 
-A solução consiste em um jogo digital de educação financeira focado no uso consciente do crédito, baseado em dados da CNC, Serasa, Banco Central e OCDE, que mostram que o problema está no uso do crédito, não no acesso. A plataforma oferece aprendizado prático por meio de módulos básicos, desafios gamificados e simuladores de juros, permitindo ao usuário entender o impacto de suas decisões. Como resultado, promove melhores escolhas financeiras, reduz erros comuns e contribui para a educação financeira da população.
+
+A solução, denominada Gaste como um Master, consiste em um jogo digital de educação financeira voltado ao uso consciente de instrumentos de pagamento, especialmente crédito e débito. Baseada em dados da CNC, Serasa, Banco Central e OCDE, que mostram que o principal problema está na forma como o crédito é utilizado e não no acesso, a proposta busca transformar esse cenário por meio de uma experiência prática e acessível.
+
+
+No jogo, o usuário aprende de forma progressiva, começando por conceitos básicos e avançando em desafios que simulam situações reais do dia a dia. Ao longo da jornada, ele entende quando faz mais sentido usar crédito ou débito, além de utilizar ferramentas simples de simulação de juros e planejamento financeiro para visualizar o impacto de cada decisão.
+
+
+A experiência é dinâmica e próxima da realidade, com feedback imediato que permite ao usuário aprender com seus erros e acertos. Assim, o Gaste como um Master contribui para decisões financeiras mais conscientes, reduz erros comuns no uso do crédito e débito e fortalece a educação financeira, gerando valor para as pessoas, para a Mastercard e para a sociedade.
+
+
 
 
 REFERÊNCIAS:
  
-CNC.
-Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC).<br>
-https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor 
-SERASA.<br>
+CONFEDERAÇÃO NACIONAL DO COMÉRCIO (CNC). Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC). Disponível em: https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor
+. Acesso em: 27 mar. 2026.
 
-Indicadores de inadimplência no Brasil.<br>
-https://www.serasa.com.br/imprensa/<br>
 
-BANCO CENTRAL DO BRASIL.<br>
-Relatório de Economia Bancária.<br>
+SERASA. Indicadores de inadimplência no Brasil. Disponível em: https://www.serasa.com.br/imprensa/
+. Acesso em: 27 mar. 2026.
 
-https://www.bcb.gov.br/publicacoes/relatorioeconomiabancaria<br>
-BANCO CENTRAL DO BRASIL.<br>
 
-Estatísticas de crédito e taxas de juros.<br>
-https://www.bcb.gov.br/estatisticas/txjuros
-OCDE (OECD).<br>
+BANCO CENTRAL DO BRASIL. Relatório de Economia Bancária. Disponível em: https://www.bcb.gov.br/publicacoes/relatorioeconomiabancaria
+. Acesso em: 27 mar. 2026.
 
-Financial Education and Financial Literacy.<br>
-https://www.oecd.org/financial/education/<br>
 
-MASTERCARD.<br>
-TAPI – Projeto Jogo Digital para Educação Financeira, 2026.<br>
-(Material fornecido em contexto acadêmico)<br>
+BANCO CENTRAL DO BRASIL. Estatísticas de crédito e taxas de juros. Disponível em: https://www.bcb.gov.br/estatisticas/txjuros
+. Acesso em: 27 mar. 2026.
+
+
+ORGANISATION FOR ECONOMIC CO-OPERATION AND DEVELOPMENT (OCDE). Financial Education and Financial Literacy. Disponível em: https://www.oecd.org/financial/education/
+. Acesso em: 27 mar. 2026.
+
+
+MASTERCARD. TAPI – Projeto Jogo Digital para Educação Financeira, 2026. Material fornecido em contexto acadêmico.
+
 
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
