@@ -425,6 +425,23 @@ Bestiário: O jogo não possui sistema de registro ou catalogação de inimigos/
 
 Esses sistemas podem ser considerados para versões futuras caso haja expansão do conteúdo ou introdução de novos elementos de progressão.
 -->
+
+### 3.3.5. Coleta de arquivos sonoros para o jogo (sprint 4)
+*Em um jogo, os sons tem um papel enorme em prender o jogador, dar contexto e aumetar sua imersão no game. Sabendo disso, houve uma coleta de sons variados para serem inseridos no jogo.
+## 🎧 Sistema de Áudio
+
+| Tipo de Som       | Descrição                                      | Função no Jogo                         | Referência
+|------------------|-----------------------------------------------|---------------------------------------| -----------------------------------------------|
+| Trilha sonora     | Música ambiente de elevador                  | Criar imersão e ambientação           | Thepostfk. Refreshing Elevator music. Disponível em: https://www.youtube.com/watch?v=9v9-Nw4nAZg. Acesso em 27 mar. 2026.
+| Clique de botão   | Som curto estilo teclado                     | Feedback ao interagir com menus       | Creatorassets. Click sound effect. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em 25 mar. 2026
+| Bip maquininha    | Som de bip                                   | Dar feedback ao aproximar o cartão da máquina | Soundbag619. Shop scanner beep sound effect. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em 27 mar. 2026
+| Diálogo do NPC    | Som de beep de voz                           | Indicar que o NPC está falando com o jogador  | Pixel Pug Games. Toriel Dialogue sound effect. Disponível em: https://www.youtube.com/watch?v=sZ7fOC8QaAw. Acesso em 27 mar. 2026
+| Trilha sonora     | Música ambiente na cutsecene do jogo         | Criar ambientação e imersão na cutscene | 
+| Papel             | Som de papel                                 | Criar imersão ao abrir o zoom nos dados do cliente | Creatorassets. Paper sound effect. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em 25 mar. 2026
+| Cartão            | Som do cartão aparecendo na mesa             | Indicar que o cartão está disponível para ser arrastado até a máquina | Boom sounds. Stamp sound effect. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em 25 mar. 2026
+
+
+
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2) 
 
 
