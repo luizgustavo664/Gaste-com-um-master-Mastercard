@@ -193,8 +193,6 @@ export default class SimularCli extends Phaser.Scene {
         // 2. o proprio GameState compara com opcaoCorreta
         // 3. a cena escolhe o feedback bom ou ruim com base no resultado
         this.buttonNoRed.setInteractive().on('pointerdown', () => {
-            const resultado = GameState.registrarEscolha('red');
-            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcKey });
             this.processarEscolha('red');
         });
 
@@ -220,15 +218,16 @@ export default class SimularCli extends Phaser.Scene {
         }
 
         const resultado = GameState.registrarEscolha(opcaoSelecionada);
-        const proximaCena = resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcKey };
+        const proximaCena = resultado?.acertou ? 'feedbackBom' : 'feedbackRuim';
+        const dataCena = { npc: this.npcKey };
 
         if (!this.barraProgresso) {
-            this.scene.start(proximaCena);
+            this.scene.start(proximaCena, dataCena);
             return;
         }
 
         this.barraProgresso.whenAnimationEnds(() => {
-            this.scene.start(proximaCena);
+            this.scene.start(proximaCena, dataCena);
         });
     }
 
