@@ -1145,8 +1145,8 @@ Ele foi estruturado como um Singleton, exportando uma única instância comparti
 <Img src="./assets/imagenssecao4/gamestate/gameState1.png" width="30%">
 <Img src="./assets/imagenssecao4/gamestate/gameState2.png" width="35%">
 <Img src="./assets/imagenssecao4/gamestate/gameState3.png" width="35%">
-<Img src="./assets/imagenssecao4/gamestate/gameState4.png" width="30%">>
-<Img src="./assets/imagenssecao4/gamestate/fimGameState.png" width="50%">>
+<Img src="./assets/imagenssecao4/gamestate/gameState4.png" width="30%">
+<Img src="./assets/imagenssecao4/gamestate/fimGameState.png" width="50%">
 
 ## Arquivo Teladicas.js:
 O arquivo Teladicas.js tem como função adicionar um botão de dicas na tela inicial com uma espécie de tutorial das mecânicas principais do jogo, permitindo que o jogador aprenda sobre elas antes mesmo de iniciar o jogo.
