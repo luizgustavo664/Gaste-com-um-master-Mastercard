@@ -1311,6 +1311,13 @@ Cria os botões de cada dica e liga eles a sua imagem correspondente
 <img src="./assets/imagenssecao4/codigo-hoover.png"> <br>
 Cria o botão de uma dica especifica e edita o hoover do botão
 
+<img src="./assets/imagenssecao4/tela-botao-dicas.png"> <br>
+Tela inicial com o botão "dicas" implementado
+
+<img src="./assets/imagenssecao4/tela-dicas.png"> <br>
+Tela de dicas
+
+
 
 
 ## 4.5. Revisão do MVP (sprint 5)
