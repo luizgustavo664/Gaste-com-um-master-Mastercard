@@ -366,7 +366,7 @@ W3C. Web Content Accessibility Guidelines (WCAG) 2.1. World Wide Web Consortium,
 
 
 
-### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
+### 1.1.7. Objetivos, Metas e Indicadores (sprint 4) <!-- revisado por Luca-->
 
 Objetivos 
 
@@ -1392,24 +1392,24 @@ O arquivo NpcData.js funciona como um banco central de informações dos NPCs us
 Nele, cada personagem é cadastrado como um objeto com seus próprios dados, como o sprite do cliente, a imagem do quadro de informações, as falas de introdução, os diálogos principais e a configuração da decisão do caso, incluindo título, opção correta e mensagens de acerto ou erro. 
 Dessa forma, o arquivo facilita a organização, a manutenção e a expansão do sistema, porque para adicionar um novo NPC basta criar uma nova entrada nesse objeto sem precisar reescrever a lógica da cena.
 
-<Img src="./assets/imagenssecao4/npcData/dadosDante.png" width="30%" > 
-<Img src="./assets/imagenssecao4/npcData/dadosCarlos.png" width="30%" >
-<Img src="./assets/imagenssecao4/npcData/dadosMarcos.png" width="30%" >
-<Img src="./assets/imagenssecao4/npcData/dadosJessica.png" width="30%" >
-<Img src="./assets/imagenssecao4/npcData/dadosRoberto.png" width="30%" >
-<Img src="./assets/imagenssecao4/npcData/dadosAlex.png" width="30%" >
-<Img src="./assets/imagenssecao4/npcData/dadosJulia.png" width="30%" >
-<Img src="./assets/imagenssecao4/npcData/feedbackJulia.png" width="30%" >
-<Img src="./assets/imagenssecao4/npcData/dadosMarcos.png" width="30%" >
+<Img src="./assets/imagenssecao4/npcData/dadosDante.png" width="50%" > 
+<Img src="./assets/imagenssecao4/npcData/dadosCarlos.png" width="50%" >
+<Img src="./assets/imagenssecao4/npcData/dadosMarcos.png" width="50%" >
+<Img src="./assets/imagenssecao4/npcData/dadosJessica.png" width="50%" >
+<Img src="./assets/imagenssecao4/npcData/dadosRoberto.png" width="50%" >
+<Img src="./assets/imagenssecao4/npcData/dadosAlex.png" width="50%" >
+<Img src="./assets/imagenssecao4/npcData/dadosJulia.png" width="50%" >
+<Img src="./assets/imagenssecao4/npcData/feedbackJulia.png" width="50%" >
+<Img src="./assets/imagenssecao4/npcData/dadosMarcos.png" width="50%" >
 
 ## Arquivo GameState.js:
 O arquivo GameState.js é responsável por controlar o estado global do jogo, ou seja, os dados que precisam ser mantidos mesmo quando o jogador troca de cena, como saldo, acertos, erros, dia atual, decisão em andamento e resultado da última escolha. 
 Ele foi estruturado como um Singleton, exportando uma única instância compartilhada por todo o projeto, o que garante que todas as cenas acessem e atualizem os mesmos dados. Além de reiniciar o progresso, o arquivo também define regras de recompensa e penalidade, registra escolhas do jogador, calcula se a resposta foi correta ou não, salva os feedbacks correspondentes e fornece métodos para avançar de dia e gerar um resumo do progresso da partida.
 
-<Img src="./assets/imagenssecao4/gamestate/gameState1.png" width="30%">
-<Img src="./assets/imagenssecao4/gamestate/gameState2.png" width="35%">
-<Img src="./assets/imagenssecao4/gamestate/gameState3.png" width="35%">
-<Img src="./assets/imagenssecao4/gamestate/gameState4.png" width="30%">
+<Img src="./assets/imagenssecao4/gamestate/gameState1.png" width="50%">
+<Img src="./assets/imagenssecao4/gamestate/gameState2.png" width="55%">
+<Img src="./assets/imagenssecao4/gamestate/gameState3.png" width="55%">
+<Img src="./assets/imagenssecao4/gamestate/gameState4.png" width="50%">
 <Img src="./assets/imagenssecao4/gamestate/fimGameState.png" width="50%">
 
 ## Arquivo Teladicas.js:
@@ -1420,6 +1420,13 @@ Cria os botões de cada dica e liga eles a sua imagem correspondente
 
 <img src="./assets/imagenssecao4/codigo-hoover.png"> <br>
 Cria o botão de uma dica especifica e edita o hoover do botão
+
+<img src="./assets/imagenssecao4/tela-botao-dicas.png"> <br>
+Tela inicial com o botão "dicas" implementado
+
+<img src="./assets/imagenssecao4/tela-dicas.png"> <br>
+Tela de dicas
+
 
 
 
