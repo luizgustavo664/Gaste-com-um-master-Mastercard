@@ -229,7 +229,7 @@ const NpcData = {
 
     julia: {
         spriteCliente: 'julia',        
-        escalaNPC: 0.8,
+        escalaNPC: 1,
         escalaQuadro: 0.20,
         imagemDados: 'quadroDadosJulia',
         intro: [
