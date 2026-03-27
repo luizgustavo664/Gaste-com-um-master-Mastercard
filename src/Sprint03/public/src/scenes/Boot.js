@@ -1,6 +1,8 @@
 // Cena de boot: executa uma vez no início para carregar todos os assets compartilhados
 // Manter texturas, áudio e cursores comuns em um único lugar evita
 // recarregamentos e conflitos de chave em cenas posteriores.
+
+import { DEBUG, DEBUG_SCENE } from '../config/debugConfig.js';
 export default class Boot extends Phaser.Scene {
 
     constructor() {
@@ -20,7 +22,7 @@ export default class Boot extends Phaser.Scene {
         //Elementos gerais - ASSETS COMPARTILHADOS
         this.load.image('buttonNoRed', 'assets/images/ui/buttonNoRed.png');
         this.load.image('buttonYesGreen', 'assets/images/ui/buttonYesGreen.png');
-        
+
         //Outros botoes
         this.load.image("notificacao", "assets/images/ui/notificacao.png"); //usado em EmoFirstYes
         this.load.image('buttonBack', 'assets/images/Botões m1/botão voltar 1.png');
@@ -65,18 +67,63 @@ export default class Boot extends Phaser.Scene {
         this.load.image('card', 'assets/images/ui/creditCard.png');
         this.load.image('seta', 'assets/images/ui/seta.png');
         this.load.image('KatiaDados', 'assets/images/ui/KatiaDados.png');
+        this.load.image('celular', 'assets/images/programacaoCelular/celular.png');
+        this.load.image('appCredito', 'assets/images/programacaoCelular/appCredito.png');
+        this.load.image('appDebito', 'assets/images/programacaoCelular/appDebito.png');
+        this.load.image('appJuros', 'assets/images/programacaoCelular/appJuros.png');
+        this.load.image('appPrePago', 'assets/images/programacaoCelular/appPrePago.png');
+        this.load.image('livro', 'assets/images/programacaoCelular/livro.png');
+        this.load.image('fimDoDiaFundo', 'assets/images/tela-fim-do-dia/fundoFimdeDia.png');
+        this.load.image('fimDoDiaArmario', 'assets/images/tela-fim-do-dia/armarioSemHover.png');
+        this.load.image('fimDoDiaArmarioHover', 'assets/images/tela-fim-do-dia/ArmarioComHover.png');
+        this.load.image('fimDoDiaMonitor', 'assets/images/tela-fim-do-dia/monitorSemHover.png');
+        this.load.image('fimDoDiaMonitorHover', 'assets/images/tela-fim-do-dia/MonitorComHover.png');
+        this.load.image('fimDoDiaLivro', 'assets/images/tela-fim-do-dia/livroSemHover.png');
+        this.load.image('fimDoDiaLivroHover', 'assets/images/tela-fim-do-dia/livroComHover.png');
+        this.load.image('fimDoDiaCalendario', 'assets/images/tela-fim-do-dia/calendarioSemHover.png');
+        this.load.image('fimDoDiaCalendarioHover', 'assets/images/tela-fim-do-dia/calendarioComHover.png');
+        this.load.image('fimDoDiaCalendarioZoom', 'assets/images/tela-fim-do-dia/calendarioZoom.png');
+        this.load.image('planejamentoFundo', 'assets/images/tela-fim-do-dia/planejamentoFinanceiro/planejamentoFinanceiroFundo.png');
+        
         //Audio - ASSETS COMPARTILHADOS
         this.load.audio('blipEmo', 'assets/audio/audioEmo.mp3');
         this.load.audio('bipMaquininha', 'assets/audio/bipMaquininha.mp3');
         this.load.audio('musicaFundo', 'assets/audio/musicaDeFundo.mp3');
+
+        //npcs
+        this.load.image('carlos', 'assets/images/npcs/carlosNpc.png');
+        this.load.image('marcos', 'assets/images/npcs/marcosNpc.png');
+        this.load.image('jessica', 'assets/images/npcs/jessicaNpc.png');
+        this.load.image('roberto', 'assets/images/npcs/robertoNpc.png');
+        this.load.image('julia', 'assets/images/npcs/juliaNpc.png');
+        this.load.image('alex', 'assets/images/npcs/alexNpc.png');
+
+        // Quadro de dados (Fichas) - Garanta que esses arquivos existam nesta pasta
+        this.load.image('quadroDadosCarlos', 'assets/images/npcs/quadroCarlos.png');
+        this.load.image('quadroDadosMarcos', 'assets/images/npcs/quadroMarcos.png');
+        this.load.image('quadroDadosJessica', 'assets/images/npcs/quadroJessica.png');
+        this.load.image('quadroDadosRoberto', 'assets/images/npcs/quadroRoberto.png');
+        this.load.image('quadroDadosJulia', 'assets/images/npcs/quadroJulia.png');
+        this.load.image('quadroDadosAlex', 'assets/images/npcs/quadroAlex.png');
     }
 
     create() {
-        // ajustar cursor padrão para uma imagem personalizada
         this.input.setDefaultCursor('url("assets/images/ui/cursor.png"), pointer');
-        
-        // iniciar imediatamente o menu assim que o carregamento terminar
-        this.scene.start('MenuInicial');
+
+        const hasDebugScene = Boolean(
+            DEBUG_SCENE && this.scene?.manager?.keys && this.scene.manager.keys[DEBUG_SCENE]
+        );
+
+        if (DEBUG && DEBUG_SCENE && hasDebugScene) {
+            this.scene.start(DEBUG_SCENE); // vai direto pra fase
+            return;
+        }
+
+        if (DEBUG && DEBUG_SCENE && !hasDebugScene) {
+            // Ajuda a diagnosticar quando a key não bate com `super({ key: '...' })`.
+            console.warn(`[DEBUG] Cena "${DEBUG_SCENE}" não encontrada. Iniciando fluxo normal.`);
+        }
+
+        this.scene.start('MenuInicial'); // fluxo normal do jogo
     }
 }
-
