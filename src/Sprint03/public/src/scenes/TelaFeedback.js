@@ -91,7 +91,7 @@ export default class TelaFeedback extends Phaser.Scene {
         }).setOrigin(0.5).setDepth(2);
 
         this.add.text(width * 0.45, height * 0.42,
-            `Status: ${this.resultado.acertou ? 'Acerto' : 'Erro'}\nEscolha: ${escolhaJogador}\nOpcao correta: ${escolhaCorreta}`,
+            `Status: ${this.resultado.acertou ? 'Acerto' : 'Erro'}\nEscolha: ${escolhaJogador}\nOpcão correta: ${escolhaCorreta}`,
             {
                 fontFamily: 'Arial',
                 fontSize: '22px',
