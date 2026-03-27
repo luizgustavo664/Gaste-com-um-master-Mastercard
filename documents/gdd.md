@@ -957,7 +957,7 @@ Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima c
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
-Arquivo Npcdata.js:
+## Arquivo Npcdata.js:
 O arquivo NpcData.js funciona como um banco central de informações dos NPCs usados nas cenas de atendimento do jogo, evitando que falas, imagens e regras fiquem espalhadas ou “hardcoded” em outras partes do código.
 Nele, cada personagem é cadastrado como um objeto com seus próprios dados, como o sprite do cliente, a imagem do quadro de informações, as falas de introdução, os diálogos principais e a configuração da decisão do caso, incluindo título, opção correta e mensagens de acerto ou erro. 
 Dessa forma, o arquivo facilita a organização, a manutenção e a expansão do sistema, porque para adicionar um novo NPC basta criar uma nova entrada nesse objeto sem precisar reescrever a lógica da cena.
@@ -972,7 +972,7 @@ Dessa forma, o arquivo facilita a organização, a manutenção e a expansão do
 <Img src="./assets/imagenssecao4/feedbackJulia.png">
 <Img src="./assets/imagenssecao4/dadosMarcos.png">
 
-Arquivo GameState.js:
+## Arquivo GameState.js:
 O arquivo GameState.js é responsável por controlar o estado global do jogo, ou seja, os dados que precisam ser mantidos mesmo quando o jogador troca de cena, como saldo, acertos, erros, dia atual, decisão em andamento e resultado da última escolha. 
 Ele foi estruturado como um Singleton, exportando uma única instância compartilhada por todo o projeto, o que garante que todas as cenas acessem e atualizem os mesmos dados. Além de reiniciar o progresso, o arquivo também define regras de recompensa e penalidade, registra escolhas do jogador, calcula se a resposta foi correta ou não, salva os feedbacks correspondentes e fornece métodos para avançar de dia e gerar um resumo do progresso da partida.
 
