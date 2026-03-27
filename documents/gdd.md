@@ -1128,25 +1128,25 @@ O arquivo NpcData.js funciona como um banco central de informações dos NPCs us
 Nele, cada personagem é cadastrado como um objeto com seus próprios dados, como o sprite do cliente, a imagem do quadro de informações, as falas de introdução, os diálogos principais e a configuração da decisão do caso, incluindo título, opção correta e mensagens de acerto ou erro. 
 Dessa forma, o arquivo facilita a organização, a manutenção e a expansão do sistema, porque para adicionar um novo NPC basta criar uma nova entrada nesse objeto sem precisar reescrever a lógica da cena.
 
-<Img src="./assets/imagenssecao4/dadosDante.png">
-<Img src="./assets/imagenssecao4/dadosCarlos.png">
-<Img src="./assets/imagenssecao4/dadosMarcos.png">
-<Img src="./assets/imagenssecao4/dadosJessica.png">
-<Img src="./assets/imagenssecao4/dadosRoberto.png">
-<Img src="./assets/imagenssecao4/dadosAlex.png">
-<Img src="./assets/imagenssecao4/dadosJulia.png">
-<Img src="./assets/imagenssecao4/feedbackJulia.png">
-<Img src="./assets/imagenssecao4/dadosMarcos.png">
+<Img src="./assets/imagenssecao4/npcData/dadosDante.png" width="30%" > 
+<Img src="./assets/imagenssecao4/npcData/dadosCarlos.png" width="30%" >
+<Img src="./assets/imagenssecao4/npcData/dadosMarcos.png" width="30%" >
+<Img src="./assets/imagenssecao4/npcData/dadosJessica.png" width="30%" >
+<Img src="./assets/imagenssecao4/npcData/dadosRoberto.png" width="30%" >
+<Img src="./assets/imagenssecao4/npcData/dadosAlex.png" width="30%" >
+<Img src="./assets/imagenssecao4/npcData/dadosJulia.png" width="30%" >
+<Img src="./assets/imagenssecao4/npcData/feedbackJulia.png" width="30%" >
+<Img src="./assets/imagenssecao4/npcData/dadosMarcos.png" width="30%" >
 
 ## Arquivo GameState.js:
 O arquivo GameState.js é responsável por controlar o estado global do jogo, ou seja, os dados que precisam ser mantidos mesmo quando o jogador troca de cena, como saldo, acertos, erros, dia atual, decisão em andamento e resultado da última escolha. 
 Ele foi estruturado como um Singleton, exportando uma única instância compartilhada por todo o projeto, o que garante que todas as cenas acessem e atualizem os mesmos dados. Além de reiniciar o progresso, o arquivo também define regras de recompensa e penalidade, registra escolhas do jogador, calcula se a resposta foi correta ou não, salva os feedbacks correspondentes e fornece métodos para avançar de dia e gerar um resumo do progresso da partida.
 
-<Img src="./assets/imagenssecao4/gameState1.png">
-<Img src="./assets/imagenssecao4/gameState2.png">
-<Img src="./assets/imagenssecao4/gameState3.png">
-<Img src="./assets/imagenssecao4/gameState4.png">
-<Img src="./assets/imagenssecao4/fimGameState.png">
+<Img src="./assets/imagenssecao4/gamestate/gameState1.png" width="30%">
+<Img src="./assets/imagenssecao4/gamestate/gameState2.png" width="35%">
+<Img src="./assets/imagenssecao4/gamestate/gameState3.png" width="35%">
+<Img src="./assets/imagenssecao4/gamestate/gameState4.png" width="30%">>
+<Img src="./assets/imagenssecao4/gamestate/fimGameState.png" width="50%">>
 
 ## Arquivo Teladicas.js:
 O arquivo Teladicas.js tem como função adicionar um botão de dicas na tela inicial com uma espécie de tutorial das mecânicas principais do jogo, permitindo que o jogador aprenda sobre elas antes mesmo de iniciar o jogo.
