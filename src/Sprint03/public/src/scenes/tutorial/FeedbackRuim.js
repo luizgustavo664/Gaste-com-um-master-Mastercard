@@ -1,53 +1,81 @@
 import DialogueBox from '../../objects/DialogueBox.js';
-import { createBaseScene } from '../../utils/sceneHelpers.js';
+import { createBaseScene, createUserProgressBar } from '../../utils/sceneHelpers.js';
+import GameState from '../../utils/GameState.js';
+import NpcData from '../../utils/NpcData.js';
 
-// Cena de feedback após a simulação.
-// Mostra um diálogo e, no fim, faz fade-out para a cena "EmDesenvolvimento".
+// Cena de feedback apos a simulacao.
+// Mostra um dialogo e, no fim, encaminha para a tela de resumo do tutorial.
 export default class FeedbackRuim extends Phaser.Scene {
     constructor() {
         super({ key: 'feedbackRuim' });
     }
 
+    init(data) {
+        // Recebe o ID do NPC enviado pela SimularCli
+        this.npcId = data.npc || 'dante';
+    }
+
+    preload() {
+        // Carrega assets específicos desta cena, se necessário.
+        // (Outros assets comuns já estão disponíveis no cache.)
+        this.load.image('npcEmo', 'assets/images/personagens/npcEmo.png');
+    }
+
     create() {
-        // Propriedades mantidas para consistência com outras cenas do projeto.
         this.cartao = null;
         this.buttonsShown = false;
 
-        // Monta a cena e inicia o diálogo final.
         this.criarCenario();
         this.criarUI();
         this.iniciarDialogo();
     }
 
     criarCenario() {
-        // Cria o cenário base e posiciona a maquininha (elemento comum no jogo).
-        createBaseScene(this);
+        const dados = NpcData[this.npcId] || NpcData.dante;
+        createBaseScene(this, { 
+            spriteCliente: dados.spriteCliente, 
+            escalaNPC: dados.escalaNPC 
+        });
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 
     criarUI() {
-        // Caixa de diálogo fixa na parte superior.
-        const { width, height } = this.scale;
+        const { width } = this.scale;
         this.add.image(width * 0.625, 200, 'caixaDialogo').setScale(1.25);
+
+        this.barraProgresso = createUserProgressBar(this, {
+            x: 28,
+            y: 38,
+            width: 46,
+            height: 306,
+            depth: 7
+        });
     }
 
     iniciarDialogo() {
-        // Configura o diálogo e, ao terminar, faz fade-out e avança para a próxima cena.
+        const resultado = GameState.getUltimoResultado();
+        const mensagens = resultado?.feedback?.length ? resultado.feedback : [
+            'Olha voce nao fez uma boa escolha.',
+            'Na proxima vez, tente analisar melhor os dados do cliente para tomar a melhor decisao possivel.',
+            'Amanha e seu primeiro dia de trabalho, entao aproveite para descansar e se preparar.'
+        ];
+
         this.blipEmo = new DialogueBox(this, 500, 150, 600, {
             velocidade: 40,
             som: 'blipEmo'
         });
 
-        this.blipEmo.iniciar([
-            "Muito bem! O Dante pode até pode querer investir na banda dele, mas se ele fizer isso vai ficar basicamente sem dinheiro.",
-            "Ele provavelmente não vai conseguir pagar as contas dele, e isso pode acabar prejudicando ele no futuro.",
-            "Amanha vai ser seu primeiro dia de trabalho e eu quero ver você arrasando igual teria feito com o dante, então aproveite para descansar e se preparar."
-        ], () => {
-            // Quando terminar o diálogo, transiciona para o placeholder "EmDesenvolvimento".
+        this.blipEmo.iniciar(mensagens, () => {
             this.cameras.main.fadeOut(500, 0, 0, 0);
-
             this.cameras.main.once('camerafadeoutcomplete', () => {
-                this.scene.start('EmDesenvolvimento');
+                if (GameState.temMaisNpc()) {
+                    // Se ainda houver NPCs, vai para o próximo na SimularCli
+                    const proximo = GameState.getProximoNpc();
+                    this.scene.start('SimularCli', { npc: proximo });
+                } else {
+                    // Só vai para a tela de resumo quando a fila acabar
+                    this.scene.start('TelaFeedback');
+                }
             });
         });
     }

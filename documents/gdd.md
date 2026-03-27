@@ -807,7 +807,116 @@ Apertar espaço para avançar diálogos: Com isso, o jogador pode ler os diálog
 
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
-*Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.*
+<!--*Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.* -->
+
+# 3.8. Implementação Matemática de Animação/Movimento
+
+No minigame **Spend Like a Master**, o jogador utiliza um estilingue para lançar produtos em direção a um carrinho de compras. A animação desse lançamento é calculada inteiramente por cinemática bidimensional, sem o uso de motores de física da biblioteca Phaser. A função responsável por essa animação é a `iniciarAnimacaoCinematica`, implementada no arquivo `MinigameCarrinho.js`.
+
+<!-- 🖼️ IMAGEM SUGERIDA: print da tela do minigame mostrando o estilingue e o carrinho -->
+![Tela do Minigame-Carrinho](./assets/imagenssecao3/imagensseção3.8/minigameInterface.png)
+*Figura 1 — Tela do minigame: estilingue à esquerda e carrinho à direita.*
+
+---
+
+## 3.8.1. Visão Geral da Função
+
+A função recebe quatro parâmetros de entrada e configura o estado interno da animação, que é avançado quadro a quadro pelo método `atualizarAnimacaoCinematica`, chamado dentro do loop principal `update()`.
+
+| Parâmetro | Notação | Descrição |
+|-----------|---------|-----------|
+| `xi, yi` | $x_i,\ y_i$ | Posição inicial do elemento gráfico (em pixels) |
+| `xf, yf` | $x_f,\ y_f$ | Posição final do elemento gráfico (em pixels) |
+| `duracao` | $T$ | Duração total da animação (em segundos) |
+| `elemento` | — | Referência ao sprite Phaser a ser animado |
+
+---
+
+## 3.8.2. Modelagem Matemática
+
+O movimento do produto é decomposto em dois eixos independentes, cada um governado por um regime cinemático diferente:
+
+- **Eixo X →** Movimento Uniforme (MU): velocidade constante, sem aceleração.
+- **Eixo Y →** Movimento Uniformemente Variado (MUV): velocidade inicial nula, aceleração constante.
+
+### Eixo X — Movimento Uniforme (MU)
+
+Como a velocidade é constante no eixo horizontal, ela é obtida dividindo o deslocamento total pelo tempo total $T$:
+
+$$v_x = \frac{x_f - x_i}{T}$$
+
+A posição em função do tempo é dada por:
+
+$$X(t) = x_i + v_x \cdot t$$
+
+<!-- 🖼️ IMAGEM SUGERIDA: diagrama ou print mostrando a trajetória horizontal do produto -->
+![Trajetória horizontal do produto]  documents/assets/imagenssecao3/imagensseção3.8/minigameInterface.png)
+*Figura 2 — Deslocamento horizontal uniforme do produto durante o lançamento.*
+
+### Eixo Y — Movimento Uniformemente Variado (MUV)
+
+O produto parte com velocidade vertical nula $(v_{y0} = 0)$. A aceleração é calculada para que o elemento parta do repouso e alcance a posição final exatamente no instante $T$. Partindo da equação horária geral do MUV:
+
+$$y_f = y_i + v_{y0} \cdot T + \frac{1}{2} a_y T^2$$
+
+Como $v_{y0} = 0$, isolando $a_y$:
+
+$$a_y = \frac{2(y_f - y_i)}{T^2}$$
+
+A velocidade e posição vertical em função do tempo são:
+
+$$v_y(t) = a_y \cdot t$$
+
+$$Y(t) = y_i + \frac{1}{2} a_y t^2$$
+
+---
+
+## 3.8.3. Implementação em Código
+
+As funções abaixo implementam a modelagem acima usando apenas operações aritméticas elementares, sem uso de funções de física da biblioteca Phaser.
+
+**Localização:** arquivo `MinigameCarrinho.js` — função `iniciarAnimacaoCinematica` (linha ~100) e `atualizarAnimacaoCinematica` (linha ~123).
+
+```js
+// Eixo X: MU
+const vx = (xf - xi) / T;
+
+// Eixo Y: MUV com vy0 = 0
+// De: yf = yi + vy0·T + ½·ay·T²  e  vy0 = 0  →  ay = 2·(yf−yi) / T²
+const ay = 2 * (yf - yi) / (T * T);
+
+// Atualização frame a frame (chamada em update):
+const x  = xi + vx * t;               // X(t) = xi + vx·t
+const vy = ay * t;                     // vy(t) = ay·t
+const y  = yi + 0.5 * ay * (t * t);   // Y(t) = yi + ½·ay·t²
+```
+
+---
+
+## 3.8.4. Logs de Verificação
+
+A cada frame, enquanto a animação está ativa, o código imprime no console os valores cinemáticos de cada eixo, permitindo verificar e validar o modelo matemático em tempo real:
+
+```js
+// MU — imprime velocidade (constante) e posição a cada frame
+console.log(`[MU  X] t=${t.toFixed(3)}s | vx=${vx.toFixed(2)} px/s | x=${x.toFixed(2)} px`);
+
+// MUV — imprime aceleração, velocidade e posição a cada frame
+console.log(`[MUV Y] t=${t.toFixed(3)}s | ay=${ay.toFixed(2)} px/s² | vy=${vy.toFixed(2)} px/s | y=${y.toFixed(2)} px`);
+```
+
+No eixo X (MU), o valor de `vx` permanece constante em todos os frames, enquanto `x` cresce linearmente. No eixo Y (MUV), `vy` começa em 0 e cresce proporcionalmente a `t`, e `y` segue uma curva quadrática — confirmando o comportamento esperado do MUV com velocidade inicial nula.
+
+<!-- 🖼️ IMAGEM SUGERIDA: print do console do navegador mostrando os logs [MU X] e [MUV Y] -->
+![Logs do console durante o lançamento](./assets/imagenssecao3/imagensseção3.8/console.log.png)
+
+*Figura 3 — Saída do console durante um lançamento, exibindo os valores de posição e velocidade a cada frame.*
+
+---
+
+## 3.8.5. Fonte
+
+HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecânica*. 10. ed. Rio de Janeiro: LTC, 2016. Capítulos 2 (Cinemática em uma dimensão) e 4 (Movimento em duas e três dimensões).
 
 ## 3.9. Referências e Processo de Criação dos Elementos Visuais (adicionado na sprint 3)
 
@@ -1185,6 +1294,7 @@ Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima c
 
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
+
 
 ## Os dias/fases do jogo
 

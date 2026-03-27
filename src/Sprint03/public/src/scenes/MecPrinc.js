@@ -4,7 +4,8 @@
 import DialogueBox from '../objects/DialogueBox.js';
 
 // importa função auxiliar que cria o cenário base da cena
-import { createBaseScene } from '../utils/sceneHelpers.js';
+import { createBaseScene, createUserProgressBar } from '../utils/sceneHelpers.js';
+
 
 export default class MecPrinc extends Phaser.Scene {
 
@@ -17,6 +18,7 @@ export default class MecPrinc extends Phaser.Scene {
         // carrega assets usados apenas nesta cena
         // (outros assets são carregados em Boot.js)
         this.load.image('quadroDados', 'assets/images/ui/quadroDados.png');
+        this.load.image('npcEmo', 'assets/images/personagens/npcEmo.png');
     }
 
     create() {
@@ -29,7 +31,7 @@ export default class MecPrinc extends Phaser.Scene {
 
     criarCenario() {
         // cria o cenário padrão usando função utilitária
-        createBaseScene(this);
+        createBaseScene(this, { spriteCliente: 'npcEmo', escalaNPC: 4.0 });
 
         // adiciona a imagem da maquininha na tela
         // posição (x, y) e escala reduzida
@@ -47,6 +49,14 @@ export default class MecPrinc extends Phaser.Scene {
 
         // adiciona a caixa visual onde o diálogo aparece
         this.add.image(width * 0.625, 200, 'caixaDialogo').setScale(1.25);
+
+        this.barraProgresso = createUserProgressBar(this, {
+            x: 28,
+            y: 38,
+            width: 46,
+            height: 306,
+            depth: 7
+        });
     }
 
     iniciarDialogo() {
@@ -66,10 +76,4 @@ export default class MecPrinc extends Phaser.Scene {
             this.scene.start('EmoBotoesTutorial');
         });
     }
-
-    update() {
-        // função chamada a cada frame do jogo
-        // atualmente não está sendo usada
-    }
-
 }
