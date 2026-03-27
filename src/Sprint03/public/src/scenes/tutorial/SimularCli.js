@@ -29,6 +29,7 @@ export default class SimularCli extends Phaser.Scene {
         // Permite iniciar a cena com uma chave curta, como { npc: 'carlos' }.
         const npcKey = data.npc || data.npcId || 'dante';
 
+        this.npcKey = npcKey;
         // Busca no arquivo externo um NPC correspondente a chave recebida.
         const npcPorChave = NpcData[npcKey];
 
@@ -80,7 +81,8 @@ export default class SimularCli extends Phaser.Scene {
     criarCenario() {
         // Monta os elementos compartilhados do banco usando o sprite do NPC atual.
         createBaseScene(this, {
-            spriteCliente: this.npcDados.spriteCliente
+            spriteCliente: this.npcDados.spriteCliente,
+            escalaNPC: this.npcDados.escalaNPC
         });
 
         // Adiciona a maquininha onde o jogador aproximara o cartao.
@@ -183,13 +185,13 @@ export default class SimularCli extends Phaser.Scene {
         // 3. a cena escolhe o feedback bom ou ruim com base no resultado
         this.buttonNoRed.setInteractive().on('pointerdown', () => {
             const resultado = GameState.registrarEscolha('red');
-            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcDados.spriteCliente });
+            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcKey });
         });
 
         // Mesmo fluxo para o botao verde, mas registrando a opcao "green".
         this.buttonYesGreen.setInteractive().on('pointerdown', () => {
             const resultado = GameState.registrarEscolha('green');
-            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcDados.spriteCliente });
+            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcKey });
         });
     }
 
@@ -234,9 +236,10 @@ export default class SimularCli extends Phaser.Scene {
 
     // Exibe o quadro com os dados e libera o fluxo final apos o zoom.
     mostrarQuadroDados() {
+        const escala = this.npcDados.escalaQuadro || 0.22;
         // Cria o quadro inicialmente invisivel usando a imagem configurada para este NPC.
         this.quadro = this.add.image(800, 650, this.npcDados.imagemDados)
-            .setScale(0.22)
+            .setScale(escala)
             .setDepth(10) // Valor alto para garantir que apareça sobre a mesa
             .setAlpha(0);
 
@@ -244,7 +247,7 @@ export default class SimularCli extends Phaser.Scene {
         this.tweens.add({
             targets: this.quadro,
             alpha: 1,
-            scale: 0.22,
+            scale: escala,
             duration: 400,
             ease: 'Back.Out'
         });

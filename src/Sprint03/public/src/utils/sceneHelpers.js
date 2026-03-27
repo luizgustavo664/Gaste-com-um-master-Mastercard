@@ -14,10 +14,12 @@ export function createBaseScene(scene, options = {}) {
     // Permite personalizar o sprite do cliente por cena/NPC.
     // Se nada for passado, mantem o personagem padrao para compatibilidade.
     const spriteCliente = options.spriteCliente || 'npcEmo';
+    // Se nenhuma escala for passada, usa 1.8 como fallback
+    const escalaNPC = options.escalaNPC || 1.4;
 
     scene.add.image(200, 410, 'cabine').setScale(6.2);
     scene.add.image(width / 2, height / 4.8, 'fundoBanco').setScale(1.3);
-    scene.add.image(width / 6, height / 1.75, spriteCliente).setScale(0.6);
+    scene.add.image(width / 6, height / 1.75, spriteCliente).setScale(escalaNPC);
     scene.add.image(width / 2, height / 1.40, 'desk').setScale(2.25);
 }
 

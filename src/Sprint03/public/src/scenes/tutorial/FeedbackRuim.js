@@ -1,6 +1,7 @@
 import DialogueBox from '../../objects/DialogueBox.js';
 import { createBaseScene } from '../../utils/sceneHelpers.js';
 import GameState from '../../utils/GameState.js';
+import NpcData from '../../utils/NpcData.js';
 
 // Cena de feedback apos a simulacao.
 // Mostra um dialogo e, no fim, encaminha para a tela de resumo do tutorial.
@@ -11,7 +12,7 @@ export default class FeedbackRuim extends Phaser.Scene {
 
     init(data) {
         // Recebe o ID do NPC enviado pela SimularCli
-        this.npcId = data.npc || 'npcEmo';
+        this.npcId = data.npc || 'dante';
     }
 
     preload() {
@@ -30,7 +31,11 @@ export default class FeedbackRuim extends Phaser.Scene {
     }
 
     criarCenario() {
-        createBaseScene(this, { spriteCliente: this.npcId });
+        const dados = NpcData[this.npcId] || NpcData.dante;
+        createBaseScene(this, { 
+            spriteCliente: dados.spriteCliente, 
+            escalaNPC: dados.escalaNPC 
+        });
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 

@@ -1,6 +1,7 @@
 import DialogueBox from '../../objects/DialogueBox.js';
 import { createBaseScene } from '../../utils/sceneHelpers.js';
 import GameState from '../../utils/GameState.js';
+import NpcData from '../../utils/NpcData.js';
 
 // Cena de feedback apÃ³s a simulaÃ§Ã£o.
 // Mostra um diÃ¡logo e, no fim, faz fade-out para a cena "EmDesenvolvimento".
@@ -11,7 +12,7 @@ export default class FeedbackBom extends Phaser.Scene {
 
     init(data) {
         // Recebe o ID do NPC enviado pela SimularCli
-        this.npcId = data.npc || 'npcEmo';
+        this.npcId = data.npc || 'dante';
     }
 
     preload() {
@@ -33,7 +34,11 @@ export default class FeedbackBom extends Phaser.Scene {
 
     criarCenario() {
         // Cria o cenÃ¡rio base e posiciona a maquininha (elemento comum no jogo).
-        createBaseScene(this, { spriteCliente: this.npcId });
+        const dados = NpcData[this.npcId] || NpcData.dante;
+        createBaseScene(this, { 
+            spriteCliente: dados.spriteCliente, 
+            escalaNPC: dados.escalaNPC 
+        });
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 

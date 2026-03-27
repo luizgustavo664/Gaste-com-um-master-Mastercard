@@ -7,6 +7,10 @@ const NpcData = {
         // Chave da imagem usada para representar o cliente na cena.
         spriteCliente: 'npcEmo',
 
+        // Escalas específicas para a Kátia (tutorial)
+        escalaNPC: 4.0,
+        escalaQuadro: 0.35,
+
         // Chave da imagem exibida no quadro de dados do cliente.
         imagemDados: 'quadroDados',
 
@@ -45,6 +49,10 @@ const NpcData = {
     carlos: {
         // Enquanto nao houver arte propria, este NPC reutiliza o sprite padrao.
         spriteCliente: 'carlos',
+
+        // Escalas para NPCs padrão
+        escalaNPC: 0.6,
+        escalaQuadro: 0.20,
 
         // Enquanto nao houver documento proprio, este NPC reutiliza o quadro padrao.
         imagemDados: 'quadroDadosCarlos',
@@ -86,6 +94,8 @@ const NpcData = {
 
     marcos: {
         spriteCliente: 'marcos',
+        escalaNPC: 0.6,
+        escalaQuadro: 0.20,
         imagemDados: 'quadroDadosMarcos',
         intro: [
           "pressione espaço para iniciar a conversa"
@@ -117,6 +127,8 @@ const NpcData = {
 
     jessica: {
         spriteCliente: 'jessica',        
+        escalaNPC: 0.6,
+        escalaQuadro: 0.20,
         imagemDados: 'quadroDadosJessica',
         intro: [
           "pressione espaço para iniciar a conversa"
@@ -150,6 +162,8 @@ const NpcData = {
 
     roberto: {
         spriteCliente: 'roberto',        
+        escalaNPC: 0.6,
+        escalaQuadro: 0.20,
         imagemDados: 'quadroDadosRoberto',
         intro: [
           "pressione espaço para iniciar a conversa"
@@ -181,6 +195,8 @@ const NpcData = {
 
     alex: {
         spriteCliente: 'alex',        
+        escalaNPC: 0.6,
+        escalaQuadro: 0.20,
         imagemDados: 'quadroDadosAlex',
         intro: [
           "pressione espaço para iniciar a conversa"
@@ -213,6 +229,8 @@ const NpcData = {
 
     julia: {
         spriteCliente: 'julia',        
+        escalaNPC: 0.6,
+        escalaQuadro: 0.20,
         imagemDados: 'quadroDadosJulia',
         intro: [
           "pressione espaço para iniciar a conversa"

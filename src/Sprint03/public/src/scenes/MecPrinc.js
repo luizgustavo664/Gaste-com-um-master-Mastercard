@@ -31,7 +31,7 @@ export default class MecPrinc extends Phaser.Scene {
 
     criarCenario() {
         // cria o cenário padrão usando função utilitária
-        createBaseScene(this);
+        createBaseScene(this, { spriteCliente: 'npcEmo', escalaNPC: 4.0 });
 
         // adiciona a imagem da maquininha na tela
         // posição (x, y) e escala reduzida

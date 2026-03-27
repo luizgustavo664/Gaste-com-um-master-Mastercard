@@ -33,7 +33,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     criarCenario() {
-        createBaseScene(this);
+        createBaseScene(this, { spriteCliente: 'npcEmo', escalaNPC: 4.0 });
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 
