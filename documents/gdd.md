@@ -1153,7 +1153,7 @@ O arquivo Teladicas.js tem como função adicionar um botão de dicas na tela in
 
 <img src="./assets/imagenssecao4/codigo-botoes-dica.png">
 Cria os botões de cada dica e liga eles a sua imagem correspondente
-<img src=".assets/imagenssecao4/codigo-hoover.png">
+<img src="./assets/imagenssecao4/codigo-hoover.png">
 Cria o botão de uma dica especifica e edita o hoover do botão
 
 
