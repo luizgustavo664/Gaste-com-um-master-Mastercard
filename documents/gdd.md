@@ -969,7 +969,12 @@ O Dia 1 tem como objetivo introduzir o jogador às mecânicas básicas de decis�
 
 As fases seguem a lógica de atendimento em fila (FIFO), onde cada cliente apresenta uma situação financeira que deve ser analisada pelo jogador antes da tomada de decisão.
 
+Os dias foram desenvolvidos no mesmo estilo do tutorial abordando as mesmas mecânicas apresentadas.
+
 #### Fase 1 – Marcos
+
+<Img src="./assets/imagenssecao4/npcs/personagemCego.png" width="20%">
+
 
 Marcos deseja comprar um fogão no valor de R$ 500, possuindo saldo suficiente para pagamento à vista, mas considera parcelar.
 
@@ -978,6 +983,8 @@ O jogador deve identificar que o parcelamento é desnecessário e gera compromis
 Essa fase ensina a diferença entre débito e crédito e o impacto dos juros.
 
 #### Fase 2 – Jéssica
+
+<Img src="./assets/imagenssecao4/npcs/personagemMulher2.png" width="20%">
 
 Jéssica precisa comprar material escolar no valor de R$ 300, que corresponde exatamente ao seu saldo disponível.
 
@@ -988,6 +995,8 @@ O jogador deve identificar que o uso do cartão pré-pago ajuda a evitar gastos 
 Essa fase ensina controle de gastos por meio do cartão pré-pago.
 
 #### Fase 3 – Roberto
+
+<Img src="./assets/imagenssecao4/npcs/personagemMexicano.png" width="20%">
 
 Roberto deseja comprar um tênis de R$ 400, mas possui apenas R$ 200 disponíveis.
 
@@ -1003,6 +1012,8 @@ O Dia 2 apresenta maior complexidade nas decisões, introduzindo conceitos como 
 
 #### Fase 1 – Carlos
 
+<Img src="./assets/imagenssecao4/npcs/personagemDeficiente.png" width="20%">
+
 Carlos deseja comprar uma geladeira de R$ 1.200, mas possui apenas R$ 300 disponíveis.
 
 Ele considera parcelar, mesmo não sendo uma necessidade imediata.
@@ -1013,6 +1024,8 @@ Essa fase ensina planejamento financeiro e adiamento de consumo.
 
 #### Fase 2 – Alex
 
+<Img src="./assets/imagenssecao4/npcs/personagemAndrogena.png" width="20%">
+
 Alex deseja comprar um smartwatch de R$ 1.650, possuindo renda suficiente, mas sem reserva de emergência.
 
 O jogador deve avaliar o risco de realizar a compra sem segurança financeira.
@@ -1020,6 +1033,8 @@ O jogador deve avaliar o risco de realizar a compra sem segurança financeira.
 Essa fase ensina sobre comprometimento da renda futura e importância da reserva.
 
 #### Fase 3 – Júlia
+
+<Img src="./assets/imagenssecao4/npcs/personagemMulher.png" width="20%">
 
 Júlia deseja investir R$ 3.500 em um equipamento para seu negócio, com parcelas de R$ 350.
 
