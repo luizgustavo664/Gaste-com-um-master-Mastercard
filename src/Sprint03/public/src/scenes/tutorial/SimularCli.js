@@ -5,7 +5,7 @@ import DialogueBox from '../../objects/DialogueBox.js';
 import Draggable from '../../objects/Draggable.js';
 
 // Importa o helper que monta o cenario base compartilhado.
-import { createBaseScene, createCelular } from '../../utils/sceneHelpers.js';
+import { createBaseScene, createCelular, createUserProgressBar } from '../../utils/sceneHelpers.js';
 
 // Importa o componente que abre o quadro de dados em zoom.
 import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
@@ -74,6 +74,7 @@ export default class SimularCli extends Phaser.Scene {
         this.quadroAberto = false;
         this.quadro = null;
         this.celular = null;
+        this.decisionLocked = false;
     }
 
     // Cria os elementos fixos do cenario.
@@ -96,6 +97,14 @@ export default class SimularCli extends Phaser.Scene {
 
         // Renderiza a caixa grafica por tras do texto.
         this.add.image(width * 0.625, 200, 'caixaDialogo').setScale(1.25);
+
+        this.barraProgresso = createUserProgressBar(this, {
+            x: 28,
+            y: 38,
+            width: 46,
+            height: 306,
+            depth: 7
+        });
 
         // Cria o celular via helper compartilhado.
         createCelular(this, {
@@ -186,12 +195,40 @@ export default class SimularCli extends Phaser.Scene {
         this.buttonNoRed.setInteractive().on('pointerdown', () => {
             const resultado = GameState.registrarEscolha('red');
             this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcKey });
+            this.processarEscolha('red');
         });
 
         // Mesmo fluxo para o botao verde, mas registrando a opcao "green".
         this.buttonYesGreen.setInteractive().on('pointerdown', () => {
-            const resultado = GameState.registrarEscolha('green');
-            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcKey });
+            this.processarEscolha('green');
+        });
+    }
+
+    processarEscolha(opcaoSelecionada) {
+        if (this.decisionLocked) {
+            return;
+        }
+
+        this.decisionLocked = true;
+
+        if (this.buttonNoRed) {
+            this.buttonNoRed.disableInteractive();
+        }
+
+        if (this.buttonYesGreen) {
+            this.buttonYesGreen.disableInteractive();
+        }
+
+        const resultado = GameState.registrarEscolha(opcaoSelecionada);
+        const proximaCena = resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcKey };
+
+        if (!this.barraProgresso) {
+            this.scene.start(proximaCena);
+            return;
+        }
+
+        this.barraProgresso.whenAnimationEnds(() => {
+            this.scene.start(proximaCena);
         });
     }
 

@@ -1,6 +1,7 @@
 const SALARIO_FIXO_INICIAL = 134;
 const GANHO_POR_ACERTO = 6.75;
 const PERDA_POR_ERRO = 3.35;
+const clamp = (valor, min, max) => Math.min(max, Math.max(min, valor));
 
 /**
  * Classe responsavel por guardar e atualizar o estado global do jogo.
@@ -19,6 +20,10 @@ const PERDA_POR_ERRO = 3.35;
  */
 class GameState {
     constructor() {
+        // Lista simples de ouvintes para componentes de HUD e cenas reagirem
+        // a mudancas do estado sem acoplamento direto.
+        this.ouvintes = new Set();
+
         // Assim que o jogo cria a instancia, os dados sao inicializados.
         // Isso garante que o estado comece sempre de forma previsivel.
         this.resetar();
@@ -52,6 +57,9 @@ class GameState {
         // Quantidade de erros apenas no dia atual.
         this.errosDia = 0;
 
+        // Valor da barra diaria: 0, 1, 2 ou 3 estagios preenchidos.
+        this.progressoBarraDia = 0;
+
         // Dia atual do jogo. O jogo comeca no dia 1.
         this.dia = 1;
 
@@ -65,6 +73,11 @@ class GameState {
         // Guarda o resultado mais recente que o jogador produziu.
         // Esse objeto costuma ser usado pelas telas de feedback e resumo.
         this.ultimoResultado = null;
+
+        this.emitirMudanca('estadoResetado', {
+            resumo: this.getResumo(),
+            barraProgresso: this.getBarraProgressoDia()
+        });
     }
 
     /**
@@ -204,6 +217,8 @@ class GameState {
             this.registrarErro(decisao.penalidade);
         }
 
+        const barraProgresso = this.aplicarResultadoNaBarra(acertou);
+
         // Salva os detalhes da ultima escolha feita pelo jogador.
         // Esse objeto e importante para cenas de feedback e tela de resumo.
         this.ultimoResultado = {
@@ -212,7 +227,8 @@ class GameState {
             opcaoSelecionada,
             opcaoCorreta: decisao.opcaoCorreta,
             acertou,
-            feedback: acertou ? decisao.feedbackAcerto : decisao.feedbackErro
+            feedback: acertou ? decisao.feedbackAcerto : decisao.feedbackErro,
+            barraProgresso
         };
 
         // Retorna o resultado para quem chamou este metodo.
@@ -237,6 +253,12 @@ class GameState {
         this.dia++;
         this.acertosDia = 0;
         this.errosDia = 0;
+        this.atualizarBarraProgresso(0, { motivo: 'novo-dia', animado: false });
+
+        this.emitirMudanca('diaAlterado', {
+            resumo: this.getResumo(),
+            barraProgresso: this.getBarraProgressoDia()
+        });
     }
 
     /**
@@ -270,11 +292,93 @@ class GameState {
             erros: this.erros,
             acertosDia: this.acertosDia,
             errosDia: this.errosDia,
+            barraProgressoDia: this.getBarraProgressoDia(),
             salarioBase: SALARIO_FIXO_INICIAL,
             ganhoPorAcerto: GANHO_POR_ACERTO,
             perdaPorErro: PERDA_POR_ERRO,
             ultimoResultado: this.ultimoResultado
         };
+    }
+
+    /**
+     * Permite que cenas e componentes reajam a mudancas no estado.
+     *
+     * @param {(evento: Object) => void} callback
+     * @returns {() => void} funcao para cancelar a inscricao
+     */
+    inscrever(callback) {
+        if (typeof callback !== 'function') {
+            return () => {};
+        }
+
+        this.ouvintes.add(callback);
+        return () => {
+            this.ouvintes.delete(callback);
+        };
+    }
+
+    /**
+     * Retorna o estado atual da barra diaria em formato amigavel para a HUD.
+     *
+     * @returns {{valor: number, percentual: number, etapa: string}}
+     */
+    getBarraProgressoDia() {
+        const valor = clamp(this.progressoBarraDia, 0, 3);
+        const percentual = [0, 0.33, 0.66, 1][valor] ?? 0;
+        const etapa = ['vazia', 'vermelha', 'amarela', 'verde'][valor] || 'vazia';
+
+        return {
+            valor,
+            percentual,
+            etapa
+        };
+    }
+
+    /**
+     * Ajusta o estagio atual da barra e notifica a interface quando houver mudanca.
+     *
+     * @param {number} novoValor
+     * @param {{motivo?: string, animado?: boolean}} options
+     * @returns {{valor: number, percentual: number, etapa: string}}
+     */
+    atualizarBarraProgresso(novoValor, options = {}) {
+        const valorAjustado = clamp(Math.round(novoValor), 0, 3);
+        const houveMudanca = valorAjustado !== this.progressoBarraDia;
+
+        this.progressoBarraDia = valorAjustado;
+
+        const barraProgresso = this.getBarraProgressoDia();
+
+        if (houveMudanca) {
+            this.emitirMudanca('barraProgressoAtualizada', {
+                barraProgresso,
+                motivo: options.motivo || 'manual',
+                animado: options.animado !== false
+            });
+        }
+
+        return barraProgresso;
+    }
+
+    /**
+     * Sobe a barra em um estagio quando ha acerto e desce quando ha erro.
+     *
+     * @param {boolean} acertou
+     * @returns {{valor: number, percentual: number, etapa: string}}
+     */
+    aplicarResultadoNaBarra(acertou) {
+        const delta = acertou ? 1 : -1;
+        const motivo = acertou ? 'acerto' : 'erro';
+        return this.atualizarBarraProgresso(this.progressoBarraDia + delta, { motivo });
+    }
+
+    emitirMudanca(tipo, payload = {}) {
+        this.ouvintes.forEach((callback) => {
+            callback({
+                tipo,
+                ...payload
+            });
+        });
     }
 }
 
