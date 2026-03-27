@@ -992,7 +992,7 @@ Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima c
 
 ## Os dias/fases do jogo
 
-Nessa sprint foram introduzidas as fases do nosso jogo, onde cada fase traz um novo npc com um novo problema a ser solucionado
+Nessa sprint foram introduzidas as fases do nosso jogo, onde cada fase traz um novo npc com um novo "problema" a ser solucionado.
 
 ### Dia 1
 
