@@ -54,6 +54,7 @@ export default class FimDoDia extends Phaser.Scene {
             scaleBase: 0.3,
             scaleHover: 0.18,
             depth: 2,
+            // O livro da tela de fim do dia abre a cena de dicas.
             onClick: () => this.abrirTelaDicas()
         });
 
@@ -118,6 +119,7 @@ export default class FimDoDia extends Phaser.Scene {
     }
 
     abrirTelaDicas() {
+        // Passa a cena atual para que o botão "voltar" da TelaDicas retorne ao FimDoDia.
         this.scene.start('TelaDicas', { returnSceneKey: 'FimDoDia' });
     }
 

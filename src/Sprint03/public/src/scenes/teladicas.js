@@ -9,6 +9,7 @@ export default class TelaDicas extends Phaser.Scene {
     init(data = {}) {
         this.selectedTipKey = null;
         this.tipButtons = [];
+        // Recebe qual cena abriu a TelaDicas para manter o retorno correto.
         this.returnSceneKey = data.returnSceneKey || 'MenuInicial';
     }
 
@@ -92,6 +93,7 @@ export default class TelaDicas extends Phaser.Scene {
 
         this.buttonBack.on('pointerdown', () => {
             this.restaurarEscala(this.buttonBack);
+            // Quando veio do FimDoDia, volta para lá; senão, usa a cena padrão.
             this.scene.start(this.returnSceneKey);
         });
 
