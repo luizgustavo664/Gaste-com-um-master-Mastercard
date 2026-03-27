@@ -26,15 +26,9 @@ export default class FimDoDia extends Phaser.Scene {
     }
 
     criarObjetosInterativos() {
-        this.criarObjetoHover({
-            x: 145,
-            y: 525,
-            textureBase: 'fimDoDiaArmario',
-            textureHover: 'fimDoDiaArmarioHover',
-            scaleBase: 1,
-            scaleHover: 0.78,
-            depth: 1
-        });
+        this.add.image(145, 525, 'fimDoDiaArmario')
+            .setScale(1)
+            .setDepth(1);
 
         this.criarObjetoHover({
             x: 635,
@@ -53,7 +47,8 @@ export default class FimDoDia extends Phaser.Scene {
             textureHover: 'fimDoDiaLivroHover',
             scaleBase: 0.3,
             scaleHover: 0.18,
-            depth: 2
+            depth: 2,
+            onClick: () => this.abrirTelaDicas()
         });
 
         this.criarObjetoHover({
@@ -114,6 +109,10 @@ export default class FimDoDia extends Phaser.Scene {
         }
 
         return { spriteBase, spriteHover, areaInterativa };
+    }
+
+    abrirTelaDicas() {
+        this.scene.start('TelaDicas', { returnSceneKey: 'FimDoDia' });
     }
 
     abrirZoomCalendario() {

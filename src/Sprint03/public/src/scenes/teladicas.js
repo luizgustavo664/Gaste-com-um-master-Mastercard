@@ -3,11 +3,18 @@ export default class TelaDicas extends Phaser.Scene {
         super({ key: 'TelaDicas' });
         this.selectedTipKey = null;
         this.tipButtons = [];
+        this.returnSceneKey = 'MenuInicial';
+    }
+
+    init(data = {}) {
+        this.selectedTipKey = null;
+        this.tipButtons = [];
+        this.returnSceneKey = data.returnSceneKey || 'MenuInicial';
     }
 
     preload() {
         if (!this.textures.exists('fundo')) {
-            this.load.image('fundo', 'assets/images/ui/telaInicialSemMenu.jpeg');
+            this.load.image('fundo', 'assets/images/ui/Imagem-fundo-menu.png');
         }
 
         const assetsTelaDicas = [
@@ -85,7 +92,7 @@ export default class TelaDicas extends Phaser.Scene {
 
         this.buttonBack.on('pointerdown', () => {
             this.restaurarEscala(this.buttonBack);
-            this.scene.start('MenuInicial');
+            this.scene.start(this.returnSceneKey);
         });
 
         this.selecionarDica('mecCelular');
