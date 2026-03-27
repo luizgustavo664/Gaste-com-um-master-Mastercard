@@ -962,7 +962,7 @@ O arquivo NpcData.js funciona como um banco central de informações dos NPCs us
 Nele, cada personagem é cadastrado como um objeto com seus próprios dados, como o sprite do cliente, a imagem do quadro de informações, as falas de introdução, os diálogos principais e a configuração da decisão do caso, incluindo título, opção correta e mensagens de acerto ou erro. 
 Dessa forma, o arquivo facilita a organização, a manutenção e a expansão do sistema, porque para adicionar um novo NPC basta criar uma nova entrada nesse objeto sem precisar reescrever a lógica da cena.
 
-<Img src="./documents/assets/imagenssecao4/dadosDante.png">
+<Img src="./assets/imagenssecao4/dadosDante.png">
 <Img src="./assets/imagenssecao4/dadosCarlos.png">
 <Img src="./assets/imagenssecao4/dadosMarcos.png">
 <Img src="./assets/imagenssecao4/dadosJessica.png">
