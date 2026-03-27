@@ -1427,7 +1427,17 @@ Tela inicial com o botão "dicas" implementado
 <img src="./assets/imagenssecao4/tela-dicas.png"> <br>
 Tela de dicas
 
+## Arquivo FimDoDia.js:
+O arquivo FimDoDia.js é responsável por criar toda a lógica e código da tela de fim do dia do jogo, com elementos interativos como o livro, que da acesso a tela de dicas e ao voltar, retorna para a tela de fim do dia.
 
+<img src="./assets/imagenssecao4/codigo-livro.png"> <br>
+Conecta a tela de fim do dia com a tela de dicas, permitindo que o objeto livro acesse a cena de dicas
+
+<img src="./assets/imagenssecao4/codigo-voltar.png"> <br>
+Faz com que, ao acessar a tela de dicas a partir do livro, o botão de voltar faça o jogador retornar para a tela de fim do dia. Caso a tela seja acessada pelo botão "dicas" na tela inicial, o botão "voltar" retorna para a tela inicial.
+
+<img src="./assets/imagenssecao4/tela-livro.png"> <br>
+Tela do fim do dia com o objeto livro interativo
 
 
 ## 4.5. Revisão do MVP (sprint 5)
