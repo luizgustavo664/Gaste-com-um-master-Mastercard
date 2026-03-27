@@ -182,7 +182,38 @@ MASTERCARD. Encontre um cartão. Disponível em: https://www.mastercard.com/br/p
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
-*Descreva brevemente a solução desenvolvida para o parceiro de negócios. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera. Observe a seção 2 e verifique que ali é possível trazer mais detalhes, portanto seja objetivo aqui. Atualize esta descrição até a entrega final, conforme desenvolvimento.*
+Descrição da solução
+
+A solução proposta consiste no desenvolvimento de um jogo digital voltado à educação financeira, com foco no uso consciente de instrumentos de pagamento, especialmente o crédito. A proposta está diretamente alinhada ao problema identificado no projeto. A baixa qualidade das decisões financeiras no Brasil e utiliza como base os mesmos dados apresentados anteriormente, provenientes da CNC, Serasa, Banco Central do Brasil e OCDE, que evidenciam que o principal desafio não está no acesso ao crédito, mas na forma como ele é utilizado pelos consumidores.
+A jornada do usuário é estruturada de forma progressiva e orientada ao aprendizado prático. O ponto de entrada ocorre por meio de um módulo inicial que apresenta conceitos básicos sobre crédito e juros, conforme definido no MVP. Nesse estágio, o usuário é introduzido a situações simples do cotidiano financeiro, compreendendo noções fundamentais como custo de crédito, impacto de juros e planejamento de gastos. Em seguida, o usuário passa a interagir com elementos gamificados, como desafios e sistemas de pontuação, que incentivam a tomada de decisão em cenários simulados.
+Durante a interação, o usuário utiliza uma ferramenta simplificada de simulação de juros e planejamento financeiro, também prevista no MVP, para avaliar diferentes alternativas antes de tomar decisões. Essa funcionalidade permite visualizar, de forma concreta, o impacto de escolhas como parcelamento, uso de crédito e organização do orçamento. A experiência é construída de forma a reduzir a abstração dos conceitos financeiros, tornando explícitas as consequências de cada decisão ao longo do tempo.
+O processo de aprendizado ocorre por meio da repetição e do feedback imediato, no qual o sistema apresenta as implicações das escolhas realizadas pelo usuário, reforçando conceitos essenciais de educação financeira. Diferentemente de abordagens puramente teóricas, a solução prioriza a aplicação prática, permitindo que o usuário experimente, cometa erros e compreenda seus efeitos em um ambiente controlado. Como resultado, espera-se que o usuário desenvolva maior capacidade de análise financeira, passando a considerar variáveis como custo total, impacto dos juros e sustentabilidade das decisões no longo prazo.
+Em termos de benefícios, a solução gera valor em múltiplas dimensões. Para o usuário, promove educação financeira aplicada, reduzindo a incidência de erros recorrentes, como o uso inadequado do crédito e a priorização de decisões baseadas apenas no valor das parcelas. Além disso, contribui para o aumento da autonomia e da segurança na gestão financeira pessoal, alinhando comportamento de consumo a uma lógica mais sustentável.
+Para a Mastercard, a solução está diretamente conectada aos objetivos estratégicos definidos no projeto, ao fortalecer o posicionamento da marca como agente de transformação social e inovação no setor financeiro. A experiência gamificada tende a aumentar o engajamento dos usuários com conteúdos relevantes, ao mesmo tempo em que incentiva o uso mais consciente dos meios de pagamento. Adicionalmente, a interação com a plataforma possibilita a geração de dados comportamentais agregados sobre decisões financeiras, que podem apoiar o desenvolvimento de futuras soluções e estratégias da empresa.
+No âmbito da sociedade, a solução contribui para a melhoria do nível de educação financeira da população, fator diretamente associado à redução da inadimplência e ao uso mais eficiente do crédito. Ao promover maior compreensão sobre instrumentos financeiros e seus impactos, o projeto também se alinha aos objetivos de inclusão financeira e redução de desigualdades, conforme destacado no próprio direcionamento estratégico da Mastercard e sua conexão com os Objetivos de Desenvolvimento Sustentável (ODS).
+Dessa forma, a solução apresenta coerência com a proposta de valor do projeto e com o escopo definido no TAPI, ao focar em um MVP viável, baseado em conteúdos essenciais, simulação simplificada e elementos gamificados. Ao estruturar a experiência a partir da jornada do usuário e do aprendizado prático, o projeto se posiciona como uma ferramenta eficaz para melhorar a qualidade das decisões financeiras, evitando abordagens abstratas e garantindo aplicabilidade no contexto real dos consumidores brasileiros.
+
+REFERÊNCIAS:
+ 
+CNC.
+Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC).
+https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor 
+SERASA.
+Indicadores de inadimplência no Brasil.
+https://www.serasa.com.br/imprensa/
+BANCO CENTRAL DO BRASIL.
+Relatório de Economia Bancária.
+https://www.bcb.gov.br/publicacoes/relatorioeconomiabancaria
+BANCO CENTRAL DO BRASIL.
+Estatísticas de crédito e taxas de juros.
+https://www.bcb.gov.br/estatisticas/txjuros
+OCDE (OECD).
+Financial Education and Financial Literacy.
+https://www.oecd.org/financial/education/
+MASTERCARD.
+TAPI – Projeto Jogo Digital para Educação Financeira, 2026.
+(Material fornecido em contexto acadêmico)
+
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
 
