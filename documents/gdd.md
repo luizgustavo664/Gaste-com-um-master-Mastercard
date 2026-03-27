@@ -1151,10 +1151,10 @@ Ele foi estruturado como um Singleton, exportando uma única instância comparti
 ## Arquivo Teladicas.js:
 O arquivo Teladicas.js tem como função adicionar um botão de dicas na tela inicial com uma espécie de tutorial das mecânicas principais do jogo, permitindo que o jogador aprenda sobre elas antes mesmo de iniciar o jogo.
 
-<img src="./assets/imagenssecao4/codigo-botoes-dica.png">
+<img src="./assets/imagenssecao4/codigo-botoes-dica.png"> <br>
 Cria os botões de cada dica e liga eles a sua imagem correspondente
 
-<img src="./assets/imagenssecao4/codigo-hoover.png">
+<img src="./assets/imagenssecao4/codigo-hoover.png"> <br>
 Cria o botão de uma dica especifica e edita o hoover do botão
 
 
