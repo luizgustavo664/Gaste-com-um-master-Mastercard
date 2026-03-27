@@ -1026,6 +1026,7 @@ Júlia deseja investir R$ 3.500 em um equipamento para seu negócio, com parcela
 O jogador deve analisar o impacto das parcelas e o potencial retorno do investimento.
 
 Essa fase ensina avaliação de investimento e impacto financeiro no longo prazo.
+
 ---
 
 ### A evolução da Sprint 4
