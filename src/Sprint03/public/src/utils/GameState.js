@@ -60,8 +60,11 @@ class GameState {
         // Valor da barra diaria: 0, 1, 2 ou 3 estagios preenchidos.
         this.progressoBarraDia = 0;
 
-        // Flag para verificar se o jogador ganhou desconto no minigame.
-        this.minigameCompletado = false;
+        // Controla se as contas do dia já foram deduzidas do saldo.
+        this.contasPagasHoje = false;
+
+        // Armazena a porcentagem de desconto ganha no minigame (0 a 100).
+        this.porcentagemDescontoAlimentacao = 0;
 
         // Dia atual do jogo. O jogo comeca no dia 1.
         this.dia = 1;
@@ -256,7 +259,8 @@ class GameState {
         this.dia++;
         this.acertosDia = 0;
         this.errosDia = 0;
-        this.minigameCompletado = false; // Reseta o desconto para o novo dia.
+        this.contasPagasHoje = false; // Permite pagar contas no novo dia.
+        this.porcentagemDescontoAlimentacao = 0; // Reseta o desconto para o novo dia.
         this.atualizarBarraProgresso(0, { motivo: 'novo-dia', animado: false });
 
         this.emitirMudanca('diaAlterado', {

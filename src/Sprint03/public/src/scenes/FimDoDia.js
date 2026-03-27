@@ -34,7 +34,8 @@ export default class FimDoDia extends Phaser.Scene {
             textureHover: 'fimDoDiaArmarioHover',
             scaleBase: 1,
             scaleHover: 0.78,
-            depth: 1
+            depth: 1,
+            onClick: () => this.iniciarMinigame()
         });
 
         this.criarObjetoHover({
@@ -192,6 +193,13 @@ export default class FimDoDia extends Phaser.Scene {
         zoomComponent.zoomIn();
     }
 
+    iniciarMinigame() {
+        this.cameras.main.fadeOut(350, 0, 0, 0);
+        this.cameras.main.once('camerafadeoutcomplete', () => {
+            this.scene.start('MinigameCarrinho');
+        });
+    }
+
     abrirPlanejamentoFinanceiro() {
         const { width, height } = this.scale;
 
@@ -205,11 +213,15 @@ export default class FimDoDia extends Phaser.Scene {
 
         this.tweens.add({ targets: painel, alpha: 1, duration: 300 });
 
+        // Cálculo dinâmico da alimentação: base 20.00 menos o desconto ganho
+        const valorBaseAlimentacao = 20.00;
+        const valorAlimentacaoFinal = valorBaseAlimentacao * (1 - (GameState.porcentagemDescontoAlimentacao / 100));
+
         // Definição dos gastos baseada no GameState
         const gastos = [
             { label: 'Luz', valor: 2.75, y: height * 0.26 },
             { label: 'Internet', valor: 5.00, y: height * 0.37 },
-            { label: 'Alimentação', valor: GameState.minigameCompletado ? 10.05 : 16.75, y: height * 0.48 },
+            { label: 'Alimentação', valor: valorAlimentacaoFinal, y: height * 0.48 },
             { label: 'IPVA', valor: 40.00, y: height * 0.59 },
             { label: 'Aluguel', valor: 20.00, y: height * 0.70 }
         ];
@@ -239,8 +251,11 @@ export default class FimDoDia extends Phaser.Scene {
                         }).setDepth(2002);
                         this.animarValor(txtTotal, totalGeral, false);
                         
-                        // Deduz o valor do saldo global
-                        GameState.saldo = Math.max(0, GameState.saldo - totalGeral);
+                        // Deduz o valor do saldo global apenas se ainda não foi pago hoje
+                        if (!GameState.contasPagasHoje) {
+                            GameState.saldo = Math.max(0, GameState.saldo - totalGeral);
+                            GameState.contasPagasHoje = true;
+                        }
                     });
                 }
             });

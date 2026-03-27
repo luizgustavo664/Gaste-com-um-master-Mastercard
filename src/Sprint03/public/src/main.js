@@ -38,7 +38,8 @@ gameConfig.scene = [
     FeedbackRuim,
     TelaFeedback,
     WelcomeDiaUm,
-    IntroCarlos
+    IntroCarlos,
+    MinigameCarrinho
 ];
 
 // cria e inicia o jogo

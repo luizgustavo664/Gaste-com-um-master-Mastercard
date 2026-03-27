@@ -2,6 +2,8 @@
 // Objetivo: Acertar o carrinho usando física cinemática manual para ganhar desconto
 // Regras: 4 lançamentos | cada acerto = +5% desconto | carrinho avança 1 frame por acerto
 
+import GameState from '../utils/GameState.js';
+
 export default class MinigameCarrinho extends Phaser.Scene {
 
     constructor() {
@@ -9,14 +11,14 @@ export default class MinigameCarrinho extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('barra','   assets/images/cenarios/TelaMinigame/barra.png');
+        this.load.image('barra','assets/images/cenarios/TelaMinigame/barra.png');
         this.load.image('controle','assets/images/cenarios/TelaMinigame/controle.png');
-        this.load.image('dica',          'assets/images/cenarios/TelaMinigame/dica.png');
-        this.load.image('fundoHud',      'assets/images/cenarios/TelaMinigame/fundoHud.png');
+        this.load.image('dica', 'assets/images/cenarios/TelaMinigame/dica.png');
+        this.load.image('fundoHud', 'assets/images/cenarios/TelaMinigame/fundoHud.png');
         this.load.image('fundoMinigame', 'assets/images/cenarios/TelaMinigame/fundoMinigame.png');
-        this.load.image('objetivo',      'assets/images/cenarios/TelaMinigame/objetivo.png');
-        this.load.image('porcentagemDeDesconto',  'assets/images/cenarios/TelaMinigame/porcentagemDeDesconto.png');
-        this.load.image('lancamento',    'assets/images/cenarios/TelaMinigame/lancamentos.png');
+        this.load.image('objetivo', 'assets/images/cenarios/TelaMinigame/objetivo.png');
+        this.load.image('porcentagemDeDesconto', 'assets/images/cenarios/TelaMinigame/porcentagemDeDesconto.png');
+        this.load.image('lancamento', 'assets/images/cenarios/TelaMinigame/lancamentos.png');
 
 
         // ── ESTILINGUE EM 2 CAMADAS ──────────────────────────────────
@@ -369,7 +371,12 @@ export default class MinigameCarrinho extends Phaser.Scene {
     encerrarMinigame() {
         this.state = 'FINISHED';
 
+        // Cada acerto concede 5% de desconto (máximo 20% com 4 acertos)
         const desconto = this.acertos * 5;
+
+        // Salva a porcentagem real no GameState para uso no FimDoDia
+        GameState.porcentagemDescontoAlimentacao = desconto;
+
         this.textoDesconto.setText(`DESCONTO: ${desconto}%`);
 
         let mensagem, cor;
@@ -387,14 +394,24 @@ export default class MinigameCarrinho extends Phaser.Scene {
             this.textoDesconto.setFill('#ff0000');
         }
 
-        this.add.rectangle(this.scale.width / 2, this.scale.height / 2, 500, 120, 0x000000, 0.85).setDepth(20);
-        this.add.text(this.scale.width / 2, this.scale.height / 2, mensagem, {
+        // Aumentei o retângulo para caber o novo botão
+        this.add.rectangle(this.scale.width / 2, this.scale.height / 2, 500, 180, 0x000000, 0.85).setDepth(20);
+        
+        this.add.text(this.scale.width / 2, this.scale.height / 2 - 30, mensagem, {
             fontSize: '26px', fill: cor, fontFamily: 'Courier', align: 'center'
         }).setOrigin(0.5).setDepth(20);
-        this.add.text(this.scale.width / 2, this.scale.height / 2 + 65, 'Clique para continuar', {
-            fontSize: '16px', fill: '#aaaaaa', fontFamily: 'Courier'
-        }).setOrigin(0.5).setDepth(20);
 
-        this.input.once('pointerdown', () => this.scene.restart());
+        // Adiciona o botão Home para voltar ao quarto (FimDoDia)
+        const btnHome = this.add.image(this.scale.width / 2, this.scale.height / 2 + 50, 'buttonHome')
+            .setScale(1.5) // Escala aumentada conforme solicitado
+            .setInteractive({ cursor: 'pointer' })
+            .setDepth(21);
+
+        btnHome.on('pointerdown', () => {
+            this.cameras.main.fadeOut(500, 0, 0, 0);
+            this.cameras.main.once('camerafadeoutcomplete', () => {
+                this.scene.start('FimDoDia');
+            });
+        });
     }
 }
