@@ -1325,7 +1325,7 @@ Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima c
 
 Nessa sprint foram introduzidas as fases do nosso jogo, onde cada fase traz um novo npc com um novo "problema" a ser solucionado.
 
-### Dia 1
+### Dia 1 <!-- Revisado por Rafael Rivieri -->
 
 O Dia 1 tem como objetivo introduzir o jogador às mecânicas básicas de decisão financeira, com foco em formas de pagamento, controle de gastos e priorização.
 
