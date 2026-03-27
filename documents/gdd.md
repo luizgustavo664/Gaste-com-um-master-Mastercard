@@ -1066,6 +1066,32 @@ Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima c
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
+Arquivo NpcData.js:
+
+O arquivo GameState.js é responsável por controlar o estado global do jogo, ou seja, os dados que precisam ser mantidos mesmo quando o jogador troca de cena, como saldo, acertos, erros, dia atual, decisão em andamento e resultado da última escolha. Ele foi estruturado como um Singleton, exportando uma única instância compartilhada por todo o projeto, o que garante que todas as cenas acessem e atualizem os mesmos dados. Além de reiniciar o progresso, o arquivo também define regras de recompensa e penalidade, registra escolhas do jogador, calcula se a resposta foi correta ou não, salva os feedbacks correspondentes e fornece métodos para avançar de dia e gerar um resumo do progresso da partida.
+
+<Img src="./assets/imagenssecao4/dadosDante.png">
+<Img src="./assets/imagenssecao4/dadosCarlos.png">
+<Img src="./assets/imagenssecao4/dadosMarcos.png">
+<Img src="./assets/imagenssecao4/dadosJessica.png">
+<Img src="./assets/imagenssecao4/dadosRoberto.png">
+<Img src="./assets/imagenssecao4/dadosAlex.png">
+<Img src="./assets/imagenssecao4/dadosJulia.png">
+<Img src="./assets/imagenssecao4/feedbackJulia.png">
+
+Arquivo GameState.js:
+
+O arquivo GameState.js é responsável por controlar o estado global do jogo, ou seja, os dados que precisam ser mantidos mesmo quando o jogador troca de cena, como saldo, acertos, erros, dia atual, decisão em andamento e resultado da última escolha. Ele foi estruturado como um Singleton, exportando uma única instância compartilhada por todo o projeto, o que garante que todas as cenas acessem e atualizem os mesmos dados. Além de reiniciar o progresso, o arquivo também define regras de recompensa e penalidade, registra escolhas do jogador, calcula se a resposta foi correta ou não, salva os feedbacks correspondentes e fornece métodos para avançar de dia e gerar um resumo do progresso da partida.
+
+<Img src="./assets/imagenssecao4/GameState1.png">
+<Img src="./assets/imagenssecao4/GameState2.png">
+<Img src="./assets/imagenssecao4/GameState3.png">
+<Img src="./assets/imagenssecao4/GameState4.png">
+<Img src="./assets/imagenssecao4/fimGameState.png">
+
+
+
+
 
 ## 4.5. Revisão do MVP (sprint 5)
 
