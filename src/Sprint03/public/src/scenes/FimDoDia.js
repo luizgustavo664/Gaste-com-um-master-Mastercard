@@ -26,9 +26,15 @@ export default class FimDoDia extends Phaser.Scene {
     }
 
     criarObjetosInterativos() {
-        this.add.image(145, 525, 'fimDoDiaArmario')
-            .setScale(1)
-            .setDepth(1);
+        this.criarObjetoHover({
+            x: 145,
+            y: 525,
+            textureBase: 'fimDoDiaArmario',
+            textureHover: 'fimDoDiaArmarioHover',
+            scaleBase: 1,
+            scaleHover: 0.78,
+            depth: 1
+        });
 
         this.criarObjetoHover({
             x: 635,
