@@ -1106,10 +1106,6 @@ Ele foi estruturado como um Singleton, exportando uma única instância comparti
 <Img src="./assets/imagenssecao4/gameState4.png">
 <Img src="./assets/imagenssecao4/fimGameState.png">
 
-## Dia 1
-
-No dia 1 o jogador
-
 ## 4.5. Revisão do MVP (sprint 5)
 
 
