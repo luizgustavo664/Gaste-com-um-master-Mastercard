@@ -366,7 +366,7 @@ W3C. Web Content Accessibility Guidelines (WCAG) 2.1. World Wide Web Consortium,
 
 
 
-### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
+### 1.1.7. Objetivos, Metas e Indicadores (sprint 4) <!-- revisado por Luca-->
 
 Objetivos 
 
