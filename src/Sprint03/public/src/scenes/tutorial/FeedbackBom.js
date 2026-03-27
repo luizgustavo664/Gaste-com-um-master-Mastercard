@@ -1,5 +1,5 @@
 import DialogueBox from '../../objects/DialogueBox.js';
-import { createBaseScene } from '../../utils/sceneHelpers.js';
+import { createBaseScene, createUserProgressBar } from '../../utils/sceneHelpers.js';
 import GameState from '../../utils/GameState.js';
 
 // Cena de feedback apÃ³s a simulaÃ§Ã£o.
@@ -37,6 +37,14 @@ export default class FeedbackBom extends Phaser.Scene {
         // Caixa de diÃ¡logo fixa na parte superior.
         const { width, height } = this.scale;
         this.add.image(width * 0.625, 200, 'caixaDialogo').setScale(1.25);
+
+        this.barraProgresso = createUserProgressBar(this, {
+            x: 28,
+            y: 38,
+            width: 46,
+            height: 306,
+            depth: 7
+        });
     }
 
     iniciarDialogo() {

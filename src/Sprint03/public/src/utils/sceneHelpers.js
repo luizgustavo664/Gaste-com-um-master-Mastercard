@@ -1,4 +1,5 @@
 import Celular from '../objects/celular.js';
+import UserProgressBar from '../objects/UserProgressBar.js';
 
 // Funcoes auxiliares para reutilizacao entre cenas.
 
@@ -31,6 +32,18 @@ export function createCelular(scene, callbacks = {}) {
     const celular = new Celular(scene, width * 0.39, height - 250, callbacks);
     scene.celular = celular;
     return celular;
+}
+
+/**
+ * Cria a barra de progresso vertical reutilizavel do jogador.
+ * @param {Phaser.Scene} scene
+ * @param {Object} options configuracoes de posicao e tamanho
+ * @returns {UserProgressBar}
+ */
+export function createUserProgressBar(scene, options = {}) {
+    const barra = new UserProgressBar(scene, options);
+    scene.userProgressBar = barra;
+    return barra;
 }
 
 // Outras funcoes utilitarias poderao ser adicionadas aqui no futuro.

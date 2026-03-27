@@ -4,7 +4,7 @@
 import DialogueBox from '../objects/DialogueBox.js';
 
 // importa função auxiliar que cria o cenário base da cena
-import { createBaseScene } from '../utils/sceneHelpers.js';
+import { createBaseScene, createUserProgressBar } from '../utils/sceneHelpers.js';
 
 
 export default class MecPrinc extends Phaser.Scene {
@@ -50,6 +50,14 @@ export default class MecPrinc extends Phaser.Scene {
 
         // adiciona a caixa visual onde o diálogo aparece
         this.add.image(width * 0.625, 200, 'caixaDialogo').setScale(1.25);
+
+        this.barraProgresso = createUserProgressBar(this, {
+            x: 28,
+            y: 38,
+            width: 46,
+            height: 306,
+            depth: 7
+        });
     }
 
     iniciarDialogo() {
