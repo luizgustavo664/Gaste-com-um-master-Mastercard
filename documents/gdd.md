@@ -461,7 +461,7 @@ Esses sistemas podem ser considerados para versões futuras caso haja expansão 
 | Clique de botão   | Som curto estilo teclado                     | Feedback ao interagir com menus       | Creatorassets. Click sound effect. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em 25 mar. 2026
 | Bip maquininha    | Som de bip                                   | Dar feedback ao aproximar o cartão da máquina | Soundbag619. Shop scanner beep sound effect. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em 27 mar. 2026
 | Diálogo do NPC    | Som de beep de voz                           | Indicar que o NPC está falando com o jogador  | Pixel Pug Games. Toriel Dialogue sound effect. Disponível em: https://www.youtube.com/watch?v=sZ7fOC8QaAw. Acesso em 27 mar. 2026
-| Trilha sonora     | Música ambiente na cutsecene do jogo         | Criar ambientação e imersão na cutscene | 
+| Trilha sonora     | Música ambiente na cutsecene do jogo         | Criar ambientação e imersão na cutscene | Pixabay. Disponível em: https://pixabay.com/pt/sound-effects/. Acesso em 27 mar. 2026
 | Papel             | Som de papel                                 | Criar imersão ao abrir o zoom nos dados do cliente | Creatorassets. Paper sound effect. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em 25 mar. 2026
 | Cartão            | Som do cartão aparecendo na mesa             | Indicar que o cartão está disponível para ser arrastado até a máquina | Boom sounds. Stamp sound effect. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em 25 mar. 2026
 
@@ -1147,6 +1147,16 @@ Ele foi estruturado como um Singleton, exportando uma única instância comparti
 <Img src="./assets/imagenssecao4/gameState3.png">
 <Img src="./assets/imagenssecao4/gameState4.png">
 <Img src="./assets/imagenssecao4/fimGameState.png">
+
+## Arquivo Teladicas.js:
+O arquivo Teladicas.js tem como função adicionar um botão de dicas na tela inicial com uma espécie de tutorial das mecânicas principais do jogo, permitindo que o jogador aprenda sobre elas antes mesmo de iniciar o jogo.
+
+<img src="./assets/imagenssecao4/codigo-botoes-dica.png">
+Cria os botões de cada dica e liga eles a sua imagem correspondente
+<img src=".assets/imagenssecao4/codigo-hoover.png">
+Cria o botão de uma dica especifica e edita o hoover do botão
+
+
 
 ## 4.5. Revisão do MVP (sprint 5)
 
