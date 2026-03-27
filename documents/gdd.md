@@ -367,6 +367,38 @@ W3C. Web Content Accessibility Guidelines (WCAG) 2.1. World Wide Web Consortium,
 
 ### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
 
+Objetivos 
+
+Desenvolver a capacidade do jogador de interpretar corretamente os dados financeiros apresentados nos cards (renda, gastos, saldo e limites) para apoiar a tomada de decisão.
+Ensinar o uso consciente de instrumentos financeiros (crédito, parcelamento e cartão pré-pago) por meio de situações simuladas com NPCs baseados no cotidiano.
+Estimular o planejamento financeiro, incentivando o jogador a avaliar prioridades, evitar decisões impulsivas e considerar o impacto futuro das escolhas.
+Promover o aprendizado por meio de feedbacks educativos imediatos, explicando as consequências de cada decisão tomada.
+Manter o engajamento do jogador ao longo dos dias de atendimento, utilizando mecânicas interativas e variedade de cenários e perfis de clientes.
+
+Metas SMART
+
+As metas foram definidas com base no conceito de metas SMART (RD STATION, 2026).
+Garantir que pelo menos 70% dos jogadores completem os 2 dias de atendimento do jogo.
+Alcançar uma taxa mínima de 75% de decisões corretas ao final da experiência.
+Aumentar em pelo menos 30% o desempenho do jogador entre o início e o final do jogo.
+Garantir que 80% dos jogadores compreendam corretamente o feedback educativo após cada decisão (medido por testes ou validação).
+Garantir que pelo menos 70% dos jogadores tomem decisões consistentes com o perfil financeiro apresentado nos cenários.
+
+Indicadores (KPIs)
+
+Os indicadores de desempenho (KPIs) foram definidos com base no conceito de métricas aplicado à avaliação de resultados em produtos digitais, conforme apresentado por TOTVS (2026).
+Taxa de conclusão da experiência (%) (DIPLOMA GARANTIDO BRASIL, 2026):  Mede a porcentagem de jogadores que completam os 2 dias de atendimento. - Relacionado à Meta 1
+Taxa de acerto nas decisões (%) (INVESTING, 2026):  Mede a proporção de decisões corretas ao longo do jogo. - Relacionado à Meta 2
+Evolução do desempenho do jogador (%): Compara o desempenho inicial e final do jogador. - Relacionado à Meta 3
+Taxa de compreensão do feedback (%):  Mede se o jogador entendeu o motivo do acerto ou erro após cada decisão. - Relacionado à Meta 4
+Taxa de coerência das decisões (%): Mede se as decisões tomadas estão alinhadas com os dados financeiros apresentados. - Relacionado à Meta 5
+
+REFERÊNCIAS 
+
+RD STATION. Metas SMART: o que são, como definir e exemplos práticos. Disponível em: https://www.rdstation.com/blog/vendas/metas-smart/. Acesso em: 23 mar. 2026.
+DIPLOMA GARANTIDO BRASIL. Taxa de conclusão: importância e cálculo. Disponível em: https://diplomagarantidobrasil.com/glossario/taxa-de-conclusao-importancia-e-calculo/. Acesso em: 23 mar. 2026.
+INVESTING. Day trade: taxa de acerto é importante, mas só isso não basta. Disponível em: https://br.investing.com/analysis/day-trade-taxa-de-acerto-e-importante-mas-so-isso-nao-basta-200455907. Acesso em: 27 mar. 2026.
+TOTVS. O que é KPI: entenda o conceito e como aplicar. Disponível em: https://www.totvs.com/blog/negocios/o-que-e-kpi/. Acesso em: 27 mar. 2026.
 
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2) <!-- Revisado por luca -->
