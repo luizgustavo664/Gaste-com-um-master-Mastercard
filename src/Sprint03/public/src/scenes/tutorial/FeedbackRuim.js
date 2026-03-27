@@ -9,6 +9,11 @@ export default class FeedbackRuim extends Phaser.Scene {
         super({ key: 'feedbackRuim' });
     }
 
+    init(data) {
+        // Recebe o ID do NPC enviado pela SimularCli
+        this.npcId = data.npc || 'npcEmo';
+    }
+
     preload() {
         // Carrega assets específicos desta cena, se necessário.
         // (Outros assets comuns já estão disponíveis no cache.)
@@ -22,11 +27,10 @@ export default class FeedbackRuim extends Phaser.Scene {
         this.criarCenario();
         this.criarUI();
         this.iniciarDialogo();
-        this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcEmo').setScale(4.0);
     }
 
     criarCenario() {
-        createBaseScene(this);
+        createBaseScene(this, { spriteCliente: this.npcId });
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 
@@ -50,9 +54,15 @@ export default class FeedbackRuim extends Phaser.Scene {
 
         this.blipEmo.iniciar(mensagens, () => {
             this.cameras.main.fadeOut(500, 0, 0, 0);
-
             this.cameras.main.once('camerafadeoutcomplete', () => {
-                this.scene.start('TelaFeedback');
+                if (GameState.temMaisNpc()) {
+                    // Se ainda houver NPCs, vai para o próximo na SimularCli
+                    const proximo = GameState.getProximoNpc();
+                    this.scene.start('SimularCli', { npc: proximo });
+                } else {
+                    // Só vai para a tela de resumo quando a fila acabar
+                    this.scene.start('TelaFeedback');
+                }
             });
         });
     }

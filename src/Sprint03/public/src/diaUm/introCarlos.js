@@ -35,8 +35,6 @@ export default class IntroCarlos extends Phaser.Scene {
         this.criarNPC();      // cria NPCs
         this.criarUI();       // cria elementos de interface
         this.iniciarDialogo();// inicia o diálogo inicial
-        // Adiciona o sprite do Carlos (ajustado para a escala correta do jogo)
-        this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcCarlos').setScale(1);
     }
 
     criarCenario() {

@@ -27,7 +27,6 @@ export default class MecPrinc extends Phaser.Scene {
         this.criarNPC();      // cria NPCs
         this.criarUI();       // cria elementos de interface
         this.iniciarDialogo();// inicia o diálogo inicial
-        this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcEmo').setScale(4.0);
     }
 
     criarCenario() {

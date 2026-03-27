@@ -183,13 +183,13 @@ export default class SimularCli extends Phaser.Scene {
         // 3. a cena escolhe o feedback bom ou ruim com base no resultado
         this.buttonNoRed.setInteractive().on('pointerdown', () => {
             const resultado = GameState.registrarEscolha('red');
-            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim');
+            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcDados.spriteCliente });
         });
 
         // Mesmo fluxo para o botao verde, mas registrando a opcao "green".
         this.buttonYesGreen.setInteractive().on('pointerdown', () => {
             const resultado = GameState.registrarEscolha('green');
-            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim');
+            this.scene.start(resultado?.acertou ? 'feedbackBom' : 'feedbackRuim', { npc: this.npcDados.spriteCliente });
         });
     }
 
@@ -236,14 +236,15 @@ export default class SimularCli extends Phaser.Scene {
     mostrarQuadroDados() {
         // Cria o quadro inicialmente invisivel usando a imagem configurada para este NPC.
         this.quadro = this.add.image(800, 650, this.npcDados.imagemDados)
-            .setScale(0.35)
+            .setScale(0.22)
+            .setDepth(10) // Valor alto para garantir que apareça sobre a mesa
             .setAlpha(0);
 
         // Anima a aparicao do quadro.
         this.tweens.add({
             targets: this.quadro,
             alpha: 1,
-            scale: 0.35,
+            scale: 0.22,
             duration: 400,
             ease: 'Back.Out'
         });

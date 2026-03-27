@@ -115,7 +115,7 @@ const NpcData = {
         }
     },
 
-    jéssica: {
+    jessica: {
         spriteCliente: 'jessica',        
         imagemDados: 'quadroDadosJessica',
         intro: [
@@ -211,7 +211,7 @@ const NpcData = {
         }
     },
 
-    júlia: {
+    julia: {
         spriteCliente: 'julia',        
         imagemDados: 'quadroDadosJulia',
         intro: [

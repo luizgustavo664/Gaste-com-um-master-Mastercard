@@ -29,7 +29,6 @@ export default class Boot extends Phaser.Scene {
 
         //Personagem - ASSETS COMPARTILHADOS
         this.load.image('npcEmo', 'assets/images/personagens/personagemEmo.png');
-        this.load.image('carlos', 'assets/images/personagens/carlos.png');
 
         // Cutscene inicial (imagens):
         // os frames já estão na resolução final do jogo; apenas carregamos as texturas.
@@ -91,20 +90,20 @@ export default class Boot extends Phaser.Scene {
         this.load.audio('musicaFundo', 'assets/audio/musicaDeFundo.mp3');
 
         //npcs
-        this.load.image('carlos', 'assets/images/npc/carlosNpc.png');
-        this.load.image('marcos', 'assets/images/npc/marcosNpc.png');
-        this.load.image('jéssica', 'assets/images/npc/jessicaNpc.png');
-        this.load.image('roberto', 'assets/images/npc/robertoNpc.png');
-        this.load.image('julia', 'assets/images/npc/juliaNpc.png');
-        this.load.image('alex', 'assets/images/npc/alexNpc.png');
+        this.load.image('carlos', 'assets/images/npcs/carlosNpc.png');
+        this.load.image('marcos', 'assets/images/npcs/marcosNpc.png');
+        this.load.image('jessica', 'assets/images/npcs/jessicaNpc.png');
+        this.load.image('roberto', 'assets/images/npcs/robertoNpc.png');
+        this.load.image('julia', 'assets/images/npcs/juliaNpc.png');
+        this.load.image('alex', 'assets/images/npcs/alexNpc.png');
 
-        //quadro dos npcs
-        this.load.image('quadroDadosCarlos', 'assets/images/quadroCarlos.png');
-        this.load.image('quadroDadosMarcos', 'assets/images/quadroMarcos.png');
-        this.load.image('quadroDadosJessica', 'assets/images/quadroJessica.png');
-        this.load.image('quadroDadosRoberto', 'assets/images/quadroRoberto.png');
-        this.load.image('quadroDadosJulia', 'assets/images/quadroJulia.png');
-        this.load.image('quadroDadosAlex', 'assets/images/quadroAlex.png');
+        // Quadro de dados (Fichas) - Garanta que esses arquivos existam nesta pasta
+        this.load.image('quadroDadosCarlos', 'assets/images/npcs/quadroCarlos.png');
+        this.load.image('quadroDadosMarcos', 'assets/images/npcs/quadroMarcos.png');
+        this.load.image('quadroDadosJessica', 'assets/images/npcs/quadroJessica.png');
+        this.load.image('quadroDadosRoberto', 'assets/images/npcs/quadroRoberto.png');
+        this.load.image('quadroDadosJulia', 'assets/images/npcs/quadroJulia.png');
+        this.load.image('quadroDadosAlex', 'assets/images/npcs/quadroAlex.png');
     }
 
     create() {

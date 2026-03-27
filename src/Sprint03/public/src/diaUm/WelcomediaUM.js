@@ -1,3 +1,5 @@
+import GameState from '../utils/GameState.js';
+
 export default class WelcomeDiaUm extends Phaser.Scene {
 
     constructor() {
@@ -13,6 +15,9 @@ export default class WelcomeDiaUm extends Phaser.Scene {
     create() {
         // Inicia com fade-in para neutralizar o fade-out da cena anterior
         this.cameras.main.fadeIn(500, 0, 0, 0);
+
+        // Define os NPCs que serão atendidos hoje em sequência
+        GameState.adicionarFila(['marcos', 'jessica', 'roberto']);
 
         // adiciona o título "Tutorial" no centro da tela
         this.add.text(this.scale.width / 2, this.scale.height / 2 - 20, 'Dia 1', {
@@ -40,7 +45,9 @@ export default class WelcomeDiaUm extends Phaser.Scene {
             // quando o fade terminar, troca para a cena principal
             this.cameras.main.once("camerafadeoutcomplete", () => {
 
-                this.scene.start("IntroCarlos");
+                // Pega o primeiro NPC da fila (Marcos) e inicia a simulação diretamente
+                const primeiroNpc = GameState.getProximoNpc();
+                this.scene.start("SimularCli", { npc: primeiroNpc });
 
             });
 

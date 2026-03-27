@@ -55,6 +55,9 @@ class GameState {
         // Dia atual do jogo. O jogo comeca no dia 1.
         this.dia = 1;
 
+        // Fila de NPCs para o dia atual.
+        this.filaNPCs = [];
+
         // Guarda os dados do caso/decisao que o jogador esta analisando agora.
         // Exemplo: qual opcao e a correta, qual a recompensa e quais mensagens mostrar.
         this.decisaoAtual = null;
@@ -62,6 +65,27 @@ class GameState {
         // Guarda o resultado mais recente que o jogador produziu.
         // Esse objeto costuma ser usado pelas telas de feedback e resumo.
         this.ultimoResultado = null;
+    }
+
+    /**
+     * Define a lista de NPCs que serao atendidos em sequencia.
+     */
+    adicionarFila(lista) {
+        this.filaNPCs = lista;
+    }
+
+    /**
+     * Retorna o proximo NPC da fila e o remove da lista.
+     */
+    getProximoNpc() {
+        return this.filaNPCs.shift();
+    }
+
+    /**
+     * Verifica se ainda existem NPCs para atender no dia.
+     */
+    temMaisNpc() {
+        return this.filaNPCs.length > 0;
     }
 
     /**

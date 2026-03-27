@@ -29,7 +29,6 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         this.criarNPC();
         this.criarUI();
         this.iniciarDialogo();
-        this.add.image(this.scale.width / 6, this.scale.height / 1.75, 'npcEmo').setScale(4.0);
 
     }
 
