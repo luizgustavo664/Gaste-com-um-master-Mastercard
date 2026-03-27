@@ -83,6 +83,7 @@ export default class Boot extends Phaser.Scene {
         this.load.image('fimDoDiaCalendario', 'assets/images/tela-fim-do-dia/calendarioSemHover.png');
         this.load.image('fimDoDiaCalendarioHover', 'assets/images/tela-fim-do-dia/calendarioComHover.png');
         this.load.image('fimDoDiaCalendarioZoom', 'assets/images/tela-fim-do-dia/calendarioZoom.png');
+        this.load.image('planejamentoFundo', 'assets/images/tela-fim-do-dia/planejamentoFinanceiro/planejamentoFinanceiroFundo.png');
         
         //Audio - ASSETS COMPARTILHADOS
         this.load.audio('blipEmo', 'assets/audio/audioEmo.mp3');

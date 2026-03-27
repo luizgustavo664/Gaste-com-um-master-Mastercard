@@ -1,4 +1,5 @@
 import ZoomableImageComponent from '../objects/ZoomOutsideToggle.js';
+import GameState from '../utils/GameState.js';
 
 // Tela de encerramento do dia com objetos interativos no quarto.
 export default class FimDoDia extends Phaser.Scene {
@@ -43,7 +44,8 @@ export default class FimDoDia extends Phaser.Scene {
             textureHover: 'fimDoDiaMonitorHover',
             scaleBase: 1,
             scaleHover: 1,
-            depth: 1
+            depth: 1,
+            onClick: () => this.abrirPlanejamentoFinanceiro()
         });
 
         this.criarObjetoHover({
@@ -188,5 +190,80 @@ export default class FimDoDia extends Phaser.Scene {
         });
 
         zoomComponent.zoomIn();
+    }
+
+    abrirPlanejamentoFinanceiro() {
+        const { width, height } = this.scale;
+
+        // Overlay escuro de fundo
+        const overlay = this.add.rectangle(width / 2, height / 2, width, height, 0x000000, 0.7)
+            .setDepth(2000).setInteractive();
+
+        // Imagem do fundo do painel
+        const painel = this.add.image(width / 2, height / 2, 'planejamentoFundo')
+            .setScale(0.8).setDepth(2001).setAlpha(0);
+
+        this.tweens.add({ targets: painel, alpha: 1, duration: 300 });
+
+        // Definição dos gastos baseada no GameState
+        const gastos = [
+            { label: 'Luz', valor: 2.75, y: height * 0.26 },
+            { label: 'Internet', valor: 5.00, y: height * 0.37 },
+            { label: 'Alimentação', valor: GameState.minigameCompletado ? 10.05 : 16.75, y: height * 0.48 },
+            { label: 'IPVA', valor: 40.00, y: height * 0.59 },
+            { label: 'Aluguel', valor: 20.00, y: height * 0.70 }
+        ];
+
+        let totalGeral = 0;
+        const textObjects = [];
+
+        // Criar as linhas de texto (inicialmente 0 e branco)
+        gastos.forEach((gasto, index) => {
+            const txt = this.add.text(width * 0.65, gasto.y, 'R$ 0,00', {
+                fontFamily: 'Courier New', fontSize: '24px', color: '#ffffff', fontWeight: 'bold'
+            }).setDepth(2002).setAlpha(0);
+
+            textObjects.push(txt);
+
+            // Animação sequencial de entrada para cada linha
+            this.time.delayedCall(500 + (index * 600), () => {
+                txt.setAlpha(1);
+                this.animarValor(txt, gasto.valor);
+                totalGeral += gasto.valor;
+
+                // Se for a última conta, anima o total
+                if (index === gastos.length - 1) {
+                    this.time.delayedCall(800, () => {
+                        const txtTotal = this.add.text(width * 0.78, height * 0.82, 'R$ 0,00', {
+                            fontFamily: 'Courier New', fontSize: '30px', color: '#ffff00', fontWeight: 'bold'
+                        }).setDepth(2002);
+                        this.animarValor(txtTotal, totalGeral, false);
+                        
+                        // Deduz o valor do saldo global
+                        GameState.saldo = Math.max(0, GameState.saldo - totalGeral);
+                    });
+                }
+            });
+        });
+
+        // Fechar ao clicar fora ou no overlay
+        overlay.on('pointerdown', () => {
+            [overlay, painel, ...textObjects].forEach(obj => obj.destroy());
+        });
+    }
+
+    animarValor(textObj, valorFinal, mudarParaVermelho = true) {
+        let obj = { val: 0 };
+        this.tweens.add({
+            targets: obj,
+            val: valorFinal,
+            duration: 500,
+            onUpdate: () => {
+                textObj.setText(`R$ ${obj.val.toFixed(2).replace('.', ',')}`);
+            },
+            onComplete: () => {
+                if (mudarParaVermelho) textObj.setColor('#ff0000');
+            }
+        });
     }
 }
