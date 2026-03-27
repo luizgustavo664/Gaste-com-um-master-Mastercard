@@ -1277,6 +1277,11 @@ Nesta sprint, as fases foram reorganizadas para garantir melhor progressão de d
 
 Além disso, há maior integração com o sistema de risco financeiro, reforçando o aprendizado por meio das consequências das decisões.
 
+##
+
+Também vale ressaltar que cada dado do npc é controlado pelo Npcdata.js.
+Além dessa as outras mecânicas, que compôem os dias, são explicadas e apontadas logo abaixo.
+
 ## Arquivo Npcdata.js:
 O arquivo NpcData.js funciona como um banco central de informações dos NPCs usados nas cenas de atendimento do jogo, evitando que falas, imagens e regras fiquem espalhadas ou “hardcoded” em outras partes do código.
 Nele, cada personagem é cadastrado como um objeto com seus próprios dados, como o sprite do cliente, a imagem do quadro de informações, as falas de introdução, os diálogos principais e a configuração da decisão do caso, incluindo título, opção correta e mensagens de acerto ou erro. 
