@@ -955,7 +955,84 @@ Este trecho controla a interação do botão de pular e prepara a transição fi
 <Img src="./assets/imagenssecao4/cena11.png" width="50%">
 Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima cena do jogo.<br>
 
+
+
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
+
+## Os dias/fases do jogo
+
+Nessa sprint foram introduzidas as fases do nosso jogo, onde cada fase traz um novo npc com um novo problema a ser solucionado
+
+### Dia 1
+
+O Dia 1 tem como objetivo introduzir o jogador às mecânicas básicas de decisão financeira, com foco em formas de pagamento, controle de gastos e priorização.
+
+As fases seguem a lógica de atendimento em fila (FIFO), onde cada cliente apresenta uma situação financeira que deve ser analisada pelo jogador antes da tomada de decisão.
+
+#### Fase 1 – Marcos
+
+Marcos deseja comprar um fogão no valor de R$ 500, possuindo saldo suficiente para pagamento à vista, mas considera parcelar.
+
+O jogador deve identificar que o parcelamento é desnecessário e gera compromisso futuro.
+
+Essa fase ensina a diferença entre débito e crédito e o impacto dos juros.
+
+#### Fase 2 – Jéssica
+
+Jéssica precisa comprar material escolar no valor de R$ 300, que corresponde exatamente ao seu saldo disponível.
+
+Ela considera utilizar um cartão pré-pago para controlar melhor o gasto.
+
+O jogador deve identificar que o uso do cartão pré-pago ajuda a evitar gastos além do limite.
+
+Essa fase ensina controle de gastos por meio do cartão pré-pago.
+
+#### Fase 3 – Roberto
+
+Roberto deseja comprar um tênis de R$ 400, mas possui apenas R$ 200 disponíveis.
+
+O jogador deve analisar que a compra não é necessária no momento.
+
+Essa fase ensina priorização de gastos e consumo consciente.
+
+---
+
+### Dia 2
+
+O Dia 2 apresenta maior complexidade nas decisões, introduzindo conceitos como planejamento financeiro, segurança e análise de investimento.
+
+#### Fase 1 – Carlos
+
+Carlos deseja comprar uma geladeira de R$ 1.200, mas possui apenas R$ 300 disponíveis.
+
+Ele considera parcelar, mesmo não sendo uma necessidade imediata.
+
+O jogador deve identificar que o ideal é adiar a compra e se planejar.
+
+Essa fase ensina planejamento financeiro e adiamento de consumo.
+
+#### Fase 2 – Alex
+
+Alex deseja comprar um smartwatch de R$ 1.650, possuindo renda suficiente, mas sem reserva de emergência.
+
+O jogador deve avaliar o risco de realizar a compra sem segurança financeira.
+
+Essa fase ensina sobre comprometimento da renda futura e importância da reserva.
+
+#### Fase 3 – Júlia
+
+Júlia deseja investir R$ 3.500 em um equipamento para seu negócio, com parcelas de R$ 350.
+
+O jogador deve analisar o impacto das parcelas e o potencial retorno do investimento.
+
+Essa fase ensina avaliação de investimento e impacto financeiro no longo prazo.
+---
+
+### A evolução da Sprint 4
+
+Nesta sprint, as fases foram reorganizadas para garantir melhor progressão de dificuldade e maior alinhamento com os perfis e diálogos dos NPCs.
+
+Além disso, há maior integração com o sistema de risco financeiro, reforçando o aprendizado por meio das consequências das decisões.
 
 ## Arquivo Npcdata.js:
 O arquivo NpcData.js funciona como um banco central de informações dos NPCs usados nas cenas de atendimento do jogo, evitando que falas, imagens e regras fiquem espalhadas ou “hardcoded” em outras partes do código.
@@ -981,6 +1058,10 @@ Ele foi estruturado como um Singleton, exportando uma única instância comparti
 <Img src="./assets/imagenssecao4/gameState3.png">
 <Img src="./assets/imagenssecao4/gameState4.png">
 <Img src="./assets/imagenssecao4/fimGameState.png">
+
+## Dia 1
+
+No dia 1 o jogador
 
 ## 4.5. Revisão do MVP (sprint 5)
 
