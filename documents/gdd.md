@@ -1068,6 +1068,9 @@ Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima c
 
 
 *Descreva e ilustre aqui o desenvolvimento da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e planos futuros.*
+Pfv nao apagar isso daq, mantenha como comentário
+
+
 
 ## 4.5. Revisão do MVP (sprint 5)
 
