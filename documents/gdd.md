@@ -190,15 +190,19 @@ Dessa forma, observa-se um alinhamento consistente entre as dores do cliente e o
 
 Referências
 
-	CONFEDERAÇÃO NACIONAL DO COMÉRCIO (CNC).
-Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC), 2024.
-https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor 
-Serasa – Indicadores de inadimplência
-https://www.serasa.com.br/imprensa/
-Banco Central do Brasil – Relatório de Economia Bancária
-https://www.bcb.gov.br/publicacoes/relatorioeconomiabancaria
-OCDE – Educação Financeira
-https://www.oecd.org/financial/education/
+CONFEDERAÇÃO NACIONAL DO COMÉRCIO (CNC).<br>
+Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC), 2024.<br>
+
+https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor <br>
+Serasa – Indicadores de inadimplência<br>
+
+https://www.serasa.com.br/imprensa/<br>
+Banco Central do Brasil – Relatório de Economia Bancária<br>
+
+https://www.bcb.gov.br/publicacoes/relatorioeconomiabancaria<br>
+OCDE – Educação Financeira<br>
+ 
+https://www.oecd.org/financial/education/<br>
 
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
@@ -211,23 +215,29 @@ A solução consiste em um jogo digital de educação financeira focado no uso c
 REFERÊNCIAS:
  
 CNC.
-Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC).
+Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC).<br>
 https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor 
-SERASA.
-Indicadores de inadimplência no Brasil.
-https://www.serasa.com.br/imprensa/
-BANCO CENTRAL DO BRASIL.
-Relatório de Economia Bancária.
-https://www.bcb.gov.br/publicacoes/relatorioeconomiabancaria
-BANCO CENTRAL DO BRASIL.
-Estatísticas de crédito e taxas de juros.
+SERASA.<br>
+
+Indicadores de inadimplência no Brasil.<br>
+https://www.serasa.com.br/imprensa/<br>
+
+BANCO CENTRAL DO BRASIL.<br>
+Relatório de Economia Bancária.<br>
+
+https://www.bcb.gov.br/publicacoes/relatorioeconomiabancaria<br>
+BANCO CENTRAL DO BRASIL.<br>
+
+Estatísticas de crédito e taxas de juros.<br>
 https://www.bcb.gov.br/estatisticas/txjuros
-OCDE (OECD).
-Financial Education and Financial Literacy.
-https://www.oecd.org/financial/education/
-MASTERCARD.
-TAPI – Projeto Jogo Digital para Educação Financeira, 2026.
-(Material fornecido em contexto acadêmico)
+OCDE (OECD).<br>
+
+Financial Education and Financial Literacy.<br>
+https://www.oecd.org/financial/education/<br>
+
+MASTERCARD.<br>
+TAPI – Projeto Jogo Digital para Educação Financeira, 2026.<br>
+(Material fornecido em contexto acadêmico)<br>
 
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
