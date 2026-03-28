@@ -223,6 +223,9 @@ ORGANISATION FOR ECONOMIC CO-OPERATION AND DEVELOPMENT (OCDE). Educação financ
 . Acesso em: 27 mar. 2026.
 
 
+OSTERWALDER, Alexander et al. Value Proposition Canvas. Strategyzer. Disponível em: https://www.strategyzer.com
+. Acesso em: 27 mar. 2026.
+
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4) <!--Revisado por Luiz-->
 
