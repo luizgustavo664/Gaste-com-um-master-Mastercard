@@ -1485,6 +1485,14 @@ O marcador criado sobre o calendário funciona como um elemento interativo que r
 A função abrirPlanejamentoFinanceiro() é responsável por exibir um painel financeiro interativo ao jogador quando ele clica no monitor. Inicialmente, o sistema cria um fundo escurecido que cobre toda a tela, funcionando como um overlay para destacar o conteúdo principal e bloquear interações com o restante da cena. Em seguida, um painel central é adicionado com uma leve animação de fade-in, proporcionando uma transição suave. Dentro desse painel, o código calcula dinamicamente alguns valores com base no estado atual do jogo, como o custo final de alimentação após a aplicação de descontos. Depois disso, são definidos os principais gastos do jogador, como luz, internet, alimentação, IPVA e aluguel, organizados com posições específicas na tela. Esse conjunto de informações forma a base do sistema de planejamento financeiro, permitindo apresentar ao jogador um resumo visual e estruturado das despesas do dia.
 
 
+## Barra de Progresso:
+
+<img src="./assets/imagenssecao4/MinigamePlanFinan.png"> <br>
+
+No GameState, a barra funciona por estágios e não por valor contínuo livre. Isso quer dizer que ela só pode estar em quatro posições: vazia, 33%, 66% e 100%. Quando o jogador acerta uma decisão, o sistema soma um estágio. Quando erra, subtrai um estágio. Esse valor é sempre limitado entre 0 e 3 para impedir que a barra passe do máximo ou fique negativa. Além disso, quando o jogo avança para um novo dia, a barra é resetada para o estágio inicial, porque ela representa o progresso daquele dia específico.
+
+<!-- revisado por Rafael R-->
+
 ## 4.5. Revisão do MVP (sprint 5)
 
 
