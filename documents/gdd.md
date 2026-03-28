@@ -224,7 +224,7 @@ ORGANISATION FOR ECONOMIC CO-OPERATION AND DEVELOPMENT (OCDE). Educação financ
 
 
 
-### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
+### 1.1.5. Descrição da Solução Desenvolvida (sprint 4) <!--Revisado por Luiz-->
 
 A solução proposta parte de um problema central no contexto brasileiro: a baixa qualidade das decisões financeiras, especialmente no uso do crédito. Embora o acesso a instrumentos financeiros tenha se ampliado, dados da CNC, Serasa e Banco Central indicam que grande parte da população ainda utiliza o crédito de forma ineficiente, frequentemente sem compreender o impacto de juros, parcelamentos e compromissos futuros. Esse cenário evidencia que o desafio não está no acesso, mas na capacidade de tomada de decisão.
 
@@ -874,10 +874,6 @@ Clique: O jogador consegue interagir com certos objetos ao clicar na tela.
 
 Apertar espaço para avançar diálogos: Com isso, o jogador pode ler os diálogos com calma e pular quando quiser.
 
-
-## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
-
-<!--*Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.* -->
 
 # 3.8. Implementação Matemática de Animação/Movimento
 
@@ -1575,7 +1571,7 @@ A função abrirPlanejamentoFinanceiro() é responsável por exibir um painel fi
 
 No GameState, a barra funciona por estágios e não por valor contínuo livre. Isso quer dizer que ela só pode estar em quatro posições: vazia, 33%, 66% e 100%. Quando o jogador acerta uma decisão, o sistema soma um estágio. Quando erra, subtrai um estágio. Esse valor é sempre limitado entre 0 e 3 para impedir que a barra passe do máximo ou fique negativa. Além disso, quando o jogo avança para um novo dia, a barra é resetada para o estágio inicial, porque ela representa o progresso daquele dia específico.
 
-## Minigame do Carrinho
+## Minigame do Carrinho <!--Revisado por Luiz-->
 O `MinigameCarrinho.js` é uma atividade de interrupção que ensina o conceito de precisão e custo-benefício. O jogador deve lançar produtos em um carrinho; o sucesso no minigame gera uma recompensa financeira (desconto ou bônus) que é somada ao saldo global no `GameState.js`.
 (Grande parte da programação está contida na seção 3.8.)
 
