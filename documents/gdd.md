@@ -875,7 +875,7 @@ Clique: O jogador consegue interagir com certos objetos ao clicar na tela.
 Apertar espaço para avançar diálogos: Com isso, o jogador pode ler os diálogos com calma e pular quando quiser.
 
 
-# 3.8. Implementação Matemática de Animação/Movimento
+# 3.8. Implementação Matemática de Animação/Movimento <!--Revisado por Luiz-->
 
 No minigame **Spend Like a Master**, o jogador utiliza um estilingue para lançar produtos em direção a um carrinho de compras. A animação desse lançamento é calculada inteiramente por cinemática bidimensional, sem o uso de motores de física da biblioteca Phaser. A função responsável por essa animação é a `iniciarAnimacaoCinematica`, implementada no arquivo `MinigameCarrinho.js`.
 
