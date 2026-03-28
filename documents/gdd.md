@@ -226,17 +226,17 @@ ORGANISATION FOR ECONOMIC CO-OPERATION AND DEVELOPMENT (OCDE). Educação financ
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
-Descrição da solução
+A solução proposta parte de um problema central no contexto brasileiro: a baixa qualidade das decisões financeiras, especialmente no uso do crédito. Embora o acesso a instrumentos financeiros tenha se ampliado, dados da CNC, Serasa e Banco Central indicam que grande parte da população ainda utiliza o crédito de forma ineficiente, frequentemente sem compreender o impacto de juros, parcelamentos e compromissos futuros. Esse cenário evidencia que o desafio não está no acesso, mas na capacidade de tomada de decisão.
 
+Diante disso, foi desenvolvido o **Gaste como um Master**, um jogo digital de educação financeira que utiliza simulações de situações reais para promover aprendizado prático. A solução é estruturada a partir de mecânicas gamificadas, nas quais o usuário interage com cenários baseados no cotidiano financeiro, tomando decisões a partir de informações como renda, gastos, saldo disponível e limites de crédito.
 
-A solução, denominada Gaste como um Master, consiste em um jogo digital de educação financeira voltado ao uso consciente de instrumentos de pagamento, especialmente crédito e débito. Baseada em dados da CNC, Serasa, Banco Central e OCDE, que mostram que o principal problema está na forma como o crédito é utilizado e não no acesso, a proposta busca transformar esse cenário por meio de uma experiência prática e acessível.
+A solução incorpora funcionalidades centrais como: análise de dados financeiros em cada cenário, tomada de decisão (aprovar ou recusar crédito), feedback educativo imediato e progressão por níveis com aumento gradual de complexidade. Esses elementos permitem que o usuário compreenda não apenas o resultado de suas escolhas, mas o raciocínio financeiro envolvido.
 
+A forma de uso ocorre por meio de uma jornada estruturada. Inicialmente, o usuário assume o papel de um consultor financeiro dentro do jogo. Em seguida, analisa os dados apresentados por diferentes personagens (NPCs) e toma decisões com base nessas informações. Após cada escolha, recebe um feedback imediato que explica as consequências da decisão, permitindo aprendizado contínuo. Ao longo do jogo, a complexidade dos cenários aumenta, exigindo maior capacidade de análise e planejamento.
 
-No jogo, o usuário aprende de forma progressiva, começando por conceitos básicos e avançando em desafios que simulam situações reais do dia a dia. Ao longo da jornada, ele entende quando faz mais sentido usar crédito ou débito, além de utilizar ferramentas simples de simulação de juros e planejamento financeiro para visualizar o impacto de cada decisão.
+Em termos de benefícios, para o usuário, a solução promove educação financeira prática, reduzindo erros recorrentes e aumentando a capacidade de tomar decisões mais conscientes. Para a Mastercard, a solução reforça o posicionamento da marca como agente de educação financeira, além de gerar engajamento e potencial coleta de insights sobre comportamento do usuário. Para a sociedade, contribui para a formação de consumidores mais preparados, reduzindo riscos de inadimplência e promovendo o uso responsável do crédito.
 
-
-A experiência é dinâmica e próxima da realidade, com feedback imediato que permite ao usuário aprender com seus erros e acertos. Assim, o Gaste como um Master contribui para decisões financeiras mais conscientes, reduz erros comuns no uso do crédito e débito e fortalece a educação financeira, gerando valor para as pessoas, para a Mastercard e para a sociedade.
-
+Dessa forma, a solução conecta diretamente o problema identificado à proposta de valor entregue, utilizando a simulação prática e o feedback educativo como mecanismos centrais para melhorar a qualidade das decisões financeiras no cotidiano.
 
 
 
@@ -266,122 +266,167 @@ MASTERCARD. TAPI – Projeto Jogo Digital para Educação Financeira, 2026. Mate
 
 
 
-### 1.1.6. Matriz de Riscos (sprint 4)
+### 1.1.6. Matriz de Riscos (sprint 4) <!-- revisado por Arthur -->
 
 <img src="./assets/imagenssecao1/Matriz_de_risco_GCM.png">
-“A matriz de riscos é uma ferramenta que ajuda a identificar, analisar e priorizar os principais riscos de um projeto, considerando a probabilidade de acontecerem e o impacto que podem gerar, auxiliando na definição de como lidar com cada situação.” A matriz de riscos foi elaborada com base no modelo de probabilidade e impacto (FERRAMENTAS DA QUALIDADE, 2026).
 
-Ameaças:
+A matriz de riscos é uma ferramenta utilizada para identificar, analisar e priorizar os principais riscos de um projeto, considerando a probabilidade de ocorrência e o impacto gerado. A partir dessa análise, são definidos planos de resposta que incluem ações de prevenção, mitigação e contingência. A matriz foi elaborada com base no modelo de probabilidade e impacto (FERRAMENTAS DA QUALIDADE, 2026), permitindo a priorização dos riscos de acordo com sua criticidade no contexto do desenvolvimento do jogo.
 
-Risco (Tecnológicos): Falha no sistema de decisão (aprovar/reprovar) 
-Descrição: O sistema pode não aplicar corretamente os efeitos das decisões do jogador nos indicadores do jogo, como risco de endividamento, satisfação do cliente e reputação. Além disso, podem ocorrer inconsistências entre a decisão tomada, os dados apresentados nos cards e o feedback educativo exibido, gerando respostas incoerentes. Isso compromete a lógica interna do jogo, reduz a confiabilidade do sistema e prejudica diretamente o aprendizado do jogador.
-Probabilidade: Baixa - 30%
-Impacto: Alto
-Classificação: Média prioridade
-Plano de resposta:
-Prevenção: definição detalhada das regras de impacto de cada decisão nos indicadores
-Mitigação: testes contínuos com múltiplos cenários e validação da coerência entre decisão, dados e feedback
-Contingência: correção imediata da lógica de decisão e ajuste dos cálculos dos indicadores
+---
 
+### Ameaças
 
-Risco (Tecnológicos): Erro na mecânica do fluxo do jogo
-(atendimento, fim do dia e tela de feedback) 
-Descrição: Podem ocorrer falhas na transição entre as etapas do jogo, como o atendimento dos NPCs, a finalização do dia e a exibição da tela de feedback. Isso pode gerar interrupções no fluxo, perda de informações ou inconsistência na progressão do jogador, dificultando a compreensão das consequências das decisões tomadas. Além disso, erros nesse fluxo podem comprometer a experiência do usuário e reduzir a clareza do aprendizado ao longo do jogo.
-Probabilidade: Média - 50%
-Impacto: Muito alto
-Classificação: Alta prioridade
-Plano de resposta:
-Prevenção: definição clara do fluxo do jogo e mapeamento das transições entre estados
-Mitigação: testes contínuos do fluxo completo (início -> decisão -> feedback -> próximo dia)
-Contingência: correção rápida de bugs e ajustes nas transições e salvamento de progresso
+**Risco (Usuário): Baixo engajamento devido à repetição das mecânicas**  
+**Probabilidade:** Alta (90%)  
+**Impacto:** Muito alto  
+**Classificação:** Alta prioridade  
 
+**Descrição:**  
+A repetição da dinâmica principal do jogo pode tornar a experiência previsível e pouco estimulante, reduzindo o engajamento e comprometendo a continuidade do uso e do aprendizado.  
 
-Risco (Usuário): Baixo engajamento devido à repetição das mecânicas
-Descrição: A repetição da dinâmica principal do jogo, baseada na análise de dados e tomada de decisão (aprovar ou recusar), pode tornar a experiência previsível e pouco estimulante ao longo do tempo . Caso não haja variação suficiente nos cenários e desafios, o jogador pode perder o interesse, reduzindo seu engajamento e comprometendo a continuidade da experiência e do aprendizado. Além disso, a falta de diversidade nas situações apresentadas pode limitar o desenvolvimento do raciocínio financeiro do jogador, impedindo que ele seja exposto a diferentes tipos de decisões e contextos, o que reduz a efetividade do aprendizado proposto pelo jogo (NIELSEN, 1994).
-Probabilidade: Alta - 90%
-Impacto: Muito alto
-Classificação: Alta prioridade
-Plano de resposta:
-Prevenção: introdução gradual de novos tipos de clientes, cenários e níveis de complexidade
-Mitigação: realização de testes com usuários para identificar pontos de desinteresse
-Contingência: adaptação das mecânicas e inclusão de novos elementos de interação e desafio
+**Plano de resposta:**  
+- **Prevenção:** introdução progressiva de novos cenários, perfis de clientes e níveis de complexidade.  
+- **Mitigação:** testes com usuários para identificar pontos de desinteresse.  
+- **Contingência:** adaptação das mecânicas e inclusão de novos elementos de interação.  
 
+---
 
-Risco (Negócio): Baixa aderência da solução ao comportamento financeiro do público-alvo 
-Descrição: A solução pode não refletir de forma precisa como o público jovem brasileiro lida com dinheiro no dia a dia, especialmente em relação ao uso de crédito, parcelamentos e organização do orçamento. Caso os cenários não estejam alinhados com essas práticas reais, o jogador pode ter dificuldade em se identificar com as situações apresentadas, reduzindo o engajamento e o impacto da proposta educativa.
-Probabilidade: Alta - 70%
-Impacto: Alto
-Classificação: Alta probabilidade
-Plano de resposta:
-Prevenção: desenvolvimento de conteúdos alinhados à realidade financeira do público brasileiro
-Mitigação: validação da proposta com usuários reais durante o desenvolvimento
-Contingência: ajustes na linguagem, cenários e mecânicas para aumentar a identificação do público
+**Risco (Negócio): Baixa aderência ao comportamento financeiro do público-alvo**  
+**Probabilidade:** Alta (70%)  
+**Impacto:** Alto  
+**Classificação:** Alta prioridade  
 
+**Descrição:**  
+A solução pode não refletir adequadamente a realidade financeira do público jovem brasileiro, reduzindo a identificação com os cenários e o impacto educacional.  
 
-Risco (Conteúdo): Limitação e falta de progressão dos conteúdos financeiros
-Descrição: O jogo pode não contemplar todas as variáveis e cenários financeiros possíveis e, ao mesmo tempo, não apresentar uma evolução adequada da complexidade ao longo das fases. Isso pode levar a uma visão simplificada das decisões financeiras e limitar o aprendizado do jogador, que deixa de ser exposto a diferentes níveis de dificuldade e a situações mais completas e próximas da realidade.
-Probabilidade: Média - 50%
-Impacto: Alto
-Classificação: Alta prioridade
-Plano de resposta: 
-Prevenção: planejamento estruturado dos conteúdos com progressão gradual de complexidade
-Mitigação: revisão contínua dos cenários e dos objetivos de aprendizado de cada NPC
-Contingência: inclusão de novos casos e reorganização das fases
+**Plano de resposta:**  
+- **Prevenção:** desenvolvimento de conteúdos alinhados à realidade do público brasileiro.  
+- **Mitigação:** validação contínua com usuários reais durante o desenvolvimento.  
+- **Contingência:** ajustes na linguagem, cenários e mecânicas.  
 
+---
 
-Risco (Éticos/regulatórios): Simplificação que pode levar a interpretações incorretas
-Descrição: A simplificação dos conceitos financeiros, necessária para tornar o jogo acessível, pode resultar em explicações incompletas ou generalizadas. Isso pode levar o jogador a interpretações equivocadas sobre temas como uso do crédito, juros e planejamento financeiro.
-Probabilidade: Baixa - 30%
-Impacto: Moderado
-Classificação: Média prioridade
-Plano de resposta:
-Prevenção: utilização de fontes confiáveis e validação dos conteúdos
-Mitigação: inclusão de feedbacks educativos claros e contextualizados
-Contingência: revisão e ajuste dos conteúdos
+**Risco (Design): Falta de coesão visual do jogo**  
+**Probabilidade:** Alta (70%)  
+**Impacto:** Moderado  
+**Classificação:** Média prioridade  
 
+**Descrição:**  
+Inconsistências nos elementos visuais podem comprometer a clareza das informações e a experiência do usuário.  
 
-Risco (Design): Falta de coesão visual do jogo
-Descrição: Inconsistências nos assets do jogo, como variações no estilo visual (por exemplo, mistura de elementos em 2D e 3D) e falta de padronização nas imagens utilizadas, podem comprometer a identidade visual da solução. Essas diferenças podem causar estranhamento no jogador, dificultar a leitura das informações e gerar confusão na interpretação das decisões. Isso impacta diretamente a experiência do usuário e pode comprometer a efetividade do aprendizado proposto.
-Probabilidade: Alta - 70%
-Impacto: Moderado
-Classificação: Alta prioridade
-Plano de resposta:
-Prevenção: definição de um padrão visual consistente (guia de estilo)
-Mitigação: revisão contínua das telas e validação com usuários
-Contingência: ajustes no layout e padronização dos elementos visuais
-	
+**Plano de resposta:**  
+- **Prevenção:** definição de um guia de estilo visual.  
+- **Mitigação:** revisão contínua das interfaces.  
+- **Contingência:** padronização dos elementos gráficos.  
 
-Risco (Acessibilidade): Dificuldade de acesso e uso por diferentes perfis de usuários
-Descrição: O jogo pode não ser igualmente acessível para todos os perfis de usuários, especialmente em relação à leitura das informações, compreensão dos elementos visuais ou navegação nas telas. Isso pode dificultar o uso por pessoas com diferentes níveis de familiaridade com tecnologia ou com limitações visuais e cognitivas, reduzindo o alcance da solução e comprometendo a experiência e o aprendizado (W3C, 2018).
-Probabilidade: Média - 50%
-Impacto: Moderado
-Classificação: Média prioridade
-Plano de resposta:
-Prevenção: uso de linguagem clara, layout simples e boa legibilidade (cores, contraste, tamanho de fonte)
-Mitigação:testes com diferentes perfis de usuários
-Contingência: ajustes na interface e simplificação da navegação
+---
 
+**Risco (Tecnológico): Erro na mecânica do fluxo do jogo**  
+**Probabilidade:** Média (50%)  
+**Impacto:** Muito alto  
+**Classificação:** Alta prioridade  
 
-Oportunidades:
+**Descrição:**  
+Falhas no fluxo entre etapas do jogo podem gerar interrupções e inconsistências na progressão do jogador.  
 
-Oportunidade (Educação): Desenvolvimento de aprendizado prático em educação financeira
-Descrição: O  jogo permite que o usuário aprenda conceitos financeiros por meio da prática, tomando decisões e observando suas consequências. Isso contribui para um aprendizado mais efetivo, pois o jogador vivencia situações próximas da realidade e compreende os impactos de suas escolhas.
-Probabilidade: Média - 50%
-Impacto: Alto
-Classificação: Alta prioridade
-Plano de resposta:
-Exploração: reforçar a clareza dos feedbacks educativos após cada decisão
-Aproveitamento: estruturar os cenários para evidenciar diferentes conceitos financeiros
-Potencialização: incluir indicadores de evolução do aprendizado do jogador
-Oportunidade (Produto): Possibilidade de expansão e escalabilidade do jogo
-Descrição: A estrutura do jogo permite a criação de novos NPCs, cenários e níveis de complexidade, possibilitando expansão contínua do conteúdo e evolução da experiência do usuário ao longo do tempo.
-Probabilidade: Alta - 70%
-Impacto: Alto
-Classificação: Média prioridade
-Plano de resposta:
-Exploração: planejar a inclusão de novos níveis e conteúdos
-Aproveitamento: estruturar o jogo de forma modular
-Potencialização: desenvolver trilhas de aprendizado mais avançadas
+**Plano de resposta:**  
+- **Prevenção:** mapeamento detalhado do fluxo do jogo.  
+- **Mitigação:** testes contínuos do fluxo completo.  
+- **Contingência:** correção rápida de bugs e ajustes nas transições.  
+
+---
+
+**Risco (Conteúdo): Limitação e falta de progressão dos conteúdos financeiros**  
+**Probabilidade:** Média (50%)  
+**Impacto:** Alto  
+**Classificação:** Alta prioridade  
+
+**Descrição:**  
+A ausência de progressão adequada pode limitar o aprendizado e simplificar excessivamente as decisões financeiras.  
+
+**Plano de resposta:**  
+- **Prevenção:** planejamento estruturado da progressão de conteúdo.  
+- **Mitigação:** revisão contínua dos cenários.  
+- **Contingência:** inclusão de novos casos e reorganização das fases.  
+
+---
+
+**Risco (Acessibilidade): Dificuldade de uso por diferentes perfis de usuários**  
+**Probabilidade:** Média (50%)  
+**Impacto:** Moderado  
+**Classificação:** Média prioridade  
+
+**Descrição:**  
+O jogo pode não ser acessível para usuários com diferentes níveis de familiaridade tecnológica ou limitações.  
+
+**Plano de resposta:**  
+- **Prevenção:** uso de linguagem clara e layout acessível.  
+- **Mitigação:** testes com diferentes perfis de usuários.  
+- **Contingência:** ajustes na interface.  
+
+---
+
+**Risco (Tecnológico): Falha no sistema de decisão (aprovar/reprovar)**  
+**Probabilidade:** Baixa (30%)  
+**Impacto:** Alto  
+**Classificação:** Alta prioridade  
+
+**Descrição:**  
+Inconsistências na aplicação dos efeitos das decisões podem comprometer a lógica do jogo e o aprendizado.  
+
+**Plano de resposta:**  
+- **Prevenção:** definição clara das regras de decisão.  
+- **Mitigação:** testes com múltiplos cenários.  
+- **Contingência:** correção da lógica e dos cálculos.  
+
+---
+
+**Risco (Ético/Regulatório): Simplificação que pode levar a interpretações incorretas**  
+**Probabilidade:** Baixa (30%)  
+**Impacto:** Moderado  
+**Classificação:** Média prioridade  
+
+**Descrição:**  
+A simplificação dos conceitos financeiros pode gerar interpretações equivocadas.  
+
+**Plano de resposta:**  
+- **Prevenção:** uso de fontes confiáveis.  
+- **Mitigação:** feedbacks educativos claros.  
+- **Contingência:** revisão dos conteúdos.  
+
+---
+
+### Oportunidades
+
+**Oportunidade (Educação): Desenvolvimento de aprendizado prático em educação financeira**  
+**Probabilidade:** Média (50%)  
+**Impacto:** Alto  
+**Classificação:** Alta prioridade  
+
+**Descrição:**  
+A solução permite aprendizado experiencial, aumentando a retenção e aplicação dos conceitos financeiros.  
+
+**Plano de resposta:**  
+- **Exploração:** reforçar feedbacks educativos.  
+- **Aproveitamento:** estruturar cenários com diferentes conceitos financeiros.  
+- **Potencialização:** incluir indicadores de evolução do aprendizado.  
+
+---
+
+**Oportunidade (Produto): Possibilidade de expansão e escalabilidade do jogo**  
+**Probabilidade:** Alta (70%)  
+**Impacto:** Alto  
+**Classificação:** Alta prioridade  
+
+**Descrição:**  
+A estrutura modular do jogo permite expansão contínua da solução.  
+
+**Plano de resposta:**  
+- **Exploração:** planejar novos conteúdos.  
+- **Aproveitamento:** desenvolvimento modular.  
+- **Potencialização:** criação de trilhas avançadas.  
+
+---
 
 
 REFERÊNCIAS
