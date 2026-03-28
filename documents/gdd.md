@@ -1320,10 +1320,19 @@ Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima c
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
+### Arquitetura do Jogo
+A arquitetura de "Spend Like a Master" foi consolidada utilizando o framework Phaser 3 com uma estrutura modular. O jogo é gerido por um fluxo de cenas sequenciais que se comunicam através de um estado global centralizado.
+
+**Fluxo de Cenas:**
+`MenuInicial` → `cutsceneInicial` → **Tutorial** (`WelcomeScene` → `SimularCli` → `EmoBotoesTutorial` → `FeedbackBom`/`FeedbackRuim`) → `FimDoDia` → **Dia 01** (`WelcomediaUM` → `introCarlos` → `MecPrinc`) → `FimDoDia01` → **Dia 02** (`WelcomediaDois` → `Intro02` → `MecPrinc`) → `FimDoDia1` → (Encerramento).
+
+A persistência de dados (saldo, acertos e progresso) é garantida pelo `GameState.js`, enquanto a lógica de dados dos personagens é isolada no `NpcData.js`. Utilitários genéricos de manipulação de cenas foram concentrados em `sceneHelpers.js` para evitar redundância.
+
 
 ## Os dias/fases do jogo
 
 Nessa sprint foram introduzidas as fases do nosso jogo, onde cada fase traz um novo npc com um novo "problema" a ser solucionado.
+
 
 ### Dia 1 <!-- Revisado por Rafael Rivieri -->
 
@@ -1332,6 +1341,7 @@ O Dia 1 tem como objetivo introduzir o jogador às mecânicas básicas de decis�
 As fases seguem a lógica de atendimento em fila (FIFO), onde cada cliente apresenta uma situação financeira que deve ser analisada pelo jogador antes da tomada de decisão.
 
 Os dias foram desenvolvidos no mesmo estilo do tutorial abordando as mesmas mecânicas apresentadas.
+
 
 #### Fase 1 – Marcos
 
@@ -1412,8 +1422,6 @@ Nesta sprint, as fases foram reorganizadas para garantir melhor progressão de d
 
 Além disso, há maior integração com o sistema de risco financeiro, reforçando o aprendizado por meio das consequências das decisões.
 
-##
-
 Também vale ressaltar que cada dado do npc é controlado pelo Npcdata.js.
 Além dessa as outras mecânicas, que compôem os dias, são explicadas e apontadas logo abaixo.
 
@@ -1490,6 +1498,28 @@ A função abrirPlanejamentoFinanceiro() é responsável por exibir um painel fi
 <img src="./assets/imagenssecao4/MinigamePlanFinan.png"> <br>
 
 No GameState, a barra funciona por estágios e não por valor contínuo livre. Isso quer dizer que ela só pode estar em quatro posições: vazia, 33%, 66% e 100%. Quando o jogador acerta uma decisão, o sistema soma um estágio. Quando erra, subtrai um estágio. Esse valor é sempre limitado entre 0 e 3 para impedir que a barra passe do máximo ou fique negativa. Além disso, quando o jogo avança para um novo dia, a barra é resetada para o estágio inicial, porque ela representa o progresso daquele dia específico.
+
+## Minigame do Carrinho
+O `MinigameCarrinho.js` é uma atividade de interrupção que ensina o conceito de precisão e custo-benefício. O jogador deve lançar produtos em um carrinho; o sucesso no minigame gera uma recompensa financeira (desconto ou bônus) que é somada ao saldo global no `GameState.js`.
+(Grande parte da programação está contida na seção 3.8.)
+
+![alt text](assets/imagenssecao4/4.4/spritesheet.png)
+
+![alt text](assets/imagenssecao4/4.4/anims.png)
+
+![alt text](assets/imagenssecao4/4.4/funcoes.png)
+
+<img src="./assets/imagenssecao3/imagensseção3.8/minigameInterface.png" width="50%">
+
+## Utilitários
+Os utilitários em `utils/` garantem a integridade lógica do sistema:
+- `GameState.js`: Singleton que armazena o saldo (`saldo`), dia atual (`dia`) e resultados.
+<Img src="./assets/imagenssecao4/gamestate/gameState1.png" width="50%">
+<Img src="./assets/imagenssecao4/gamestate/gameState2.png" width="50%">
+- `NpcData.js`: Banco de dados contendo todos os diálogos e configurações de decisão dos NPCs.
+<Img src="./assets/imagenssecao4/npcData/dadosDante.png" width="50%" >
+- `sceneHelpers.js`: Funções de apoio para transições de áudio e manipulação de escala de objetos.
+
 
 <!-- revisado por Rafael R-->
 
