@@ -1387,6 +1387,28 @@ As fases seguem a lógica de atendimento em fila (FIFO), onde cada cliente apres
 
 Os dias foram desenvolvidos no mesmo estilo do tutorial abordando as mesmas mecânicas apresentadas.
 
+### Código do celular
+
+O arquivo celular.js implementa uma classe `Celular` baseada em `Phaser.GameObjects.Container`, responsável por agrupar o sprite do celular, os botões dos apps e o painel informativo em um único componente reutilizável. Ele controla estados de zoom, interatividade, animações com `tweens`, overlay de foco e exibição progressiva de textos educativos em duas colunas, além de acionar callbacks externos quando cada aplicativo é selecionado.<br>
+
+<Img src="./assets/imagenssecao4/codecell1.png" width="40%"> <br>
+
+<Img src="./assets/imagenssecao4/codecell2.png" width="40%"><br>
+
+<Img src="./assets/imagenssecao4/codecell3.png" width="40%"><br>
+
+<Img src="./assets/imagenssecao4/codecell4.png" width="40%"><br>
+
+<Img src="./assets/imagenssecao4/codecell5.png" width="40%"><br>
+
+<Img src="./assets/imagenssecao4/codecell6.png" width="40%"><br>
+
+<Img src="./assets/imagenssecao4/codecell7.png" width="40%"><br>
+
+<Img src="./assets/imagenssecao4/codecell8.png" width="40%"><br>
+
+<Img src="./assets/imagenssecao4/codecell9.png" width="40%"><br>
+
 
 #### Fase 1 – Marcos
 
