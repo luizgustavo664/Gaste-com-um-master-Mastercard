@@ -1478,7 +1478,7 @@ A função abrirZoomCalendario() cuida da exibição ampliada do calendário qua
 
 <img src="./assets/imagenssecao4/MinigamePlanFinan.png"> <br>
 
-O marcador criado sobre o calendário funciona como um elemento interativo que representa o avanço do jogo. Ele responde a eventos do mouse, mudando de aparência quando o cursor passa sobre ele, o que melhora o feedback visual para o jogador. Ao ser clicado, o marcador inicia uma transição de cena, levando o jogador para a próxima etapa do jogo, funcionando na prática como um botão integrado à interface do calendário.
+O marcador criado sobre o calendário funciona como um elemento interativo que representa o avanço do jogo. Ele responde a eventos do mouse, mudando de aparência quando o cursor passa sobre ele, o que melhora o feedback visual para o jogador. Ao ser clicado, o marcador inicia uma transição de cena, levando o jogador para a próxima etapa do jogo, funcionando na prática como um botão integrado à interface do calendário. <!-- revisado por Luca-->
 
 <img src="./assets/imagenssecao4/MINIGAME.png"> <br>
 
