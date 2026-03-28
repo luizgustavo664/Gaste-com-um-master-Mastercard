@@ -1458,7 +1458,7 @@ Tela inicial com o botão "dicas" implementado
 Tela de dicas
 
 ## Arquivo FimDoDia.js:
-O arquivo FimDoDia.js é responsável por criar toda a lógica e código da tela de fim do dia do jogo, com elementos interativos como o livro, que da acesso a tela de dicas e ao voltar, retorna para a tela de fim do dia.
+O arquivo FimDoDia.js representa a cena de encerramento de um dia no jogo. Ele funciona como uma tela interativa em que o jogador sai do fluxo principal de atendimento e entra em um ambiente de “quarto” ou “casa”, onde pode clicar em objetos diferentes para executar ações antes de avançar para o próximo dia. Em vez de ser só uma tela estática, essa cena serve como um pequeno hub de transição entre dias, porque reúne atividades extras, consulta de informações e o avanço do calendário.
 
 <img src="./assets/imagenssecao4/codigo-livro.png"> <br>
 Conecta a tela de fim do dia com a tela de dicas, permitindo que o objeto livro acesse a cena de dicas
@@ -1469,8 +1469,6 @@ Faz com que, ao acessar a tela de dicas a partir do livro, o botão de voltar fa
 <img src="./assets/imagenssecao4/tela-livro.png"> <br>
 Tela do fim do dia com o objeto livro interativo
 
-## Arquivo FimDoDia.js:
-O arquivo FimDoDia.js representa a cena de encerramento de um dia no jogo. Ele funciona como uma tela interativa em que o jogador sai do fluxo principal de atendimento e entra em um ambiente de “quarto” ou “casa”, onde pode clicar em objetos diferentes para executar ações antes de avançar para o próximo dia. Em vez de ser só uma tela estática, essa cena serve como um pequeno hub de transição entre dias, porque reúne atividades extras, consulta de informações e o avanço do calendário.
 
 <img src="./assets/imagenssecao4/Hover_FIMDIA.png"> <br>
 
