@@ -1471,7 +1471,7 @@ Além disso, há maior integração com o sistema de risco financeiro, reforçan
 Também vale ressaltar que cada dado do npc é controlado pelo Npcdata.js.
 Além dessa as outras mecânicas, que compôem os dias, são explicadas e apontadas logo abaixo.
 
-### Arqiovp celular.js 
+### Arquivo celular.js 
 
 O arquivo celular.js implementa uma classe `Celular` baseada em `Phaser.GameObjects.Container`, responsável por agrupar o sprite do celular, os botões dos apps e o painel informativo em um único componente reutilizável. Ele controla estados de zoom, interatividade, animações com `tweens`, overlay de foco e exibição progressiva de textos educativos em duas colunas, além de acionar callbacks externos quando cada aplicativo é selecionado.<br>
 
