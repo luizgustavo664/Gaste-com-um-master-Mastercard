@@ -1373,64 +1373,73 @@ A arquitetura de "Spend Like a Master" foi consolidada utilizando o framework Ph
 
 A persistência de dados (saldo, acertos e progresso) é garantida pelo `GameState.js`, enquanto a lógica de dados dos personagens é isolada no `NpcData.js`. Utilitários genéricos de manipulação de cenas foram concentrados em `sceneHelpers.js` para evitar redundância.
 
+## Os dias e fases do jogo
 
-## Os dias/fases do jogo
+Nesta sprint foram introduzidas as fases do jogo, estruturadas como atendimentos a NPCs, onde cada personagem apresenta um problema financeiro que deve ser analisado pelo jogador.
 
-Nessa sprint foram introduzidas as fases do nosso jogo, onde cada fase traz um novo npc com um novo "problema" a ser solucionado.
+A progressão ocorre por dias de trabalho, seguindo a lógica de fila (FIFO), em que cada cliente é atendido individualmente. Cada fase representa um caso prático de decisão financeira, reforçando o aprendizado por meio de feedback e consequências.
 
-
-### Dia 1 <!-- Revisado por Rafael Rivieri -->
-
-O Dia 1 tem como objetivo introduzir o jogador às mecânicas básicas de decisão financeira, com foco em formas de pagamento, controle de gastos e priorização.
-
-As fases seguem a lógica de atendimento em fila (FIFO), onde cada cliente apresenta uma situação financeira que deve ser analisada pelo jogador antes da tomada de decisão.
-
-Os dias foram desenvolvidos no mesmo estilo do tutorial abordando as mesmas mecânicas apresentadas.
-
-
-
-#### Fase 1 – Marcos
-
-<Img src="./assets/imagenssecao4/npcs/personagemCego.png" width="20%">
-
-
-Marcos deseja comprar um fogão no valor de R$ 500, possuindo saldo suficiente para pagamento à vista, mas considera parcelar.
-
-O jogador deve identificar que o parcelamento é desnecessário e gera compromisso futuro.
-
-Essa fase ensina a diferença entre débito e crédito e o impacto dos juros.
-
-#### Fase 2 – Jéssica
-
-<Img src="./assets/imagenssecao4/npcs/personagemMulher2.png" width="20%">
-
-Jéssica precisa comprar material escolar no valor de R$ 300, que corresponde exatamente ao seu saldo disponível.
-
-Ela considera utilizar um cartão pré-pago para controlar melhor o gasto.
-
-O jogador deve identificar que o uso do cartão pré-pago ajuda a evitar gastos além do limite.
-
-Essa fase ensina controle de gastos por meio do cartão pré-pago.
-
-#### Fase 3 – Roberto
-
-<Img src="./assets/imagenssecao4/npcs/personagemMexicano.png" width="20%">
-
-Roberto deseja comprar um tênis de R$ 400, mas possui apenas R$ 200 disponíveis.
-
-O jogador deve analisar que a compra não é necessária no momento.
-
-Essa fase ensina priorização de gastos e consumo consciente.
+Os dias foram desenvolvidos no mesmo estilo do tutorial, reutilizando as mecânicas principais e aprofundando gradualmente a complexidade das decisões.
 
 ---
 
-### Dia 2
+## Dia 01
 
-O Dia 2 apresenta maior complexidade nas decisões, introduzindo conceitos como planejamento financeiro, segurança e análise de investimento.
+O primeiro dia de atendimento é iniciado pela cena `WelcomediaUM.js`, responsável por preparar o ambiente. Em seguida, a cena `introCarlos.js` apresenta o contexto narrativo inicial.
 
-#### Fase 1 – Carlos
+A lógica central de atendimento ocorre na cena `MecPrinc.js`, onde o jogador analisa dados financeiros e toma decisões.
 
-<Img src="./assets/imagenssecao4/npcs/personagemDeficiente.png" width="20%">
+As fases deste dia focam nas mecânicas básicas de educação financeira:
+
+### Fase 1 – Marcos
+
+<img src="./assets/imagenssecao4/npcs/personagemCego.png" width="20%">
+
+Marcos deseja comprar um fogão no valor de R$ 500, possuindo saldo suficiente para pagamento à vista, mas considera parcelar.
+
+O jogador deve identificar que o parcelamento é desnecessário e gera custo adicional.
+
+**Aprendizado:** diferença entre débito e crédito e impacto dos juros.
+
+---
+
+### Fase 2 – Jéssica
+
+<img src="./assets/imagenssecao4/npcs/personagemMulher2.png" width="20%">
+
+Jéssica precisa comprar material escolar no valor de R$ 300, equivalente ao seu saldo disponível.
+
+Ela considera utilizar um cartão pré-pago para manter controle do orçamento.
+
+O jogador deve reconhecer que o cartão pré-pago ajuda a evitar gastos além do limite.
+
+**Aprendizado:** controle de gastos e uso consciente de ferramentas financeiras.
+
+---
+
+### Fase 3 – Roberto
+
+<img src="./assets/imagenssecao4/npcs/personagemMexicano.png" width="20%">
+
+Roberto deseja comprar um tênis de R$ 400, mas possui apenas R$ 200 disponíveis.
+
+O jogador deve identificar que a compra não é necessária no momento.
+
+**Aprendizado:** priorização de gastos e consumo consciente.
+
+---
+
+## Dia 02
+
+O segundo dia é iniciado pelas cenas `WelcomediaDois.js` e `Intro02.js`, elevando a complexidade das decisões financeiras.
+
+Embora reutilize a lógica da `MecPrinc.js`, os dados fornecidos via `NpcData.js` exigem análises mais aprofundadas sobre risco, crédito e planejamento.
+
+As fases introduzem conceitos mais avançados:
+
+### Fase 1 – Carlos
+
+<img src="./assets/imagenssecao4/npcs/personagemDeficiente.png" width="20%">
 
 Carlos deseja comprar uma geladeira de R$ 1.200, mas possui apenas R$ 300 disponíveis.
 
@@ -1438,38 +1447,43 @@ Ele considera parcelar, mesmo não sendo uma necessidade imediata.
 
 O jogador deve identificar que o ideal é adiar a compra e se planejar.
 
-Essa fase ensina planejamento financeiro e adiamento de consumo.
+**Aprendizado:** planejamento financeiro e adiamento de consumo.
 
-#### Fase 2 – Alex
+---
 
-<Img src="./assets/imagenssecao4/npcs/personagemAndrogena.png" width="20%">
+### Fase 2 – Alex
+
+<img src="./assets/imagenssecao4/npcs/personagemAndrogena.png" width="20%">
 
 Alex deseja comprar um smartwatch de R$ 1.650, possuindo renda suficiente, mas sem reserva de emergência.
 
 O jogador deve avaliar o risco de realizar a compra sem segurança financeira.
 
-Essa fase ensina sobre comprometimento da renda futura e importância da reserva.
+**Aprendizado:** comprometimento da renda futura e importância da reserva.
 
-#### Fase 3 – Júlia
+---
 
-<Img src="./assets/imagenssecao4/npcs/personagemMulher.png" width="20%">
+### Fase 3 – Júlia
+
+<img src="./assets/imagenssecao4/npcs/personagemMulher.png" width="20%">
 
 Júlia deseja investir R$ 3.500 em um equipamento para seu negócio, com parcelas de R$ 350.
 
 O jogador deve analisar o impacto das parcelas e o potencial retorno do investimento.
 
-Essa fase ensina avaliação de investimento e impacto financeiro no longo prazo.
+**Aprendizado:** avaliação de investimento e impacto financeiro no longo prazo.
 
 ---
 
-### A evolução da Sprint 4
+## Evolução da Sprint 4
 
 Nesta sprint, as fases foram reorganizadas para garantir melhor progressão de dificuldade e maior alinhamento com os perfis e diálogos dos NPCs.
 
-Além disso, há maior integração com o sistema de risco financeiro, reforçando o aprendizado por meio das consequências das decisões.
+Além disso, houve maior integração com o sistema de risco financeiro, reforçando o aprendizado por meio das consequências das decisões.
 
-Também vale ressaltar que cada dado do npc é controlado pelo Npcdata.js.
-Além dessa as outras mecânicas, que compôem os dias, são explicadas e apontadas logo abaixo.
+Os dados dos personagens são controlados pelo arquivo `NpcData.js`, permitindo maior flexibilidade na construção dos cenários.
+
+As demais mecânicas que compõem os dias estão detalhadas nas seções seguintes do documento.
 
 ### Arquivo celular.js 
 
