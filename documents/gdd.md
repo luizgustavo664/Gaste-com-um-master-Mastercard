@@ -1387,27 +1387,6 @@ As fases seguem a lógica de atendimento em fila (FIFO), onde cada cliente apres
 
 Os dias foram desenvolvidos no mesmo estilo do tutorial abordando as mesmas mecânicas apresentadas.
 
-### Código do celular
-
-O arquivo celular.js implementa uma classe `Celular` baseada em `Phaser.GameObjects.Container`, responsável por agrupar o sprite do celular, os botões dos apps e o painel informativo em um único componente reutilizável. Ele controla estados de zoom, interatividade, animações com `tweens`, overlay de foco e exibição progressiva de textos educativos em duas colunas, além de acionar callbacks externos quando cada aplicativo é selecionado.<br>
-
-<Img src="./assets/imagenssecao4/codecell1.png" width="40%"> <br>
-
-<Img src="./assets/imagenssecao4/codecell2.png" width="40%"><br>
-
-<Img src="./assets/imagenssecao4/codecell3.png" width="40%"><br>
-
-<Img src="./assets/imagenssecao4/codecell4.png" width="40%"><br>
-
-<Img src="./assets/imagenssecao4/codecell5.png" width="40%"><br>
-
-<Img src="./assets/imagenssecao4/codecell6.png" width="40%"><br>
-
-<Img src="./assets/imagenssecao4/codecell7.png" width="40%"><br>
-
-<Img src="./assets/imagenssecao4/codecell8.png" width="40%"><br>
-
-<Img src="./assets/imagenssecao4/codecell9.png" width="40%"><br>
 
 
 #### Fase 1 – Marcos
@@ -1492,6 +1471,21 @@ Além disso, há maior integração com o sistema de risco financeiro, reforçan
 Também vale ressaltar que cada dado do npc é controlado pelo Npcdata.js.
 Além dessa as outras mecânicas, que compôem os dias, são explicadas e apontadas logo abaixo.
 
+### Arqiovp celular.js 
+
+O arquivo celular.js implementa uma classe `Celular` baseada em `Phaser.GameObjects.Container`, responsável por agrupar o sprite do celular, os botões dos apps e o painel informativo em um único componente reutilizável. Ele controla estados de zoom, interatividade, animações com `tweens`, overlay de foco e exibição progressiva de textos educativos em duas colunas, além de acionar callbacks externos quando cada aplicativo é selecionado.<br>
+
+<Img src="./assets/imagenssecao4/codecell1.png" width="40%"> <br>
+<Img src="./assets/imagenssecao4/codecell2.png" width="40%"><br>
+<Img src="./assets/imagenssecao4/codecell3.png" width="40%"><br>
+<Img src="./assets/imagenssecao4/codecell4.png" width="40%"><br>
+<Img src="./assets/imagenssecao4/codecell5.png" width="40%"><br>
+<Img src="./assets/imagenssecao4/codecell6.png" width="40%"><br>
+<Img src="./assets/imagenssecao4/codecell7.png" width="40%"><br>
+<Img src="./assets/imagenssecao4/codecell8.png" width="40%"><br>
+<Img src="./assets/imagenssecao4/codecell9.png" width="40%"><br>
+
+
 ## Arquivo Npcdata.js:
 O arquivo NpcData.js funciona como um banco central de informações dos NPCs usados nas cenas de atendimento do jogo, evitando que falas, imagens e regras fiquem espalhadas ou “hardcoded” em outras partes do código.
 Nele, cada personagem é cadastrado como um objeto com seus próprios dados, como o sprite do cliente, a imagem do quadro de informações, as falas de introdução, os diálogos principais e a configuração da decisão do caso, incluindo título, opção correta e mensagens de acerto ou erro. 
@@ -1532,7 +1526,8 @@ Tela inicial com o botão "dicas" implementado
 <img src="./assets/imagenssecao4/tela-dicas.png"> <br>
 Tela de dicas
 
-## Arquivo FimDoDia.js:
+## Arquivo FimDoDia.js: 
+<!--- revisado por bento -->
 O arquivo FimDoDia.js representa a cena de encerramento de um dia no jogo. Ele funciona como uma tela interativa em que o jogador sai do fluxo principal de atendimento e entra em um ambiente de “quarto” ou “casa”, onde pode clicar em objetos diferentes para executar ações antes de avançar para o próximo dia. Em vez de ser só uma tela estática, essa cena serve como um pequeno hub de transição entre dias, porque reúne atividades extras, consulta de informações e o avanço do calendário.
 
 <img src="./assets/imagenssecao4/codigo-livro.png"> <br>
