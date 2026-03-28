@@ -1363,7 +1363,7 @@ Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima c
 
 
 
-## 4.4. Desenvolvimento final do MVP (sprint 4)
+## 4.4. Desenvolvimento final do MVP (sprint 4) <!-- Revisado por Bento-->
 
 ### Arquitetura do Jogo
 A arquitetura de "Spend Like a Master" foi consolidada utilizando o framework Phaser 3 com uma estrutura modular. O jogo é gerido por um fluxo de cenas sequenciais que se comunicam através de um estado global centralizado.
