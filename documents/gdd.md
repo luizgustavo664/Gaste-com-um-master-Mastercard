@@ -1469,6 +1469,23 @@ Faz com que, ao acessar a tela de dicas a partir do livro, o botão de voltar fa
 <img src="./assets/imagenssecao4/tela-livro.png"> <br>
 Tela do fim do dia com o objeto livro interativo
 
+## Arquivo FimDoDia.js:
+O arquivo FimDoDia.js representa a cena de encerramento de um dia no jogo. Ele funciona como uma tela interativa em que o jogador sai do fluxo principal de atendimento e entra em um ambiente de “quarto” ou “casa”, onde pode clicar em objetos diferentes para executar ações antes de avançar para o próximo dia. Em vez de ser só uma tela estática, essa cena serve como um pequeno hub de transição entre dias, porque reúne atividades extras, consulta de informações e o avanço do calendário.
+
+<img src="./assets/imagenssecao4/Hover_FIMDIA.png"> <br>
+
+A função abrirZoomCalendario() cuida da exibição ampliada do calendário quando o jogador interage com ele. Primeiro, ela garante que o calendário não seja aberto mais de uma vez ao mesmo tempo. Em seguida, cria a imagem do calendário em tamanho maior e aplica um efeito de zoom, tornando a visualização mais detalhada. Após um pequeno atraso para que a animação se estabilize, o código calcula as dimensões e a posição do calendário com base na escala atual. Com essas informações, ele identifica qual é o próximo dia do jogo e posiciona um marcador visual correspondente, que muda de posição e cor dependendo do progresso do jogador.
+
+<img src="./assets/imagenssecao4/TelaDicas.png"> <br>
+
+<img src="./assets/imagenssecao4/MinigamePlanFinan.png"> <br>
+
+O marcador criado sobre o calendário funciona como um elemento interativo que representa o avanço do jogo. Ele responde a eventos do mouse, mudando de aparência quando o cursor passa sobre ele, o que melhora o feedback visual para o jogador. Ao ser clicado, o marcador inicia uma transição de cena, levando o jogador para a próxima etapa do jogo, funcionando na prática como um botão integrado à interface do calendário.
+
+<img src="./assets/imagenssecao4/MINIGAME.png"> <br>
+
+A função abrirPlanejamentoFinanceiro() é responsável por exibir um painel financeiro interativo ao jogador quando ele clica no monitor. Inicialmente, o sistema cria um fundo escurecido que cobre toda a tela, funcionando como um overlay para destacar o conteúdo principal e bloquear interações com o restante da cena. Em seguida, um painel central é adicionado com uma leve animação de fade-in, proporcionando uma transição suave. Dentro desse painel, o código calcula dinamicamente alguns valores com base no estado atual do jogo, como o custo final de alimentação após a aplicação de descontos. Depois disso, são definidos os principais gastos do jogador, como luz, internet, alimentação, IPVA e aluguel, organizados com posições específicas na tela. Esse conjunto de informações forma a base do sistema de planejamento financeiro, permitindo apresentar ao jogador um resumo visual e estruturado das despesas do dia.
+
 
 ## 4.5. Revisão do MVP (sprint 5)
 
