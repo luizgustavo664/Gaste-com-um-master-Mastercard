@@ -644,7 +644,7 @@ Esses sistemas podem ser considerados para versões futuras caso haja expansão 
 | Papel             | Som de papel                                 | Criar imersão ao abrir o zoom nos dados do cliente | Creatorassets. Paper sound effect. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em 25 mar. 2026
 | Cartão            | Som do cartão aparecendo na mesa             | Indicar que o cartão está disponível para ser arrastado até a máquina | Boom sounds. Stamp sound effect. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em 25 mar. 2026
 
-
+<!--Revisado por Mateus-->
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2) 
 
