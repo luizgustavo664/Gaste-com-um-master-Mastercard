@@ -53,12 +53,17 @@ export default class ZoomableImageComponent {
 
     }
 
+    playZoomSound() {
+        this.scene.sound.play('somPapel')
+    }
+
     zoomIn() {
 
         // evita executar se já estiver ampliado
         if (this.isZoomed) return
 
         this.isZoomed = true
+        this.playZoomSound()
 
         // cria um fundo escuro por trás da imagem
         this.overlay = this.scene.add.rectangle(
@@ -115,6 +120,8 @@ export default class ZoomableImageComponent {
 
         // evita executar se já estiver no estado normal
         if (!this.isZoomed) return
+
+        this.playZoomSound()
 
         // animação para voltar ao tamanho e posição original
         this.scene.tweens.add({

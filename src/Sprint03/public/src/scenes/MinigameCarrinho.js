@@ -408,6 +408,7 @@ export default class MinigameCarrinho extends Phaser.Scene {
             .setDepth(21);
 
         btnHome.on('pointerdown', () => {
+            this.sound.play('somBotoes');
             this.cameras.main.fadeOut(500, 0, 0, 0);
             this.cameras.main.once('camerafadeoutcomplete', () => {
                 this.scene.start('FimDoDia');

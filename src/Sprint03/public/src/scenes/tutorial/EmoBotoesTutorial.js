@@ -104,6 +104,8 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             .setScale(0.12)
             .setDepth(2);
 
+        this.sound.play('somCartao');
+
         this.cartao.angle = 90;
         this.quadroAberto = false;
     }
@@ -133,10 +135,12 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         this.addButtonHover(this.buttonYesGreen);
 
         this.buttonNoRed.setInteractive().on('pointerdown', () => {
+            this.sound.play('somBotoes');
             this.scene.start('SimularCli');
         });
 
         this.buttonYesGreen.setInteractive().on('pointerdown', () => {
+            this.sound.play('somBotoes');
             this.scene.start('SimularCli');
         });
     }

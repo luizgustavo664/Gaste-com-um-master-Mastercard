@@ -98,6 +98,7 @@ export default class MenuInicial extends Phaser.Scene {
 
         botao.on('pointerdown', () => {
             this.restaurarEscala(botao);
+            this.sound.play('somBotoes');
             onClick();
         });
 

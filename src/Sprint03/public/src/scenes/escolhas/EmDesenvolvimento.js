@@ -22,7 +22,10 @@ export default class EmDesenvolvimento extends Phaser.Scene {
             .setScale(0.13)
             .setDepth(10)
             .setInteractive({ cursor: 'pointer' })
-            .on('pointerdown', () => this.scene.start('MenuInicial'));
+            .on('pointerdown', () => {
+                this.sound.play('somBotoes');
+                this.scene.start('MenuInicial');
+            });
 
         // Ao passar o mouse, cria um tween em loop para dar feedback visual.
         this.buttonBack.on('pointerover', () => {

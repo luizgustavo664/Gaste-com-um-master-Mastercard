@@ -351,6 +351,11 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.animateScale(button, PHONE_CONFIG.buttonScale, 120);
     }
 
+    // Reproduz o som usado nos aplicativos internos do celular.
+    playAppButtonSound() {
+        this.scene.sound.play('somPapel');
+    }
+
     // Alterna entre o estado aberto e fechado do celular.
     toggleZoom() {
         if (this.isZoomed) {
@@ -631,6 +636,7 @@ export default class Celular extends Phaser.GameObjects.Container {
 
     // Coordena todo o fluxo do clique em um aplicativo.
     handleAppClick(appName, callbackName) {
+        this.playAppButtonSound();
         this.playButtonFeedback(appName);
         this.hideInfoPopup();
         this.movePhoneForInfo(appName);
