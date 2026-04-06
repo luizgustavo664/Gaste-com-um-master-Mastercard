@@ -878,7 +878,9 @@ Clique: O jogador consegue interagir com certos objetos ao clicar na tela.
 Apertar espaço para avançar diálogos: Com isso, o jogador pode ler os diálogos com calma e pular quando quiser.
 
 
-# 3.8. Implementação Matemática de Animação/Movimento <!--Revisado por Luiz-->
+## 3.8. Implementação Matemática de Animação/Movimento (sprint 4) <!-- Reito por Arthur, Revisado por Luiz->
+
+<!--*Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.* -->
 
 No minigame **Spend Like a Master**, o jogador utiliza um estilingue para lançar produtos em direção a um carrinho de compras. A animação desse lançamento é calculada inteiramente por cinemática bidimensional, sem o uso de motores de física da biblioteca Phaser. A função responsável por essa animação é a `iniciarAnimacaoCinematica`, implementada no arquivo `MinigameCarrinho.js`.
 
@@ -888,7 +890,7 @@ No minigame **Spend Like a Master**, o jogador utiliza um estilingue para lança
 
 ---
 
-## 3.8.1. Visão Geral da Função
+### 3.8.1. Visão Geral da Função
 
 A função recebe quatro parâmetros de entrada e configura o estado interno da animação, que é avançado quadro a quadro pelo método `atualizarAnimacaoCinematica`, chamado dentro do loop principal `update()`.
 
@@ -901,14 +903,14 @@ A função recebe quatro parâmetros de entrada e configura o estado interno da 
 
 ---
 
-## 3.8.2. Modelagem Matemática
+### 3.8.2. Modelagem Matemática
 
 O movimento do produto é decomposto em dois eixos independentes, cada um governado por um regime cinemático diferente:
 
 - **Eixo X →** Movimento Uniforme (MU): velocidade constante, sem aceleração.
 - **Eixo Y →** Movimento Uniformemente Variado (MUV): velocidade inicial nula, aceleração constante.
 
-### Eixo X — Movimento Uniforme (MU)
+#### Eixo X — Movimento Uniforme (MU)
 
 Como a velocidade é constante no eixo horizontal, ela é obtida dividindo o deslocamento total pelo tempo total $T$:
 
@@ -919,10 +921,10 @@ A posição em função do tempo é dada por:
 $$X(t) = x_i + v_x \cdot t$$
 
 <!-- 🖼️ IMAGEM SUGERIDA: diagrama ou print mostrando a trajetória horizontal do produto -->
-![Trajetória horizontal do produto]  documents/assets/imagenssecao3/imagensseção3.8/minigameInterface.png)
+![Trajetória horizontal do produto]  (documents/assets/imagenssecao3/imagensseção3.8/minigameInterface.png)
 *Figura 2 — Deslocamento horizontal uniforme do produto durante o lançamento.*
 
-### Eixo Y — Movimento Uniformemente Variado (MUV)
+#### Eixo Y — Movimento Uniformemente Variado (MUV)
 
 O produto parte com velocidade vertical nula $(v_{y0} = 0)$. A aceleração é calculada para que o elemento parta do repouso e alcance a posição final exatamente no instante $T$. Partindo da equação horária geral do MUV:
 
@@ -940,7 +942,7 @@ $$Y(t) = y_i + \frac{1}{2} a_y t^2$$
 
 ---
 
-## 3.8.3. Implementação em Código
+### 3.8.3. Implementação em Código
 
 As funções abaixo implementam a modelagem acima usando apenas operações aritméticas elementares, sem uso de funções de física da biblioteca Phaser.
 
@@ -962,7 +964,7 @@ const y  = yi + 0.5 * ay * (t * t);   // Y(t) = yi + ½·ay·t²
 
 ---
 
-## 3.8.4. Logs de Verificação
+### 3.8.4. Logs de Verificação
 
 A cada frame, enquanto a animação está ativa, o código imprime no console os valores cinemáticos de cada eixo, permitindo verificar e validar o modelo matemático em tempo real:
 
@@ -983,11 +985,11 @@ No eixo X (MU), o valor de `vx` permanece constante em todos os frames, enquanto
 
 ---
 
-## 3.8.5. Fonte
+### 3.8.5. Fonte
 
 HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecânica*. 10. ed. Rio de Janeiro: LTC, 2016. Capítulos 2 (Cinemática em uma dimensão) e 4 (Movimento em duas e três dimensões).
 
-## 3.9. Referências e Processo de Criação dos Elementos Visuais (adicionado na sprint 3)
+### 3.9. Referências e Processo de Criação dos Elementos Visuais (adicionado na sprint 3)
 
 1. Tela de Fim de Dia
 
