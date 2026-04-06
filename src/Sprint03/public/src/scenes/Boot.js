@@ -25,7 +25,7 @@ export default class Boot extends Phaser.Scene {
 
         //Outros botoes
         this.load.image("notificacao", "assets/images/ui/notificacao.png"); //usado em EmoFirstYes
-        this.load.image('buttonBack', 'assets/images/Botões m1/botão voltar 1.png');
+        this.load.image('buttonBack', 'assets/images/Botoes m1/botao voltar 1.png');
 
         //Personagem - ASSETS COMPARTILHADOS
         this.load.image('npcEmo', 'assets/images/personagens/personagemEmo.png');
@@ -108,7 +108,7 @@ export default class Boot extends Phaser.Scene {
     }
 
     create() {
-        this.input.setDefaultCursor('url("assets/images/ui/cursor.png"), pointer');
+        this.input.setDefaultCursor('url("./assets/images/ui/cursor.png"), pointer');
 
         const hasDebugScene = Boolean(
             DEBUG_SCENE && this.scene?.manager?.keys && this.scene.manager.keys[DEBUG_SCENE]
