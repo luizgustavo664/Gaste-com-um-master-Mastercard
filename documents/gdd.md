@@ -62,7 +62,7 @@ DOCK. Tendências 2026 no setor financeiro. Disponível em: https://dock.tech/fl
 <!-- revisado por Luca-->
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2) 
-<!-- Seção 1.1.1.1 artefato 4 revisado por Dominique -->
+<!-- Seção 1.1.1.1 artefato 4 revisado por Dominique aa-->
 
 **Ameaça de Novos Entrantes:**
 A ameaça de novos entrantes no setor em que o jogo da Mastercard está inserido pode ser considerada baixa. Criar uma empresa que concorra diretamente com a Mastercard exige alto investimento em tecnologia, segurança cibernética e infraestrutura global de processamento de pagamentos (DOCK, 2024). 
@@ -222,6 +222,9 @@ BANCO CENTRAL DO BRASIL. Relatório de Economia Bancária. Disponível em: https
 ORGANISATION FOR ECONOMIC CO-OPERATION AND DEVELOPMENT (OCDE). Educação financeira. Disponível em: https://www.oecd.org/financial/education/
 . Acesso em: 27 mar. 2026.
 
+
+OSTERWALDER, Alexander et al. Value Proposition Canvas. Strategyzer. Disponível em: https://www.strategyzer.com
+. Acesso em: 27 mar. 2026.
 
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4) <!--Revisado por Luiz-->
