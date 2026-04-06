@@ -2,7 +2,7 @@ pages:
   stage: deploy
   script:
     - mkdir public
-    - cp -r SRC/Sprint03/public/* public
+    - cp -r src/Sprint03/public/* public
   artifacts:
     paths:
       - public
