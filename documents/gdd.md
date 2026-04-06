@@ -554,6 +554,8 @@ Personagem em pixel art para jogo 2D. Jovem profissional com cabelo cacheado cas
 
 <img src="./assets/imagenssecao3/celularInterface.png">
 
+[Link de acesso para Concept Art](https://drive.google.com/file/d/1_MpLhuDA86Q0yi2HaDxdtiCoEVCDw20X/view?usp=sharing)
+
 <br>Visual do celular
 
 Criado por: Gemini (Nano Banana)
