@@ -8,7 +8,7 @@ export default {
     width: WIDTH,
     height: HEIGHT,
     loader: {
-        maxParallelDownloads: 2  // Reduce to avoid HTTP/2 protocol errors
+        maxParallelDownloads: 1  // Reduce to 1 to avoid HTTP/2 protocol errors
     },
     // scenes serão atribuídas em main.js para evitar dependência circular
     scene: []
