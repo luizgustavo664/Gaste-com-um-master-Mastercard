@@ -501,6 +501,9 @@ Para tornar a experiência mais próxima da realidade, o jogo apresenta diferent
 
 # <a name="c2"></a>2. Visão Geral do Jogo (sprint 2) <!-- Seção 2 revisada por Luca após feedback da sprint 2 -->    
 <!-- Seção 2 artefato 3 revisado por Dominique -->
+
+<!-- Revisão artefato 3 -Arthur -->
+
 O objetivo desta seção é contextualizar a experiência do jogo, apresentando sua visão geral, incluindo objetivos, principais características, gênero, plataforma, número de jogadores e inspirações utilizadas na construção da proposta.
 
 ## 2.1. Objetivos do Jogo (sprint 2)
@@ -509,16 +512,16 @@ O objetivo geral do jogo é educar financeiramente o jogador por meio de situaç
 ## 2.2. Características do Jogo (sprint 2)
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
-O gênero do jogo foi feito a partir da combinação de alguns estilos, que tornam a experiência proposta mais completa. O jogo inclui elementos de simulação, pois retrata situações financeiras que podem ocorrer diariamente. Também apresenta características de puzzle e point and click, uma vez que o jogador interage com a interface através de escolhas feitas na tela para tomar decisões com base na análise de informações. Além disso, possui um caráter educacional, pois tem como objetivo ensinar conceitos de educação financeira no decorrer da experiência. Gaste como um Master também se aproxima do estilo deskjob, no qual o jogador cumpre atividades relacionadas a um ambiente de trabalho, recriando a rotina de um consultor financeiro que avalia situações de clientes.
+O gênero do jogo foi baseado na combinação de diferentes estilos que, juntos, constroem uma experiência educativa e interativa. O jogo possui elementos de simulação, pois representa situações financeiras do cotidiano, permitindo ao jogador vivenciar decisões reais de forma prática. Também apresenta características de point and click, já que a interação ocorre por meio de cliques na interface para analisar informações e escolher ações. Além disso, enquadra-se no estilo deskjob, simulando a rotina de trabalho de um consultor financeiro em um ambiente corporativo. Por fim, o jogo possui um forte caráter educacional, pois busca ensinar conceitos de educação financeira por meio da prática e do feedback das decisões.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
-O jogo foi desenvolvido para plataforma web, permitindo que seja acessado diretamente pelo navegador. A escolha dessa plataforma foi feita por conta da facilidade de acesso e principalmente pela possibilidade de alcançar o público-alvo de forma ampla, sem a necessidade de instalação de aplicativos. Esse tipo de formato traz alguns tipos de vantagem, sendo uma delas como proporcionar uma experiência muito mais interativa e acessível para os jogadores. 
+O jogo foi desenvolvido para plataforma web por meio do Phaser, permitindo que seja acessado diretamente pelo navegador. A escolha dessa plataforma foi feita por conta da facilidade de acesso e principalmente pela possibilidade de alcançar o público-alvo de forma ampla, sem a necessidade de instalação de aplicativos. Esse tipo de formato traz alguns tipos de vantagem, sendo uma delas como proporcionar uma experiência muito mais interativa e acessível para os jogadores. 
 
 ### 2.2.3. Número de jogadores (sprint 2)
 O jogo foi projetado para um único jogador, que assume o papel de um consultor financeiro responsável por analisar as solicitações de diferentes clientes. Durante a experiência, o jogador deve avaliar e entender as informações financeiras apresentadas e tomar decisões que podem impactar positivamente ou negativamente os indicadores como satisfação do cliente, risco de endividamento e reputação profissional. Desse jeito, a experiência se torna focada unicamente na tomada de decisão individual e no aprendizado contínuo do jogador.
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
-Unimos elementos de diferentes jogos para construir a base do Gaste como um Master. A principal inspiração foi Papers, Please, com foco na análise de informações e tomada de decisão. Também utilizamos Quarantine Zone como referência para a dinâmica de fila e avaliação sequencial de clientes. Além disso, a série Papa's Freezeria contribuiu com a ideia de execução prática após o pedido, onde o jogador precisa aplicar corretamente uma ação. Dessa forma, o jogo combina análise, fluxo de atendimento e execução, reforçando o aprendizado ativo.
+Unimos elementos de diferentes jogos como inspiração para o desenvolvimento de Gaste como um Master. A principal referência foi Papers, Please, especialmente pelo estilo de análise e tomada de decisão. Também nos inspiramos em Quarantine Zone pela dinâmica de atendimento em fila e avaliação de personagens. Além disso, a série Papa's Freezeria serviu como referência para a interação com pedidos de clientes em um ambiente de trabalho. Essas inspirações ajudaram a definir o estilo e a proposta geral do jogo.
 
 # <a name="c3"></a>3. Game Design (sprints 2 e 3)
 
@@ -541,25 +544,217 @@ O principal recurso disponível no aparelho é a função de guia informativo, c
 Visualmente, o personagem é representado como um jovem adulto com cabelo cacheado, óculos de grau e traje formal, reforçando sua identidade profissional dentro do ambiente bancário.<br>
 <img src="./assets/imagenssecao3/personagemNeutro.png">
 
+<br>Consultor
+
 Criado por: Gemini (Nano Banana)
+
 Prompt para desenvolvimento do personagem:
+
 Personagem em pixel art para jogo 2D. Jovem profissional com cabelo cacheado castanho escuro, pele morena clara e óculos retangulares. Ele está vestindo um terno preto, camisa branca e gravata vermelha. Expressão facial neutra, visão frontal. Estilo retrô de pixel art semelhante a jogos clássicos de RPG. Contorno limpo, sombreamento simples e pixels consistentes. Personagem centralizado, fácil de reconhecer em interface de jogo. Escala de sprite 32x32 ou 64x64, fundo transparente.
 
 <img src="./assets/imagenssecao3/celularInterface.png">
+
 <br>Visual do celular
 
+Criado por: Gemini (Nano Banana)
+
+Uma imagem de pixel art no estilo retro de 8 bits ou 16 bits de um smartphone, parecida com image_0.png, com o visor exibindo um "Menu de Conta de Cartão de Crédito". O topo da tela mostra o horário "12:30", a barra de sinal e um logotipo de bandeira de cartão (laranja/amarelo) no canto superior direito, tudo em pixel art. Abaixo, há quatro botões de opção, cada um com um ícone e texto correspondente: O primeiro botão é verde e tem um ícone de um cartão de crédito amarelo e o texto "Crédito". O segundo botão é azul claro e tem um ícone de um cartão de crédito amarelo com uma marca de seleção verde e o texto "Débito". O terceiro botão é laranja e tem um ícone de um cartão de crédito verde com um símbolo de Wi-Fi e o texto "Pré-pago". O quarto botão é vermelho e tem um ícone de um monte de moedas de ouro com uma seta vermelha apontando para cima e o texto "Juros". O fundo do visor é um degradê de azul pixelado. O smartphone em si tem um corpo preto pixelado com um botão central na parte inferior. A estética geral é limpa, colorida e evocativa de jogos de console clássicos.
+
+<br>Visual do livro
+
+Criado por: Gemini (Nano Banana)
+
+Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como jogos clássicos de RPG), para a capa de um livro de fantasia. A cena mostra um jovem aventureiro com uma armadura pixelada e uma espada brilhante, de pé no topo de uma colina gramada pixelada. Ele olha para um vasto mundo de fantasia com um castelo flutuante pixelado ao longe e um céu de degradê azul pixelado com nuvens quadradas. O estilo de arte usa uma paleta de cores vibrantes, mas limitada. O título do livro 'A Lenda do Cristal Pixelado' está em letras de pixel art brancas e com contorno, localizadas na parte inferior da capa. O nome do autor 'Lucas Silva' está em letras menores de pixel art na parte superior."
 ### 3.2.2 Non-Playable Characters (NPCs)
 <!--Revisado por Dominique-->
 
-| NPC | Perfil / Conceito | Diálogo | Salário | Saldo | Item Desejado | Valor | Classe Financeira | Mecânica Ensinada | Diferencial de Gameplay | Sprite |
-|-----|--------------------|---------|---------|-------|----------------|-------|-------------------|-------------------|--------------------------|---------------|
-| Carlos | Consumidor doméstico com renda limitada | "Consultor, me ajude! Comprei uma geladeira nova e preciso saber como parcelar ela, pois no momento não tenho fundos suficientes para pagar agora." | 2500 | 300 | Geladeira Electrolux | 2300 | Baixa renda com compra essencial | Parcelamento e juros | Ensina a controlar parcelas e juros | <img src="./assets/imagenssecao3/personagemDeficiente.png"> |
-| Marcos | Consumidor indeciso pós-compra | "Socorro! Fiz o investimento em um fogão novo e não sei se foi uma boa decisão…" | 3000 | 400 | Fogão 4 Bocas | 500 | Renda média com dúvida financeira | Avaliação de decisão | Ensina a julgar compras já feitas |<img src="./assets/imagenssecao3/personagemCego.png"> |
-| Jéssica | Mãe responsável com orçamento apertado | "Preciso de ajuda… meus filhos precisam de material escolar e roupas, mas o dinheiro nunca parece suficiente." | 2500 | 600 | Material e roupas | 750 | Renda limitada familiar | Prioridades financeiras | Ensina análise de necessidade vs orçamento | <img src="./assets/imagenssecao3/personagemMulher2.png"> |
-| Julia | Profissional estável planejando futuro | "Quero comprar um apartamento, mas tenho medo de me apertar todo mês." | 6000 | 25000 | Apartamento | 300000 | Classe média planejadora | Planejamento longo prazo | Ensina financiamento e comprometimento de renda | <img src="./assets/imagenssecao3/personagemMulher.png"> |
-| Roberto | Estagiário iniciante | "Preciso de um tênis novo… mas a grana é curta." | 1500 | 500 | Tênis | 400 | Baixa renda iniciante | Consumo consciente | Ensina custo-benefício e prioridade | <img src="./assets/imagenssecao3/personagemMexicano.png"> |
-| Mariana | Consumidora prática e impulsiva | "Quero um smartwatch… mas teria que parcelar. Vale a pena?" | 2800 | 350 | Smartwatch | 1500 | Classe média consumidora | Crédito vs poupança | Ensina riscos do parcelamento | <img src="./assets/imagenssecao3/personagemAndrogena.png"> |
-| Dante | Artista freelancer | "Minha banda conseguiu show… mas preciso de um amplificador e posso ficar sem dinheiro." | 1800 (variável) | 700 | Amplificador | 650 | Renda variável | Investimento vs gasto | Ensina reserva financeira e capital de giro | <img src="./assets/imagenssecao3/personagemEmo.png">|
+---
+
+#### Marcos
+**Perfil:** Consumidor indeciso com renda média
+
+**Aprendizado:** Diferença entre débito e crédito
+
+**Decisão correta:** NÃO parcelar — tinha saldo suficiente para pagar à vista
+
+<img src="./assets/imagenssecao3/personagemCego.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroMarcos.png" width="40%">
+
+**Diálogo de entrada:**
+> Oi, meu nome é Marcos.
+> Meu fogão quebrou e encontrei um novo por R$ 500,00.
+> Tenho o dinheiro para pagar à vista, mas pensei em parcelar.
+> Você acha que eu devo parcelar essa compra?
+
+**✅ Caminho correto (NÃO parcelar):**
+> Faz sentido… melhor pagar tudo de uma vez.
+> Assim eu não crio nenhuma dívida.
+> Resolvo isso agora e sigo tranquilo.
+> Foi uma decisão mais simples e segura.
+
+**❌ Caminho incorreto (SIM parcelar):**
+> Entendi… assim eu não gasto tudo agora.
+> Mas vou ficar com parcelas sem precisar…
+> Acho que acabei complicando algo que era simples.
+> Talvez não tenha sido a melhor escolha…
+
+---
+
+#### Jéssica
+**Perfil:** Mãe solo com orçamento apertado
+
+**Aprendizado:** Uso de cartão pré-pago para controle de gastos
+
+**Decisão correta:** SIM — usar o cartão pré-pago para não perder o controle do orçamento
+
+<img src="./assets/imagenssecao3/personagemJessica.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJessica.png" width="40%">
+
+**Diálogo de entrada:**
+> Oi… eu sou a Jéssica. Eu cuido da casa e dos meus filhos sozinha.
+> Eu preciso comprar material escolar para eles, vai dar cerca de R$ 300,00.
+> Esse valor é exatamente o que eu tenho disponível esse mês.
+> Eu estou tentando não me desorganizar… porque qualquer erro pode me apertar depois.
+> Pensei em usar o cartão pré-pago com esse valor que a escola do meu filho forneceu, para não correr o risco de gastar mais do que posso.
+> Você acha que faz sentido usar o cartão pré-pago nesse caso?
+
+**✅ Caminho correto (SIM ao pré-pago):**
+> Entendi… assim eu limito exatamente o quanto posso gastar.
+> Isso me ajuda a não sair do controle, mesmo usando todo o valor.
+> Evito gastar além do que eu tenho.
+> Nesse caso, o cartão pré-pago me dá mais segurança.
+
+**❌ Caminho incorreto (NÃO usar pré-pago):**
+> Certo… então eu não uso o cartão pré-pago.
+> Mas assim eu fico mais sujeita a perder o controle do valor…
+> Como meu orçamento está bem justo, qualquer erro pode me prejudicar.
+> Acho que nesse caso eu deveria ter buscado mais controle.
+
+---
+
+#### Roberto
+**Perfil:** Jovem com renda baixa e orçamento justo
+
+**Aprendizado:** Priorização de gastos dentro do orçamento
+
+**Decisão correta:** NÃO comprar — o valor do tênis ultrapassa o saldo disponível e não é uma necessidade
+
+<img src="./assets/imagenssecao3/personagemMexicano.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroRoberto.png" width="40%">
+
+**Diálogo de entrada:**
+> Vi um tênis de R$ 400,00 que gostei muito.
+> Mas tenho só R$ 200,00 sobrando.
+> Não é uma necessidade agora.
+> Você acha que eu devo comprar?
+
+**✅ Caminho correto (NÃO comprar):**
+> É… melhor segurar.
+> Tenho outras prioridades.
+> Posso comprar depois com mais tranquilidade.
+> Foi mais consciente esperar.
+
+**❌ Caminho incorreto (SIM comprar):**
+> Boa… eu pego agora.
+> Mas vou ficar sem dinheiro depois…
+> Acho que coloquei vontade na frente do essencial.
+> Talvez eu devesse pensar melhor…
+
+---
+
+#### Carlos
+**Perfil:** Consumidor doméstico planejando compra grande
+
+**Aprendizado:** Planejamento financeiro e adiamento de compra
+
+**Decisão correta:** SIM adiar — parcelar comprometeria o orçamento por vários meses sem necessidade imediata
+
+<img src="./assets/imagenssecao3/personagemDeficiente.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroCarlos.png" width="40%">
+
+**Diálogo de entrada:**
+> Oi, consultor… eu estou tentando organizar melhor minhas finanças.
+> Eu vi uma geladeira por R$ 1.200,00, mas no momento tenho só R$ 300,00 disponíveis.
+> Eu até conseguiria parcelar no crédito… mas isso ia comprometer meu orçamento nos próximos meses.
+> Não é uma compra urgente agora, ainda dá pra segurar um pouco.
+> Eu estava pensando em esperar e me planejar melhor antes de comprar.
+> Você acha que eu devo adiar essa compra por enquanto?
+
+**✅ Caminho correto (SIM adiar):**
+> Faz sentido… assim eu consigo me organizar antes de assumir esse gasto.
+> Posso juntar o dinheiro e evitar parcelamentos desnecessários.
+> Isso me dá mais controle sobre o meu orçamento.
+> Nesse caso, planejar antes foi a melhor escolha.
+
+**❌ Caminho incorreto (NÃO adiar):**
+> Entendi… então eu compro agora mesmo.
+> Mas isso vai me deixar comprometido com parcelas por vários meses…
+> Acho que estou antecipando uma compra sem estar preparado.
+> Talvez eu devesse ter me planejado melhor antes.
+
+---
+
+#### Alex
+**Perfil:** Profissional com boa renda mas sem reserva de emergência
+
+**Aprendizado:** Comprometimento da renda futura e segurança financeira
+
+**Decisão correta:** NÃO comprar — sem reserva de emergência, qualquer imprevisto colocaria as finanças em risco
+
+<img src="./assets/imagenssecao3/personagemAndrogena.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroAlex.png" width="40%">
+
+**Diálogo de entrada:**
+> Quero comprar um smartwatch de R$ 1.650,00.
+> Tenho renda para pagar.
+> Mas não tenho reserva de emergência.
+> Você acha que eu devo comprar agora?
+
+**✅ Caminho correto (NÃO comprar):**
+> Faz sentido esperar.
+> Melhor construir uma reserva primeiro.
+> Assim fico mais segura.
+> Foi uma escolha mais equilibrada.
+
+**❌ Caminho incorreto (SIM comprar):**
+> Consigo pagar sem problema.
+> Mas fico sem nenhuma segurança.
+> Estou assumindo risco desnecessário.
+> Talvez não seja a melhor decisão…
+
+---
+
+#### Júlia
+**Perfil:** Microempreendedora do ramo de alimentação
+
+**Aprendizado:** Avaliação de financiamento e impacto das parcelas no orçamento
+
+**Decisão correta:** SIM investir — a chapa é um investimento produtivo que pode aumentar a renda do negócio
+
+<img src="./assets/imagenssecao3/personagemJulia.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJulia.png" width="40%">
+
+**Diálogo de entrada:**
+> Tenho um negócio de lanches.
+> Quero comprar uma chapa de R$ 3.500,00.
+> Parcelas de R$ 350,00.
+> Isso pode aumentar minha renda.
+> Devo investir agora?
+
+**✅ Caminho correto (SIM investir):**
+> Entendi… isso é um investimento.
+> Pode aumentar minha produção.
+> Não é um gasto, é uma ferramenta.
+> Faz sentido assumir esse investimento.
+
+**❌ Caminho incorreto (NÃO investir):**
+> Posso esperar…
+> Mas isso pode atrasar meu crescimento.
+> Acho que posso estar perdendo uma oportunidade.
+> Talvez eu devesse avaliar melhor isso…
+
+---
+
+#### Kátia
+**Perfil:** Chefe do consultor, personagem guia do tutorial
+
+**Aprendizado:** Apresenta as mecânicas do jogo e contextualiza o ambiente de trabalho
+
+<img src="./assets/imagenssecao4/chefeKatia.png" width="20%"> <img src="./assets/imagenssecao3/fichas/quadroKatia.png" width="40%">
 
 Referências:
 Carlos
@@ -698,6 +893,7 @@ Esses sistemas podem ser considerados para versões futuras caso haja expansão 
 
 <img src="./assets/imagenssecao3/diagramaDeCenas.png">   <!-- Revisado por Luiz Gustavo, Arthur e Dominique-->
 *O Diagrama explicando e detalhando oque foi implementado nessa sprint.
+[Link de acesso para Concept Art](https://drive.google.com/file/d/1aqvDm7jAUwzTprkn6U1UC91xhmxUxTZn/view?usp=sharing)
 
 <!--<img src="./assets/imagenssecao3/diagramaDeCenas2.jpeg">
 * ##EXTRA Wireframe mostrando o fluxo de decisões do jogador no jogo.-->
