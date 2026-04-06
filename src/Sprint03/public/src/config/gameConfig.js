@@ -7,6 +7,9 @@ export default {
     pixelArt: true,
     width: WIDTH,
     height: HEIGHT,
+    loader: {
+        maxParallelDownloads: 2  // Reduce to avoid HTTP/2 protocol errors
+    },
     // scenes serão atribuídas em main.js para evitar dependência circular
     scene: []
 };
