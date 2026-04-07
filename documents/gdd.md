@@ -1885,21 +1885,20 @@ Os utilitários em `utils/` garantem a integridade lógica do sistema:
 
 # <a name="c5"></a>5. Testes
 
-## 5.1. Casos de Teste (sprints 2 a 4)
-<!--5.1 revisado por Rafael M-->
+# 5.1 Casos de Teste (Sprints 2 a 4)
 
-Casos de teste são descrições organizadas de situações usadas para verificar se um sistema está funcionando corretamente. Eles definem uma condição inicial, uma ação que deve ser realizada e o resultado esperado, garantindo que cada funcionalidade cumpra o que foi planejado e ajudando a identificar possíveis erros antes de ter lançado a versão final do jogo
+Casos de teste são descrições organizadas de situações usadas para verificar se um sistema está funcionando corretamente. Eles definem uma condição inicial, uma ação a ser realizada e o resultado esperado, garantindo que cada funcionalidade cumpra o planejado e ajudando a identificar possíveis erros antes da versão final do jogo.
 
-\# | pré-condição | descrição do teste | pós-condição 
---- | --- | --- | --- 
-1 | Posicionar o jogo na tela de abertura | Testar botão (configurações) da tela de início | Jogo deve transicionar para a tela “em desenvolvimento”
-2 | Jogo deve estar posicionado na tela de desenvolvimento | Clicar no botão “Voltar” da tela de desenvolvimento para ver se está funcional | Jogo deve voltar para a tela inicial
-3 | Posicionar jogo na tela inicial novamente | Ver se botão “Jogar” está completamente funcional | Jogo deve ir diretamente para a cutscene 
-4 | Tela de cutscene deve estar rodando| Testar botão de "pular" a cutsecene |Jogo deve ir para uma tela preta com "tutorial" escrito no meioe diretamente para a tela de mecânicas e o diálogo de tutorial deve aparecer, com explicações de como o jogo funciona e como usar cada mecânica
-5 | Deve estar na tela de analisar a proposta do cliente | Arrastar o cartão para a maquininha do cenário da tela | Aparecer uma tela pop-up com descrições financeiras do cliente e uma opção de aprovar ou reprovar o gasto
-6 | Tela de mecânicas gerais | Testar a mecânica do zoom para ver se está funcional | Um zoom nos gastos do clinete deveria ser implementado
-7 | Estar no zoom com as informações do cliente | Testar se quando clicar fora é funcional | Deveria voltar a tela geral de mecânicas junto com as informações do cliente
-8 | Posicionar na tela geral das mecânicas | Testar se o botão de aprovação está funcional | Caso esteja, o "chefe" deveria falar palavras inspiradoras e que o usuário acertou. Caso contrário, deveria incentivar o jogador a acertar da próxima.
+| # | Pré-condição | Descrição do teste | Pós-condição |
+|---|-------------|-------------------|--------------|
+| 1 | Jogo na tela inicial | Testar o botão de configurações | Jogo deve transicionar para a tela “em desenvolvimento” |
+| 2 | Jogo na tela “em desenvolvimento” | Clicar no botão “Voltar” | Jogo deve retornar para a tela inicial |
+| 3 | Jogo na tela inicial | Testar o botão “Jogar” | Jogo deve iniciar a cutscene |
+| 4 | Cutscene em execução | Testar botão de pular cutscene | Jogo deve avançar diretamente para a tela de tutorial, iniciando as explicações das mecânicas |
+| 5 | Tela de análise do cliente aberta | Arrastar o cartão até a maquininha | Deve abrir um pop-up com dados financeiros do cliente e opções de decisão |
+| 6 | Tela de análise do cliente aberta | Testar a mecânica de zoom | O sistema deve ampliar as informações financeiras do cliente |
+| 7 | Tela em modo de zoom | Clicar fora da área ampliada | O sistema deve retornar à visualização normal da tela |
+| 8 | Tela de decisão ativa | Testar botão de aprovação/reprovação | O sistema deve exibir feedback indicando se a decisão foi correta ou incorreta |
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
