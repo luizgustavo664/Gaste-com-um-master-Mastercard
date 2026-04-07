@@ -4,6 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spend_Like_a_Master</title>
+    <script>
+        // GitLab Pages normalmente publica em subpath (ex: /2026-1a/t24/g03/).
+        // Se o usuário acessar sem a barra final (ex: /2026-1a/t24/g03),
+        // URLs relativas como "assets/..." podem resolver para o diretório errado.
+        (function ensureTrailingSlash() {
+            const { pathname, search, hash } = window.location;
+            const lastSegment = pathname.split('/').filter(Boolean).pop() || '';
+            const isLikelyFile = lastSegment.includes('.');
+
+            if (!isLikelyFile && !pathname.endsWith('/')) {
+                window.location.replace(pathname + '/' + search + hash);
+            }
+        })();
+    </script>
     <!-- load Phaser as a classic script so it defines global Phaser -->
     <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
     <script type="module">

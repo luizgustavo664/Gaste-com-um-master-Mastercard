@@ -2,6 +2,17 @@
 // Phaser é fornecido globalmente pelo script carregado no HTML
 import gameConfig from './config/gameConfig.js';
 
+// GitLab Pages publica o site em um subpath (ex: /grupo/projeto/).
+// Calcular o baseURL a partir do caminho do próprio módulo evita hardcode ("/2026-1a/t24/g03/")
+// e garante que os assets sejam buscados no lugar certo em produção.
+//
+// `import.meta.url` aqui aponta para ".../<subpath>/src/main.js", então ".." é a raiz publicada.
+const pagesBaseURL = new URL('../', import.meta.url).toString();
+gameConfig.loader = {
+    ...gameConfig.loader,
+    baseURL: pagesBaseURL
+};
+
 // cenas principais
 import Boot from './scenes/Boot.js';
 import MenuInicial from './scenes/MenuInicial.js';
