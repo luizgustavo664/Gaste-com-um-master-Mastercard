@@ -24,6 +24,10 @@ export default class MenuInicial extends Phaser.Scene {
         if (!this.textures.exists('botaoDicasMenu')) {
             this.load.image('botaoDicasMenu', 'assets/images/ui/botaoDicas.png');
         }
+
+        if (!this.cache.audio.exists('musicaFundo')) {
+            this.load.audio('musicaFundo', 'assets/audio/musicaDeFundo.mp3');
+        }
     }
 
     create() {
