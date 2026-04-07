@@ -901,146 +901,179 @@ Esses sistemas podem ser considerados para versões futuras caso haja expansão 
 
 ## 3.6. Regras do jogo (sprint 3)
 
-1. Objetivo do Jogo 
-- O jogador assume o papel de um consultor financeiro e deve orientar clientes na tomada de decisões financeiras responsáveis, buscando equilibrar:
-    - Satisfação do cliente
-    - Risco de endividamento
-    - Sustentabilidade financeira
-- O objetivo é concluir os 5 dias de consultoria com reputação positiva e risco controlado.
- 
-2. Estrutura Geral
-- O jogo é dividido em 5 dias de atendimento.
-- A cada dia, há uma fila de clientes (NPCs).
-- Cada cliente apresenta um cenário financeiro podendo envolver: 
-    - compras
-    - dívidas
-    - parcelamentos
-    - investimentos
-    - gestão de gastos
-- O jogador analisa os dados e toma uma decisão.
-- O sistema calcula os impactos automaticamente e apresenta um feedback educativo explicando o resultado.
 
-3. Regras Financeiras
-- Débito
-    - Só pode ser utilizado se houver saldo suficiente.
-    - Não gera juros.
-    - Reduz saldo imediatamente.
-- Crédito à vista
-    - Pode ser usado dentro do limite de crédito.
-    - Pode gerar juros se não houver pagamento integral.
-    - Afeta o risco de endividamento.
-- Parcelamento
-    - Divide valor em parcelas.
-    - Aplica juros conforme taxa definida.
-    - Aumenta comprometimento de renda.
-- Adiamento
-    - Mantém saldo atual.
-    - Pode reduzir satisfação do cliente.
-    - Pode ser indicado em caso de risco elevado.
- 
-4. Regras de Atendimento
-- Os clientes são atendidos em ordem FIFO.
-- Cada cliente possui um cenário financeiro que influencia nas decisões do jogo:
-    - renda mensal
-    - saldo disponível
-    - limite de crédito
-    - dívidas existentes
-    - composição de gastos (moradia, alimentação, lazer, transporte, dívidas)
-- Essas informações são exibidas ao jogador durante o atendimento para permitir análise financeira antes da tomada de decisão.
-- O jogador pode:
-    - Aprovar
-    - Recusar
-- Cada decisão ativa cálculo automático.
+## Objetivo do Jogo
 
-5. Sistema de Risco Financeiro
-Indica o nível de exposição do cliente a problemas financeiros com base nas decisões tomadas.
-- O jogo calcula o nível de risco de endividamento do cliente com base em fatores como:
-    - comprometimento da renda
-    - valor da dívida
-    - taxa de juros
-    - uso do crédito
-- O risco pode ser classificado em quatro níveis:
-    - Baixo risco
-        - gastos dentro de uma proporção segura da renda 
-        - uso controlado do crédito
-    - Médio risco
-        - parte significativa da renda comprometida
-        - uso moderado de crédito ou parcelamentos
-    - Alto risco
-        - grande parte da renda comprometida
-        - dependência frequente de crédito
-    - Risco crítico
-        - renda muito comprometida
-        - dívidas elevadas ou juros muito altos
-        - alta probabilidade de endividamento
-- Quanto maior o risco, maior o impacto negativo nas decisões.
- 
-6. Sistema de Indicadores
-- O jogo possui três indicadores principais:
-        - Saldo / Caixa
-            - Atualizado conforme decisão.
-        - Satisfação do Cliente
-            - Aumenta quando a solução é adequada.
-            - Diminui quando a decisão prejudica o cliente.
-        - Reputação do Consultor
-            - Sobe quando decisões são financeiramente responsáveis.
-            - Cai quando decisões geram risco elevado.
- 
-7. Progressão do Jogo
-- Cada novo dia aumenta a complexidade:
-    - Juros maiores
-    - Clientes mais complexos
-    - Situações envolvendo microempreendedores
-- Novos cenários são desbloqueados conforme avanço.
+O jogador assume o papel de um consultor financeiro responsável por orientar clientes na tomada de decisões.
 
-8. Regras de Penalidade
-- Se risco atingir nível crítico → alerta.
-- Se reputação chegar a zero → penalidade ou reinício do dia.
-- Se satisfação for muito baixa → reputação reduzida.
+O sucesso no jogo é definido pelo equilíbrio entre duas variáveis:
 
-9. Bonificação
-- O jogador pode receber recompensas quando:
-    - Mantém risco baixo
-    - Mantém alta satisfação média
-    - Conclui o dia sem erros graves
-- Recompensas possíveis:
-    - Aumento de reputação
-    - Itens de customização
-    - Pontuação bônus
+- Satisfação do cliente  
+- Reputação do consultor  
 
-10. Barra de Progressão
-- O jogo possui uma barra de progressão que representa o desempenho do jogador ao longo de cada dia de atendimento.
-- A barra começa vazia no início do dia e é preenchida conforme o jogador toma decisões corretas durante os atendimentos.
-- Cada decisão correta preenche 20% da barra. Decisões incorretas não aumentam o progresso.
-- Conforme a barra é preenchida, sua cor muda gradualmente para indicar o desempenho do jogador:
-    - 20% – Vermelho
-    - 40% – Amarelo escuro
-    - 60% – Amarelo claro
-    - 80% – Verde claro
-    - 100% – Verde
-- Ao final do dia, o nível de preenchimento da barra influencia a pontuação e as bonificações recebidas pelo jogador.
+O jogo é concluído com sucesso quando o jogador finaliza os **3 dias de atendimento** mantendo:
+- reputação maior que zero  
+- boa taxa de decisões corretas ao longo dos atendimentos  
 
-11. Feedback Educativo
-- Após cada decisão, o jogo apresenta um feedback explicativo que mostra:
-    - se a decisão foi adequada ou não
-    - como os juros impactaram o resultado
-    - qual seria a alternativa financeira mais adequada
-- Esse feedback reforça o aprendizado de educação financeira.
+---
 
-12. Sistema de Customização
-- O jogador pode personalizar o personagem consultor alterando elementos visuais como:
-    - roupas
-    - acessórios
-- A customização pode ser desbloqueada com recompensas obtidas durante o jogo.
+## Estrutura do Jogo
 
-13. Encerramento do Dia
-- Ao final do dia:
-    - É exibido um resumo:
-    - Decisões tomadas
-    - Impacto financeiro
-    - Aprendizado aplicado
-- O contador de dias é atualizado.
-- O próximo dia é desbloqueado.
+O jogo é dividido em **3 dias de atendimento**.
+
+Para cada dia:
+- Existe uma fila de clientes organizada em ordem FIFO  
+- Cada cliente apresenta um cenário financeiro com dados específicos  
+- O jogador deve tomar uma decisão binária:
+  - Aprovar  
+  - Recusar  
+
+Após cada decisão:
+- O sistema processa automaticamente os impactos nos indicadores  
+
+---
+
+## Regras de Atendimento
+
+Para cada cliente, o jogador recebe:
+
+- renda mensal  
+- saldo disponível  
+- limite de crédito  
+- dívidas existentes  
+- composição de gastos  
+
+**Regra de decisão:**
+- Decisões são consideradas adequadas quando respeitam a capacidade financeira do cliente e evitam decisões que possam gerar prejuízo ou descontrole financeiro  
+
+---
+
+## Regras Financeiras
+
+### Débito
+- Condição: saldo disponível suficiente para cobrir o valor da transação  
+- Efeito:
+  - redução imediata do saldo  
+  - não gera juros  
+
+---
+
+### Crédito Pré-pago
+- Condição: utilização limitada ao valor previamente disponível  
+- Efeito:
+  - não permite gasto acima do valor disponível  
+  - não gera juros  
+  - auxilia no controle de gastos  
+
+---
+
+### Crédito (com incidência de juros)
+- Condição: utilização dentro do limite de crédito  
+- Efeito:
+  - permite consumo sem saldo imediato  
+  - pode gerar juros  
+  - aumenta o custo total da compra  
+
+---
+
+### Juros
+- Representam o custo adicional do uso do crédito  
+
+**Regra de impacto:**
+- aumentam o valor total pago em uma transação  
+- devem ser considerados na tomada de decisão  
+
+---
+
+## Sistema de Indicadores
+
+O jogo possui dois indicadores principais:
+
+### Satisfação do Cliente
+- Aumenta quando a decisão atende o objetivo do cliente de forma adequada  
+- Diminui quando a decisão frustra o cliente  
+
+### Reputação do Consultor
+- Aumenta com decisões corretas e financeiramente responsáveis  
+- Diminui com decisões inadequadas  
+
+---
+
+## Progressão do Jogo
+
+A cada novo dia:
+
+- Os cenários se tornam mais complexos  
+- Os clientes apresentam situações financeiras mais desafiadoras  
+- São introduzidos casos mais avançados  
+
+---
+
+## Regras de Penalidade
+
+- Se a reputação chegar a zero → o dia pode ser reiniciado  
+- Se a satisfação média for muito baixa → a reputação é reduzida  
+
+---
+
+## Regras de Bonificação
+
+Ao final de cada dia, o jogador recebe uma recompensa baseada no seu desempenho.
+
+**Critério:**
+- Quanto maior o número de decisões corretas, maior a recompensa  
+
+**Forma de recompensa:**
+- valor em dinheiro dentro do jogo (saldo)  
+
+Essa mecânica reforça o conceito de planejamento financeiro e tomada de decisão consistente.
+
+---
+
+## Sistema de Progressão Diária
+
+- O progresso do dia é determinado pela quantidade de decisões corretas  
+- Decisões corretas aumentam o desempenho geral do dia  
+- Decisões incorretas não contribuem para o progresso  
+
+---
+
+## Barra de Progresso
+
+A barra de progresso funciona como um indicador visual de desempenho.
+
+- Representa o nível de acerto do jogador ao longo do dia  
+- É atualizada conforme as decisões são tomadas  
+- Não interfere diretamente nos cálculos do jogo  
+
+**Função:**
+- auxiliar o jogador a entender se está tomando boas decisões  
+
+---
+
+## Feedback do Sistema
+
+Após cada decisão, o sistema apresenta:
+
+- avaliação da decisão (correta ou incorreta)  
+- impacto financeiro  
+- explicação educativa  
+
+O feedback tem função exclusivamente educativa e não altera diretamente os indicadores.
+
+---
+
+## Encerramento do Dia
+
+Ao final de cada dia:
+
+- é exibido um resumo com:
+  - decisões tomadas  
+  - impacto financeiro  
+  - desempenho geral  
+
+- o jogador recebe sua recompensa  
+- o próximo dia é desbloqueado  
 
 
 
@@ -1049,28 +1082,79 @@ Indica o nível de exposição do cliente a problemas financeiros com base nas d
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
-Arraste do cartão: O jogador consegue arrastar o cartão do cliente para dentro da
-maquininha para fazer a efetuação de um pagamento.
+## Visão Geral
 
-<!--img src="documents/assets/mecanicas-secao3/mec-arraste.png">-->
-  
-Celular: O celular é a ferramenta que ajuda o jogador a entender as opções disponíveis e tomar decisões conscientes durante as fases. Sempre que surgir uma situação financeira, o jogador poderá usar o celular para consultar explicações rápidas sobre cada forma de pagamento e seus impactos. Na tela de mecânicas, aparecem as opções de Crédito, Débito, Pré-pago e Juros. Ao tocar em cada botão, o jogador recebe uma explicação clara sobre como aquela opção funciona, quando é mais indicada e quais podem ser suas consequências. O botão Crédito explica sobre compras parceladas e a possibilidade de cobrança de juros. O débito mostra que o valor sai diretamente do saldo disponível. O Pré-pago apresenta a ideia de gastar apenas o valor previamente carregado. Já a opção Juros explica o que acontece quando há atraso ou uso excessivo do crédito.
+As mecânicas do jogo definem as formas de interação do jogador com o sistema, permitindo analisar informações, tomar decisões e avançar no atendimento dos clientes.
 
-<!--<img src="documents/assets/mecanicas-secao3/mec-celular.png"> -->
-Lupa: O jogador consegue usar a lupa para observar o erro de uma decisão e ter uma observação maior a partir do uso da notificação do celular.
+As mecânicas estão estruturadas no formato:
+**Entrada (Input) → Processamento (Sistema) → Saída (Output)**
 
-<!--<img src="documents/assets/mecanicas-secao3/mec-lupa.png"> -->
-Zoom: O jogador consegue inspecionar os dados do cliente para conferir com maior clareza suas informações e melhor visibilidade.
+---
 
-<!--<img src="documents/assets/mecanicas-secao3/mec-zoom.png"> -->
-Escolha de decisão: O jogador consegue aprovar a decisão do cliente como certa ou errada.
+## Mecânicas Principais
 
-<!--<img src="documents/assets/mecanicas-secao3/mec-escolha.png"> -->
-Sistema do fim do dia: O jogador consegue ver sua devida pontuação após passar por todos os clientes do dia, sendo visível se ajudou ou não o cliente, quantos foram ajudados e dinheiro ganho.
+| Mecânica | Entrada (Input) | Processamento (Sistema) | Saída (Output) |
+|----------|----------------|-------------------------|----------------|
+| Arraste do Cartão | Clique e arrastar o cartão até a maquininha | O sistema detecta a interação e valida o acionamento | A interface de dados do cliente é exibida |
+| Escolha de Decisão | Clique em botão de aprovar ou recusar | O sistema avalia a decisão com base no cenário do cliente | Atualização dos indicadores + exibição de feedback |
+| Inspeção de Dados (Zoom) | Clique na área de dados do cliente | O sistema amplia a interface selecionada | Exibição detalhada das informações financeiras |
+| Avanço de Diálogo | Pressionar tecla espaço | O sistema avança o estado do diálogo | Próxima fala do NPC é exibida |
+| Interação por Clique | Clique em elementos interativos da tela | O sistema identifica o elemento selecionado | Execução da ação correspondente |
+| Sistema de Fim de Dia | Conclusão dos atendimentos | O sistema calcula o desempenho do jogador | Exibição de resumo com resultados e recompensa em dinheiro |
 
-Clique: O jogador consegue interagir com certos objetos ao clicar na tela.
+---
 
-Apertar espaço para avançar diálogos: Com isso, o jogador pode ler os diálogos com calma e pular quando quiser.
+## Mecânicas de Apoio ao Jogador
+
+### Celular (Sistema Educativo)
+
+**Entrada (Input):**
+- Clique para abrir o celular  
+- Seleção de opções (Crédito, Débito, Pré-pago, Juros)
+
+**Processamento (Sistema):**
+- O sistema carrega conteúdos educativos associados à opção selecionada  
+
+**Saída (Output):**
+- Exibição de explicações sobre funcionamento e impactos financeiros  
+
+**Observação:**
+- Não altera diretamente os indicadores do jogo  
+
+---
+
+## Mecânicas do Ambiente (Fim de Dia)
+
+Essas mecânicas são desbloqueadas ao final do dia de atendimento.
+
+| Mecânica | Entrada (Input) | Processamento (Sistema) | Saída (Output) |
+|----------|----------------|-------------------------|----------------|
+| Computador (Gestão de Gastos) | Clique no computador | O sistema carrega os dados financeiros do personagem | Exibição de gastos da casa (ex: água, luz) |
+| Calendário (Progressão) | Clique no calendário | O sistema valida o fim do dia atual | Avanço para o próximo dia |
+| Guarda-roupa (Minigames) | Clique no guarda-roupa | O sistema inicia um minigame | Acesso a atividades secundárias |
+
+---
+
+## Regras de Interação e Estados
+
+- O arraste do cartão só pode ocorrer durante o atendimento de um cliente  
+- A decisão só pode ser tomada após a visualização dos dados  
+- O feedback é exibido apenas após uma decisão  
+- O avanço de diálogo é controlado pelo jogador  
+- As mecânicas do ambiente só ficam disponíveis ao final do dia  
+- O próximo dia só pode ser acessado após interação com o calendário  
+
+---
+
+## Considerações
+
+As mecânicas foram projetadas para:
+
+- garantir interação simples e intuitiva  
+- permitir análise antes da tomada de decisão  
+- reforçar o aprendizado por meio de feedback e suporte educativo  
+- integrar o desempenho do jogador com a progressão do jogo  
+
 
 
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4) <!-- Reito por Arthur, Revisado por Luiz->
