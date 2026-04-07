@@ -13,7 +13,7 @@ export default class Boot extends Phaser.Scene {
     preload() {
         // carrega imagens e áudios usados por várias cenas
         // fazer isso aqui evita erros de "Texture key already in use" mais tarde
-        this.load.setBaseURL('/g03/');
+        this.load.setBaseURL('/2026-1a/t24/g03/');
         //Cenario base - ASSETS COMPARTILHADOS
         this.load.image('fundoBanco', 'assets/images/cenarios/fundoBanco.png');
         this.load.image('desk', 'assets/images/cenarios/desk.png');
