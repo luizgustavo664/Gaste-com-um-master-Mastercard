@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spend_Like_a_Master</title>
+    <meta name="build-id" content="__BUILD_ID__">
     <script>
         // GitLab Pages normalmente publica em subpath (ex: /2026-1a/t24/g03/).
         // Se o usuário acessar sem a barra final (ex: /2026-1a/t24/g03),
@@ -21,7 +22,11 @@
     <!-- load Phaser as a classic script so it defines global Phaser -->
     <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
     <script type="module">
-        import './src/main.js';
+        // Cache-busting para evitar o navegador servir JS antigo após novo deploy no Pages.
+        const buildMeta = document.querySelector('meta[name="build-id"]');
+        const rawBuildId = buildMeta?.content || '';
+        const buildId = rawBuildId && rawBuildId !== '__BUILD_ID__' ? rawBuildId : String(Date.now());
+        import(`./src/main.js?v=${encodeURIComponent(buildId)}`);
     </script>
 
     <!-- Centraliza o jogo na tela -->
