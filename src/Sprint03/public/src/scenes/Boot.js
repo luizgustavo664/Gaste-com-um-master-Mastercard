@@ -86,7 +86,7 @@ export default class Boot extends Phaser.Scene {
         //Audio - ASSETS COMPARTILHADOS
         this.load.audio('blipEmo', 'assets/audio/audioEmo.mp3');
         this.load.audio('bipMaquininha', 'assets/audio/bipMaquininha.mp3');
-        this.load.audio('musicaFundo', 'assets/audio/musicaDeFundo.mp3');
+        this.load.audio('musicaFundo', 'assets/audio/musicaFundo.mp3');
 
         //npcs
         this.load.image('carlos', 'assets/images/npcs/carlosNpc.png');
