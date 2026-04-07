@@ -1547,34 +1547,57 @@ As principais dificuldades envolveram a organização do fluxo entre múltiplas 
 
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3) 
-<img src="./assets/imagenssecao3/DiagramaFinal.png">   <!-- Revisado por Luiz Gustavo, Arthur e Dominique -->
+<img src="./assets/imagenssecao3/DiagramaFinal.png" width="50%">   <!-- Revisado por Luiz Gustavo, Arthur e Dominique -->
 
-Diagrama do que foi implementado nessa sprint
+## Visão Geral
 
-Durante o desenvolvimento da versão intermediária do jogo, foi realizada uma organização estrutural das pastas, separadas por sprint, além de uma organização das imagens, separadas por seção, e uma separação das classes auxiliares. Em relação ao jogo, foi implementada uma mecânica de zoom, adicionada para auxiliar o usuário a ler os dados do cliente, sendo acionada quando clicada. Foi adicionada também uma cutscene, implementada logo após o usuário clicar no botão de jogar, na tela inicial, ela tem o propósito de dar uma maior fluidez ao jogo, mantendo o jogador engajado. Após a cutscene, foi implementado um tutorial, que explica as mecânicas do jogo e dar uma imersão inicial ao jogador no mercado financeiro. Na Sprint 3 também foi implementado um botão de "voltar" na tela de desenvolvimento, acessada após clicar na tela de configuração. Como próximos passos, pretendemos implementar novos NPCs, e com eles novos diálogos, além da tela de fim do dia, incluindo uma tela de feedback.
-## Reorganização do código/estrutura de pasta
-Logo no início da sprint a estrutura de pasta do jogo foi reorganizada, tanto para o GDD quanto para o código foi adicionado uma pasta com subpastas para a melhor distribuição de assets e o código foi otimizado e padronizado em CamelCase. <br>
+Durante a Sprint 3, o projeto evoluiu com a implementação de novas funcionalidades e reorganização estrutural do código, visando maior clareza, manutenção e escalabilidade do sistema.
+
+## Organização Estrutural
+Foi realizada uma reorganização das pastas do projeto, com separação por sprint e categorização dos assets (imagens e recursos visuais) por funcionalidade.
+
+No código, houve padronização da nomenclatura utilizando o padrão **camelCase**, além da separação de classes auxiliares para melhorar a modularização. <br>
+
+Essa organização facilita: <br>
+- manutenção do código  <br>
+- localização de arquivos  <br>
+- escalabilidade do projeto  <br>
+
 Exemplo: <Img src="./assets/imagenssecao4/Estruturadeassets.png" width="25%">
-## Tutorial <!--Feito por Luiz-->
-Durante a Sprint 3, o foco do desenvolvimento foi a implementação do tutorial inicial do jogo, responsável por introduzir o jogador às mecânicas principais de interação e análise financeira. Essa etapa é fundamental para garantir que o jogador compreenda o funcionamento do sistema antes de iniciar os atendimentos reais com os clientes.
 
-O tutorial foi projetado como um treinamento dentro da narrativa do jogo, conduzido pela chefe Kátia, personagem responsável por orientar o novo consultor financeiro em seu primeiro dia de trabalho. Durante essa sequência, o jogador aprende a utilizar os principais elementos da interface, como a análise de dados bancários, interação com objetos da mesa e o sistema de decisão entre aprovar ou rejeitar uma proposta financeira.
+## Implementação do Tutorial
 
-A estrutura do tutorial foi inspirada em jogos de análise documental, como Papers, Please, nos quais o jogador aprende as mecânicas gradualmente por meio de interações diretas com o ambiente de trabalho e instruções de um personagem guia.
+O tutorial é apresentado dentro da narrativa, sendo conduzido pela personagem **Kátia**, que orienta o jogador durante o primeiro contato com o sistema.
+
+Durante o tutorial, o jogador aprende: <br>
+- análise de dados do cliente  <br>
+- interação com elementos da interface <br> 
+- tomada de decisão (aprovar ou recusar) <br>
+
+### Decisão de implementação
+
+O tutorial foi estruturado de forma interativa, inspirado em jogos de análise documental, permitindo que o aprendizado ocorra por meio da prática.<br>
+
 
 O desing de Kátia foi feito a partir de um pacote assets e editado em editores online <br>
+
 Assets utilizados:<br>
-BATAREYA. Pixel Art Retro Portraits – Human Pack (50 Portraits). Disponível em:
+BATAREYA. Pixel Art Retro Portraits – Human Pack (50 Portraits). 
+Disponível em:
 https://batareya.itch.io/pixel-art-retro-portraits-human-pack-50-portraits
 Acesso em: 10 mar. 2026.
 
-Ferramentas utilizadas <br>
-Photopea. Editor de imagens online utilizado para modificar a aparência da personagem Kátia. <br>
-Piskel. Editor de imagens online e usado para criar sprites, foi também usado para alterar a aparência da personagem Kátia.
-<br>
-Kátia: <Img src="./assets/imagenssecao4/chefeKatia.png" width="25%">  Exemplo de diálogo: <Img src="./assets/imagenssecao4/exemploDialogo.png" width="35%"> 
+**Ferramentas utilizadas** <br>
+**Photopea:** Editor de imagens online utilizado para modificar a aparência da personagem Kátia. <br>
 
-Estrura de pasta do tutorial: src/ <br>
+**Piskel:** Editor de imagens online e usado para criar sprites, foi também usado para alterar a aparência da personagem Kátia.<br>
+
+Kátia: <Img src="./assets/imagenssecao4/chefeKatia.png" width="25%">  <br>
+
+Exemplo de diálogo: <Img src="./assets/imagenssecao4/exemploDialogo.png" width="40%"> <br>
+
+### Estrutura de arquivo 
+src/ <br>
 Sprint03/ <br>
 public/<br>
 src/<br>
@@ -1586,56 +1609,119 @@ FeedbackRuim.js<br>
 SimularCli.js<br>
 WelcomeScene.js<br>
 
-Observação: <br>
-O tutorial está sujeito a alterações e à adição de novas mecânicas conforme o desenvolvimento do jogo evoluir.
+### Observação
+ <br>
 
-## Código da mecânica de zoom:
+O tutorial pode ser expandido com novas mecânicas conforme o desenvolvimento do jogo.
 
+---
 
-<img src= "./assets/imagenssecao4/zoom1.png">
-<img src= "./assets/imagenssecao4/zoom2.png">
-<img src= "./assets/imagenssecao4/zoom3.png">
+## Implementação da Mecânica de Zoom
 
-
-Exemplo da mecânica de zoom:
+A mecânica de zoom foi implementada para permitir melhor visualização dos dados financeiros do cliente.<br>
 
 
-<img src= "./assets/imagenssecao4/mecanicaZoom.png">
+### Funcionamento
 
-A mecânica de zoom foi Implementada para auxiliar o jogador a enxergar os dados do cliente, e decidir se aprovará ou reprovará o pedido.
+- **Entrada:** clique na área de dados  <br>
+- **Processamento:** o sistema amplia a interface selecionada  <br>
+- **Saída:** exibição detalhada das informações <br>
+
+### Objetivo
+
+Facilitar a leitura e apoiar a tomada de decisão do jogador.<br>
+
+
+<img src= "./assets/imagenssecao4/zoom1.png"  width="50%">
+<img src= "./assets/imagenssecao4/zoom2.png" width="50%">
+<img src= "./assets/imagenssecao4/zoom3.png" width="50%"> <br>
+
+
+Exemplo da mecânica de zoom: <br>
+
+
+<img src= "./assets/imagenssecao4/mecanicaZoom.png" width="50%">
+
  
 ## Implementação do botão de voltar
-O botão permite que o jogador retorne à do menu principal. Sua função principal é facilitar a navegação, corrigir escolhas rapidamente e melhorar a usabilidade do sistema. Ao ser acionado, o botão cancela a ação atual de navegação e restaura a tela anterior, mantendo a experiência mais intuitiva e organizada.
+
+Foi implementado um botão de “voltar” na tela de desenvolvimento.<br>
+
+### Funcionamento
+
+- **Entrada:** clique no botão  
+- **Processamento:** o sistema cancela o estado atual  
+- **Saída:** retorno à tela inicial
+
+### Objetivo
+
+- melhorar a navegação  
+- permitir correção de ações  
+- aumentar a usabilidade  
+
 ![Código 1](assets/imagenssecao4/Código_1_botão.png)
+
 ![Código 2](assets/imagenssecao4/Código_2_botão.png)
+
 ![Tela VSCode](assets/imagenssecao4/Tela_Vscode_em_desenvolvimento.png)
 
-## Estrutura do código da cutscene 
+---
+
+
+#### Implementação da Cutscene
+
+Foi implementada uma cutscene inicial, acionada após o jogador clicar no botão “Jogar”.<br>
+
+### Objetivo
+
+- melhorar a fluidez do jogo  <br>
+- aumentar o engajamento inicial <br>
+- introduzir o contexto narrativo  <br>
+
+### Estrutura técnica
+
+A cutscene foi organizada em módulos responsáveis por:
+
+- controle de imagens (frames e transições com fade-in/fade-out)  <br>
+- controle de áudio (início, reprodução e interrupção)  <br>
+- sequência de cenas (ordem e duração)  <br>
+- interação do jogador (botão de pular)  <br>
+
 <!-- Cutscene revisado por Dominique -->
-<Img src="./assets/imagenssecao4/cena00.png" width="50%">
+<Img src="./assets/imagenssecao4/cena00.png" width="50%"> <br>
 Esta estrutura organiza os arquivos da cutscene, separando imagens e áudios por cena para facilitar o uso no código <br>
-<Img src="./assets/imagenssecao4/tela1.png" width="50%">
+
+<Img src="./assets/imagenssecao4/tela1.png" width="50%"><br>
 Este código gerencia os frames visuais da cutscene, exibindo as imagens com efeito de fade-in e controlando a sobreposição na tela.<br>
-<Img src="./assets/imagenssecao4/tela2.png" width="50%">
+
+<Img src="./assets/imagenssecao4/tela2.png" width="50%"><br>
 Este código inicia o sistema de áudio da cutscene e define como os sons da cena serão reproduzidos.<br>
-<Img src="./assets/imagenssecao4/tela3.png" width="50%">
+
+<Img src="./assets/imagenssecao4/tela3.png" width="50%"><br>
 Este trecho controla a reprodução dos áudios, permitindo tocar sons em sequência ou simultaneamente e interrompê-los quando necessário.<br>
 
-<Img src="./assets/imagenssecao4/tela4.png" width="50%">
+<Img src="./assets/imagenssecao4/tela4.png" width="50%"><br>
 Este código controla a ordem das cenas da cutscene, exibindo cada frame e iniciando o áudio correspondente.<br>
-<Img src="./assets/imagenssecao4/tela5.png" width="50%">
+
+<Img src="./assets/imagenssecao4/tela5.png" width="50%"><br>
 Este método permite que o jogador pule a cutscene, interrompendo o tempo da cena e todos os áudios ativos.<br>
-<Img src="./assets/imagenssecao4/tela6.png" width="50%">
+
+<Img src="./assets/imagenssecao4/tela6.png" width="50%"><br>
 Este código define as configurações das primeiras etapas da cutscene, incluindo imagens, sons e duração de cada parte.<br>
-<Img src="./assets/imagenssecao4/cena7.png" width="50%">
+
+<Img src="./assets/imagenssecao4/cena7.png" width="50%"><br>
 Este trecho define as cenas finais da cutscene, especificando os sons e as propriedades visuais de cada etapa.<br>
-<Img src="./assets/imagenssecao4/cena8.png" width="50%">
+
+<Img src="./assets/imagenssecao4/cena8.png" width="50%"><br>
 Este código prepara os componentes da cutscene, criando os controladores de imagem, áudio e sequência.<br>
-<Img src="./assets/imagenssecao4/cena9.png" width="50">
+
+<Img src="./assets/imagenssecao4/cena9.png" width="50"><br>
 Este código cria o botão que permite ao jogador pular a cutscene e adiciona animações quando o mouse passa sobre ele.<br>
-<Img src="./assets/imagenssecao4/cena10.png" width="50%">
+
+<Img src="./assets/imagenssecao4/cena10.png" width="50%"><br>
 Este trecho controla a interação do botão de pular e prepara a transição final da cutscene.<br>
-<Img src="./assets/imagenssecao4/cena11.png" width="50%">
+
+<Img src="./assets/imagenssecao4/cena11.png" width="50%"><br>
 Este código finaliza a cutscene com um efeito de fade-out e inicia a próxima cena do jogo.<br>
 
 
