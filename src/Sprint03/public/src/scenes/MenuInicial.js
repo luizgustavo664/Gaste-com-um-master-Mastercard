@@ -29,16 +29,6 @@ export default class MenuInicial extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
 
-        this.menuMusic = this.sound.get('musicaFundo');
-
-        if (!this.menuMusic) {
-            this.menuMusic = this.sound.add('musicaFundo', { loop: true, volume: 0.5 });
-        }
-
-        if (!this.menuMusic.isPlaying) {
-            this.menuMusic.play();
-        }
-
         this.add.image(width / 2, height / 2, 'fundo').setScale(1);
 
         this.criarBotaoMenu({
@@ -47,10 +37,17 @@ export default class MenuInicial extends Phaser.Scene {
             y: 540,
             scale: 0.95,
             onClick: () => {
-                this.cameras.main.fadeOut(500, 0, 0, 0);
-                this.cameras.main.once('camerafadeoutcomplete', () => {
-                    this.scene.start('CutsceneInicial');
-                });
+                if (!this.menuMusic) {
+                    this.menuMusic = this.sound.add('musicaFundo', { loop: true, volume: 0.5 });
+                }
+
+                if (!this.menuMusic.isPlaying) {
+                    this.sound.context.resume().then(() => {
+                        this.menuMusic.play();
+                    });
+                }
+
+                this.scene.start('CutsceneInicial');
             }
         });
 
@@ -74,7 +71,7 @@ export default class MenuInicial extends Phaser.Scene {
             }
         });
         this.add.image(width / 2, height / 2 - 180, 'logo').setScale(0.8);
-    
+
     }
 
     criarBotaoMenu({ key, x, y, scale, onClick }) {
