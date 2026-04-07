@@ -869,19 +869,52 @@ Bestiário: O jogo não possui sistema de registro ou catalogação de inimigos/
 Esses sistemas podem ser considerados para versões futuras caso haja expansão do conteúdo ou introdução de novos elementos de progressão.
 -->
 
-### 3.3.5. Coleta de arquivos sonoros para o jogo (sprint 4)
-*Em um jogo, os sons tem um papel enorme em prender o jogador, dar contexto e aumetar sua imersão no game. Sabendo disso, houve uma coleta de sons variados para serem inseridos no jogo.
-## 🎧 Sistema de Áudio
+## 3.3.5 Coleta de Arquivos Sonoros para o Jogo (Sprint 4)
 
-| Tipo de Som       | Descrição                                      | Função no Jogo                         | Referência
-|------------------|-----------------------------------------------|---------------------------------------| -----------------------------------------------|
-| Trilha sonora     | Música ambiente de elevador                  | Criar imersão e ambientação           | Thepostfk. Refreshing Elevator music. Disponível em: https://www.youtube.com/watch?v=9v9-Nw4nAZg. Acesso em 27 mar. 2026.
-| Clique de botão   | Som curto estilo teclado                     | Feedback ao interagir com menus       | Creatorassets. Click sound effect. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em 25 mar. 2026
-| Bip maquininha    | Som de bip                                   | Dar feedback ao aproximar o cartão da máquina | Soundbag619. Shop scanner beep sound effect. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em 27 mar. 2026
-| Diálogo do NPC    | Som de beep de voz                           | Indicar que o NPC está falando com o jogador  | Pixel Pug Games. Toriel Dialogue sound effect. Disponível em: https://www.youtube.com/watch?v=sZ7fOC8QaAw. Acesso em 27 mar. 2026
-| Trilha sonora     | Música ambiente na cutsecene do jogo         | Criar ambientação e imersão na cutscene | Pixabay. Disponível em: https://pixabay.com/pt/sound-effects/. Acesso em 27 mar. 2026
-| Papel             | Som de papel                                 | Criar imersão ao abrir o zoom nos dados do cliente | Creatorassets. Paper sound effect. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em 25 mar. 2026
-| Cartão            | Som do cartão aparecendo na mesa             | Indicar que o cartão está disponível para ser arrastado até a máquina | Boom sounds. Stamp sound effect. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em 25 mar. 2026
+Em um jogo, os sons desempenham um papel importante na imersão, no feedback ao jogador e na comunicação de eventos do sistema. Com base nisso, foi realizada a coleta de diferentes arquivos sonoros para apoiar as interações e reforçar o aprendizado durante o gameplay.
+
+---
+
+## Sistema de Áudio
+
+| Tipo de Som | Descrição | Função no Jogo | Referência |
+|-------------|----------|----------------|------------|
+| Trilha sonora | Música ambiente de elevador | Criar imersão e ambientação durante o atendimento | Thepostfk. *Refreshing Elevator Music*. Disponível em: https://www.youtube.com/watch?v=9v9-Nw4nAZg. Acesso em 27 mar. 2026 |
+| Clique de botão | Som curto estilo teclado | Fornecer feedback ao interagir com menus | Creatorassets. *Click sound effect*. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em 25 mar. 2026 |
+| Bip da maquininha | Som de bip | Indicar a interação do cartão com a máquina | Soundbag619. *Shop scanner beep sound effect*. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em 27 mar. 2026 |
+| Diálogo do NPC | Som de beep de voz | Indicar que o NPC está se comunicando com o jogador | Pixel Pug Games. *Toriel Dialogue sound effect*. Disponível em: https://www.youtube.com/watch?v=sZ7fOC8QaAw. Acesso em 27 mar. 2026 |
+| Trilha sonora | Música ambiente da cutscene | Criar ambientação e reforçar a narrativa | Pixabay. Disponível em: https://pixabay.com/pt/sound-effects/. Acesso em 27 mar. 2026 |
+| Papel | Som de papel | Reforçar a interação ao abrir o zoom nos dados do cliente | Creatorassets. *Paper sound effect*. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em 25 mar. 2026 |
+| Cartão | Som de impacto leve | Indicar que o cartão apareceu na mesa | Boom Sounds. *Stamp sound effect*. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em 25 mar. 2026 |
+
+---
+
+## Lógica de Áudio Adaptativo
+
+O sistema de áudio do jogo utiliza variações sonoras para reforçar o resultado das ações do jogador.
+
+### Funcionamento
+
+- Ao interagir com a maquininha, o som reproduzido varia de acordo com o resultado da decisão:
+  
+  - **Decisão correta:**
+    - reprodução de som positivo (bip limpo/confirmado)
+    - reforça acerto e decisão adequada
+  
+  - **Decisão incorreta:**
+    - reprodução de som diferenciado (bip negativo ou falha)
+    - indica erro e alerta o jogador
+
+### Objetivo
+
+- fornecer feedback imediato  
+- reforçar o aprendizado por meio de estímulos auditivos  
+- aumentar a imersão do jogador  
+
+### Observação
+
+O áudio não altera os sistemas do jogo, atuando exclusivamente como feedback sensorial complementar às decisões do jogador.
+
 
 <!--Revisado por Mateus-->
 
