@@ -1609,10 +1609,6 @@ FeedbackRuim.js<br>
 SimularCli.js<br>
 WelcomeScene.js<br>
 
-### Observação
- <br>
-
-O tutorial pode ser expandido com novas mecânicas conforme o desenvolvimento do jogo.
 
 ---
 
@@ -1715,7 +1711,7 @@ Este trecho define as cenas finais da cutscene, especificando os sons e as propr
 <Img src="./assets/imagenssecao4/cena8.png" width="50%"><br>
 Este código prepara os componentes da cutscene, criando os controladores de imagem, áudio e sequência.<br>
 
-<Img src="./assets/imagenssecao4/cena9.png" width="50"><br>
+<Img src="./assets/imagenssecao4/cena9.png" width="50%"><br>
 Este código cria o botão que permite ao jogador pular a cutscene e adiciona animações quando o mouse passa sobre ele.<br>
 
 <Img src="./assets/imagenssecao4/cena10.png" width="50%"><br>
