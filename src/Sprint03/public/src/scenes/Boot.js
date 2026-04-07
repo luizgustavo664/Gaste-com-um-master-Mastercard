@@ -11,6 +11,19 @@ export default class Boot extends Phaser.Scene {
 
     // preload() é chamado automaticamente antes de create(); carregue assets aqui.
     preload() {
+        // Mitiga erros intermitentes de rede/HTTP2 no Pages reduzindo concorrência e aumentando retentativas.
+        // (Mesmo com config global em `gameConfig.js`, reforçamos aqui para garantir que o LoaderPlugin pegue.)
+        this.load.enableParallel = false;
+        this.load.maxParallelDownloads = 1;
+        this.load.maxRetries = 3;
+        this.load.timeout = 60000;
+
+        // Ajuda a diagnosticar arquivos específicos que falham no Pages.
+        this.load.on('loaderror', (file) => {
+            const url = file?.src || file?.url || '(unknown)';
+            console.warn('[Loader] Falha ao carregar:', file?.key, url);
+        });
+
         // carrega imagens e áudios usados por várias cenas
         // fazer isso aqui evita erros de "Texture key already in use" mais tarde
         // this.load.setBaseURL('/2026-1a/t24/g03/');
@@ -64,7 +77,7 @@ export default class Boot extends Phaser.Scene {
         this.load.image('buttonHome', 'assets/images/ui/buttonHome.png');
         this.load.image('ideia', 'assets/images/ui/Lightbulb.png');
         this.load.image('card', 'assets/images/ui/creditCard.png');
-        this.load.image('seta', 'assets/images/ui/seta.png');
+        this.load.image('seta', 'assets/images/ui/Seta.png');
         this.load.image('KatiaDados', 'assets/images/ui/KatiaDados.png');
         this.load.image('celular', 'assets/images/celular/celular.png');
         this.load.image('appCredito', 'assets/images/celular/appCredito.png');
