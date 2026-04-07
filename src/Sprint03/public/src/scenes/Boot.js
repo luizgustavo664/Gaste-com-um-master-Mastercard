@@ -25,10 +25,10 @@ export default class Boot extends Phaser.Scene {
 
         //Outros botoes
         this.load.image("notificacao", "assets/images/ui/notificacao.png"); //usado em EmoFirstYes
-        this.load.image('buttonBack', 'assets/images/Botoes m1/botao voltar 1.png');
+        this.load.image('buttonBack', 'assets/images/botoesM1/botaoVoltar.png'); //usado em TelaFimDoDia
 
         //Personagem - ASSETS COMPARTILHADOS
-        this.load.image('npcEmo', 'assets/images/personagens/personagemEmo.png');
+        this.load.image('npcEmo', 'assets/images/npcs/katiaNpc.png');
 
         // Cutscene inicial (imagens):
         // os frames já estão na resolução final do jogo; apenas carregamos as texturas.
@@ -38,20 +38,20 @@ export default class Boot extends Phaser.Scene {
         this.load.image('cenaQuatro', 'assets/images/cutscene/cenaQuatro.png');
         this.load.image('cenaCinco', 'assets/images/cutscene/cenaCinco.png');
         // Botão visual para pular cutscene (substitui o texto antigo).
-        this.load.image('botaoPular', 'assets/images/cutscene/botao-pular.png');
+        this.load.image('botaoPular', 'assets/images/cutscene/botaoPular.png');
         // Cutscene inicial (áudios):
         // cada arquivo é carregado separadamente para permitir controle fino de duração por código.
-        // Observação: no projeto a pasta é "sonsdojogo" (sem espaço no caminho físico).
-        this.load.audio('despertador', 'assets/images/cutscene/sonsdojogo/cenaAcordando/despertador.mp3');
-        this.load.audio('somSusto', 'assets/images/cutscene/sonsdojogo/cenaAcordando/somSusto.mp3');
-        this.load.audio('arrumandoCama', 'assets/images/cutscene/sonsdojogo/cenaAcordando/arrumandoCama.mp3');
-        this.load.audio('correndo', 'assets/images/cutscene/sonsdojogo/cenaCarro/correndo.mp3');
-        this.load.audio('abrindoCarro', 'assets/images/cutscene/sonsdojogo/cenaCarro/abrindoCarro.mp3');
-        this.load.audio('somCarroAndando', 'assets/images/cutscene/sonsdojogo/cenaTransito/somCarroAndando.mp3');
-        this.load.audio('somEngarrafamento', 'assets/images/cutscene/sonsdojogo/cenaTransito/engarrafamento.mp3');
-        this.load.audio('somTrabalho', 'assets/images/cutscene/sonsdojogo/cenaTrabalho/somTrabalho.mp3');
-        this.load.audio('somAlivio', 'assets/images/cutscene/sonsdojogo/cenaTrabalho/somAlivio.mp3');
-        this.load.audio('somElevador', 'assets/images/cutscene/sonsdojogo/cenaElevador/somElevador.mp3');
+        // Observação: no projeto a pasta é "sonsCutscene" (sem espaço no caminho físico).
+        this.load.audio('despertador', 'assets/images/cutscene/sonsCutscene/cenaAcordando/despertador.mp3');
+        this.load.audio('somSusto', 'assets/images/cutscene/sonsCutscene/cenaAcordando/somSusto.mp3');
+        this.load.audio('arrumandoCama', 'assets/images/cutscene/sonsCutscene/cenaAcordando/arrumandoCama.mp3');
+        this.load.audio('correndo', 'assets/images/cutscene/sonsCutscene/cenaCarro/correndo.mp3');
+        this.load.audio('abrindoCarro', 'assets/images/cutscene/sonsCutscene/cenaCarro/abrindoCarro.mp3');
+        this.load.audio('somCarroAndando', 'assets/images/cutscene/sonsCutscene/cenaTransito/somCarroAndando.mp3');
+        this.load.audio('somEngarrafamento', 'assets/images/cutscene/sonsCutscene/cenaTransito/engarrafamento.mp3');
+        this.load.audio('somTrabalho', 'assets/images/cutscene/sonsCutscene/cenaTrabalho/somTrabalho.mp3');
+        this.load.audio('somAlivio', 'assets/images/cutscene/sonsCutscene/cenaTrabalho/somAlivio.mp3');
+        this.load.audio('somElevador', 'assets/images/cutscene/sonsCutscene/cenaElevador/somElevador.mp3');
 
         //Elementos - ASSETS COMPARTILHADOS
         this.load.image('cartao', 'assets/images/ui/cartao.png');
@@ -59,7 +59,6 @@ export default class Boot extends Phaser.Scene {
         this.load.image('maquininha', 'assets/images/ui/maquininha.png');
         this.load.image('quadroDados', 'assets/images/ui/quadroDados.png');
         this.load.image("buttonTouch", "assets/images/ui/buttonTouch.png");
-        this.load.image('dadosBancariosEmo', 'assets/images/ui/quadroDados.png');
         this.load.image('lupa', 'assets/images/ui/lupa.png');
         this.load.image('erroCirculo', 'assets/images/ui/erroCirculo.png');
         this.load.image('buttonHome', 'assets/images/ui/buttonHome.png');
@@ -67,23 +66,22 @@ export default class Boot extends Phaser.Scene {
         this.load.image('card', 'assets/images/ui/creditCard.png');
         this.load.image('seta', 'assets/images/ui/Seta.png');
         this.load.image('KatiaDados', 'assets/images/ui/KatiaDados.png');
-        this.load.image('celular', 'assets/images/programacaoCelular/celular.png');
-        this.load.image('appCredito', 'assets/images/programacaoCelular/appCredito.png');
-        this.load.image('appDebito', 'assets/images/programacaoCelular/appDebito.png');
-        this.load.image('appJuros', 'assets/images/programacaoCelular/appJuros.png');
-        this.load.image('appPrePago', 'assets/images/programacaoCelular/appPrePago.png');
-        this.load.image('livro', 'assets/images/programacaoCelular/livro.png');
-        this.load.image('fimDoDiaFundo', 'assets/images/tela-fim-do-dia/fundoFimdeDia.png');
-        this.load.image('fimDoDiaArmario', 'assets/images/tela-fim-do-dia/armarioSemHover.png');
-        this.load.image('fimDoDiaArmarioHover', 'assets/images/tela-fim-do-dia/ArmarioComHover.png');
-        this.load.image('fimDoDiaMonitor', 'assets/images/tela-fim-do-dia/monitorSemHover.png');
-        this.load.image('fimDoDiaMonitorHover', 'assets/images/tela-fim-do-dia/MonitorComHover.png');
-        this.load.image('fimDoDiaLivro', 'assets/images/tela-fim-do-dia/livroSemHover.png');
-        this.load.image('fimDoDiaLivroHover', 'assets/images/tela-fim-do-dia/livroComHover.png');
-        this.load.image('fimDoDiaCalendario', 'assets/images/tela-fim-do-dia/calendarioSemHover.png');
-        this.load.image('fimDoDiaCalendarioHover', 'assets/images/tela-fim-do-dia/calendarioComHover.png');
-        this.load.image('fimDoDiaCalendarioZoom', 'assets/images/tela-fim-do-dia/calendarioZoom.png');
-        this.load.image('planejamentoFundo', 'assets/images/tela-fim-do-dia/planejamentoFinanceiro/planejamentoFinanceiroFundo.png');
+        this.load.image('celular', 'assets/images/celular/celular.png');
+        this.load.image('appCredito', 'assets/images/celular/appCredito.png');
+        this.load.image('appDebito', 'assets/images/celular/appDebito.png');
+        this.load.image('appJuros', 'assets/images/celular/appJuros.png');
+        this.load.image('appPrePago', 'assets/images/celular/appPrePago.png');
+        this.load.image('fimDoDiaFundo', 'assets/images/telaFimDoDia/fundoFimdeDia.png');
+        this.load.image('fimDoDiaArmario', 'assets/images/telaFimDoDia/armarioSemHover.png');
+        this.load.image('fimDoDiaArmarioHover', 'assets/images/telaFimDoDia/ArmarioComHover.png');
+        this.load.image('fimDoDiaMonitor', 'assets/images/telaFimDoDia/monitorSemHover.png');
+        this.load.image('fimDoDiaMonitorHover', 'assets/images/telaFimDoDia/monitorComHover.png');
+        this.load.image('fimDoDiaLivro', 'assets/images/telaFimDoDia/livroSemHover.png');
+        this.load.image('fimDoDiaLivroHover', 'assets/images/telaFimDoDia/livroComHover.png');
+        this.load.image('fimDoDiaCalendario', 'assets/images/telaFimDoDia/calendarioSemHover.png');
+        this.load.image('fimDoDiaCalendarioHover', 'assets/images/telaFimDoDia/calendarioComHover.png');
+        this.load.image('fimDoDiaCalendarioZoom', 'assets/images/telaFimDoDia/calendarioZoom.png');
+        this.load.image('planejamentoFundo', 'assets/images/telaFimDoDia/planejamentoFinanceiro/planejamentoFinanceiroFundo.png');
         
         //Audio - ASSETS COMPARTILHADOS
         this.load.audio('blipEmo', 'assets/audio/audioEmo.mp3');

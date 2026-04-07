@@ -18,16 +18,16 @@ export default class TelaDicas extends Phaser.Scene {
         }
 
         const assetsTelaDicas = [
-            ['botaoDicaCelular', 'assets/images/ui/botao-celular.png'],
-            ['botaoDicaLupa', 'assets/images/ui/botao-lupa.png'],
-            ['botaoDicaAprovarReprovar', 'assets/images/ui/botao-aprovar-reprovar.png'],
-            ['botaoDicaArraste', 'assets/images/ui/botao-arraste.png'],
-            ['botaoDicaZoom', 'assets/images/ui/botao-zoom.png'],
-            ['mecCelular', 'assets/images/dicas/mec-celular.png'],
-            ['mecLupa', 'assets/images/dicas/mec-lupa.png'],
-            ['mecAprovarReprovar', 'assets/images/dicas/mec-aprovar-reprovar.png'],
-            ['mecArraste', 'assets/images/dicas/mec-arraste.png'],
-            ['mecZoom', 'assets/images/dicas/mec-zoom.png']
+            ['botaoDicaCelular', 'assets/images/ui/botaoCelular.png'],
+            ['botaoDicaLupa', 'assets/images/ui/botaoLupa.png'],
+            ['botaoDicaAprovarReprovar', 'assets/images/ui/botaoAprovarReprovar.png'],
+            ['botaoDicaArraste', 'assets/images/ui/botaoArraste.png'],
+            ['botaoDicaZoom', 'assets/images/ui/botaoZoom.png'],
+            ['mecCelular', 'assets/images/dicas/mecCelular.png'],
+            ['mecLupa', 'assets/images/dicas/mecLupa.png'],
+            ['mecAprovarReprovar', 'assets/images/dicas/mecAprovarReprovar.png'],
+            ['mecArraste', 'assets/images/dicas/mecArraste.png'],
+            ['mecZoom', 'assets/images/dicas/mecZoom.png']
         ];
 
         assetsTelaDicas.forEach(([key, path]) => {

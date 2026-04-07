@@ -22,7 +22,7 @@ export default class MenuInicial extends Phaser.Scene {
         }
 
         if (!this.textures.exists('botaoDicasMenu')) {
-            this.load.image('botaoDicasMenu', 'assets/images/ui/botao-dicas.png');
+            this.load.image('botaoDicasMenu', 'assets/images/ui/botaoDicas.png');
         }
     }
 
