@@ -73,7 +73,7 @@ export default class Boot extends Phaser.Scene {
         this.load.image('appPrePago', 'assets/images/celular/appPrePago.png');
         this.load.image('fimDoDiaFundo', 'assets/images/telaFimDoDia/fundoFimdeDia.png');
         this.load.image('fimDoDiaArmario', 'assets/images/telaFimDoDia/armarioSemHover.png');
-        this.load.image('fimDoDiaArmarioHover', 'assets/images/telaFimDoDia/ArmarioComHover.png');
+        this.load.image('fimDoDiaArmarioHover', 'assets/images/telaFimDoDia/armarioComHover.png');
         this.load.image('fimDoDiaMonitor', 'assets/images/telaFimDoDia/monitorSemHover.png');
         this.load.image('fimDoDiaMonitorHover', 'assets/images/telaFimDoDia/monitorComHover.png');
         this.load.image('fimDoDiaLivro', 'assets/images/telaFimDoDia/livroSemHover.png');

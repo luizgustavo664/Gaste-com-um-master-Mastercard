@@ -7,10 +7,10 @@ export default class MenuInicial extends Phaser.Scene {
 
     preload() {
         if (!this.textures.exists('fundo')) {
-            this.load.image('fundo', 'assets/images/ui/Imagem-fundo-menu.png');
+            this.load.image('fundo', 'assets/images/ui/imagemFundoMenu.png');
         }
         if (!this.textures.exists('logo')) {
-            this.load.image('logo', 'assets/images/ui/logo_final.png');
+            this.load.image('logo', 'assets/images/ui/logoFinal.png');
         }
 
         if (!this.textures.exists('botao')) {

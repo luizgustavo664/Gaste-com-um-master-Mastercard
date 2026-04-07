@@ -14,7 +14,7 @@ export default class TelaDicas extends Phaser.Scene {
 
     preload() {
         if (!this.textures.exists('fundo')) {
-            this.load.image('fundo', 'assets/images/ui/Imagem-fundo-menu.png');
+            this.load.image('fundo', 'assets/images/ui/imagemFundoMenu.png');
         }
 
         const assetsTelaDicas = [
