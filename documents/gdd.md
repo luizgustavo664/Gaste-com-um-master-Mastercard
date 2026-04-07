@@ -480,27 +480,16 @@ TOTVS. O que é KPI: entenda o conceito e como aplicar. Disponível em: https://
 \# | Requisitos
 --- | ---
 1 | Implementar sistema de feedback educativo contextualizado. - Definir o modelo de feedback educativo; criar textos para decisões corretas e incorretas; implementar lógica que identifica a decisão do jogador; exibir feedback após cada decisão.
-
 2 | Implementar sistema de escolha entre pagamento em débito e crédito. - Definir opções de pagamento disponíveis; criar botões de escolha; programar efeitos de cada escolha no jogo; integrar decisões aos cenários dos NPCs.
-
 3 | Implementar planejamento de gastos. - Definir categorias de gastos e valores financeiros; criar sistema de cálculo de saldo; exibir informações financeiras ao jogador; atualizar valores após cada decisão.
-
 4 | Criar mecânica de diálogo com personagens. - Definir estrutura dos diálogos; criar sistema de caixas de diálogo; programar ramificações de conversa; integrar diálogos às decisões do jogador.
-
 5 | Organizar fila de personagens para consultoria financeira. - Definir lógica da fila de atendimento; implementar estrutura FIFO; programar entrada e saída de NPCs; exibir ordem de atendimento.
-
 6 | Implementar personagem principal como consultor financeiro. - Definir indicadores do consultor; criar representação visual do personagem; programar interação com NPCs; atualizar indicadores conforme decisões.
-
 7 | Implementar fases do jogo por meio de um contador de dias. - Definir quantidade de dias do jogo; criar sistema de contagem; programar transição entre dias; exibir resumo ao final de cada dia.
-
 8 | Disponibilizar ferramenta simples de simulação de juros. - Definir fórmula de cálculo de juros; implementar função matemática; criar interface de visualização; integrar ferramenta aos cenários de decisão.
-
 9 | Desenvolver mecânica de bonificação ao usuário. - Definir critérios de recompensa; programar sistema de pontuação; implementar feedback visual de recompensa; atualizar progresso do jogador.
-
 10 | Implementar sistema de customização para o personagem principal. - Definir opções visuais de customização; criar assets gráficos; implementar interface de escolha; aplicar alterações no personagem durante o jogo.
-
 11 | Implementar sistema de informações bancárias dos NPCs. - Definir modelo de dados financeiros; criar estrutura de armazenamento de renda e gastos; exibir informações ao jogador; utilizar dados nas decisões do jogo.
-
 12 | Criar mecânica de gastos para o personagem principal. - Definir tipos de gastos pessoais; programar sistema de registro de despesas; atualizar saldo do personagem; exibir impacto financeiro ao final do dia.
 
 
