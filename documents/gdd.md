@@ -2012,18 +2012,230 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 
 ### 5.2.1 Registros de testes
 
-*Descreva nesta seção as sessões de teste/entrevista com diferentes jogadores. Registre cada teste conforme o template a seguir.*
+*Durante o Playtest, o grupo anotou algumas observações das ações dos jogadores, seu desenvolvimento durante o jogo e algumas sugestões deles e montou um relatório de cada jogador.*
 
-Nome | João Jonas (use nomes fictícios)
---- | ---
-Já possuía experiência prévia com games? | sim, é um jogador casual
-Conseguiu iniciar o jogo? | sim
-Entendeu as regras e mecânicas do jogo? | entendeu as regras, mas sobre as mecânicas, apenas as essenciais, não explorou os comandos complexos
-Conseguiu progredir no jogo? | sim, sem dificuldades  
-Apresentou dificuldades? | Não, conseguiu jogar com facilidade e afirmou ser fácil
-Que nota deu ao jogo? | 9.0
-O que gostou no jogo? | Gostou  de como o jogo vai ficando mais difícil ao longo do tempo sem deixar de ser divertido
-O que poderia melhorar no jogo? | A responsividade do personagem aos controles, disse que havia um pouco de atraso desde o momento do comando até a resposta do personagem
+### 👤 Testador 1
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 22 anos |
+| Qual sua ocupação no Inteli? | Estudante. |
+| Já possui alguma experiência prévia com jogos? | Sim. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Jogador conseguiu progredir, porém com um pouco de dificuldade - Acertou todas as fases. |
+|   Apresentou dificuldades?   | Na parte do fim do dia apenas. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Não foi intuitivo.  |
+| Foi intuitivo o uso do cartão? | Sim. |
+| Foi intuitivo o uso do celular? | Bem intuitivo. |
+| Foi intuitivo o uso do zoom? | Nem um pouco - tivemos que ajudar no tutorial. |
+| O jogador usou a tela de dicas? | Sim. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim, bem intuitivo, acertou a primeira. |
+| Foi intuitivo o planejamento financeiro? | Demorou um pouco para entender. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Sim. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Não, jogador apresentou dificuldades. |
+| O jogador acessa o celular outras vezes? | Sim - bem útil.  |
+| O jogador identifica os pontos críticos nos dados? | Não. |
+|   Que nota você da ao jogo?  | 8 |
+|   O que gostou no jogo?   | Ideia boa e simples de executar. |
+| Você acha que faltou algum som no jogo? | Esta ótimo, não faltou nada.  |
+|   O que poderia melhorar no jogo?   | Na parte da Jéssica, ela fala "para eles" porem não ficou claro que foi para os filhos. Mesmo dinheiro recebido no final do dia, sem recompensa. Calendário com a cor roxa, jogador não entende o que significa. Faltou indicativo para pessoas leigas. Tutorial mais completo.    |
+
+---
+
+### 👤 Testador 2
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 20 anos |
+| Qual sua ocupação no Inteli? | Sistemas de Informação. |
+| Já possui alguma experiência prévia com jogos? | Já jogou bastante. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Conseguiu, com uma certa dificuldade. |
+|   Apresentou dificuldades?   | Um pouco na tela de dicas e na tela do fim do dia também. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim, o jogador apertou espaço todas as vezes para trocar de diálogos. |
+| Foi intuitivo o uso do cartão? | Sim, no Tutorial, o jogador entendeu a mecânica do cartão.  |
+| Foi intuitivo o uso do celular? | Sim, o jogador usou o celular, porém demorou um pouco para enteder que precisa clicar nos tópicos para funcionar, mas no final conseguiu sozinho. |
+| Foi intuitivo o uso do zoom? | Sim, o jogador conseguiu acessar a mecânica de zoom por conta própria. |
+| O jogador usou a tela de dicas? | Sim, antes de iniciar o jogo, o jogador foi ver a tela de dicas. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim. |
+| Foi intuitivo o planejamento financeiro? | Mais ou menos, o jogagor ficou meio perdido quando chegou até a tela do fim do dia, incluindo todas as telas. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Não, o usuário nem acessou essa tela do minigame. Tivemos que explicar pra ele como acessar e como jogar também. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Não, o jogador precisou de ajuda para ir para o próxima dia. |
+| O jogador acessa o celular outras vezes? | Sim, o jogador acessou o celular multiplas vezes para tomar sua decisão. |
+| O jogador identifica os pontos críticos nos dados? | Sim, ele usou os dados para responder as perguntas. |
+|   Que nota você da ao jogo?  | 9 |
+|   O que gostou no jogo?   | Em geral como um todo, gostou bastante da música e das instruções. |
+| Você acha que faltou algum som no jogo? | Não, ele gosotu bastante dos sons, e elogiou bem essa parte. |
+|   O que poderia melhorar no jogo?   | Tamanho das letras (as vezes borradas), e legendas para guiar melhor na parte da tela do fim do dia. |
+
+---
+
+### 👤 Testador 3
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 18 anos. |
+| Qual sua ocupação no Inteli? | Estudante. |
+| Já possui alguma experiência prévia com jogos? | Sim. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Teve um pouco de dificuldade no começo, pareceu meio confusa. |
+|   Apresentou dificuldades?   | Não, acertou todas as questões.  |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim, perfeitamente. |
+| Foi intuitivo o uso do cartão? | Foi bem intuitivo. |
+| Foi intuitivo o uso do celular? | Sim. |
+| Foi intuitivo o uso do zoom? | Foi bem intuitivo. |
+| O jogador usou a tela de dicas? | Não usou a tela de dicas - apenas.  |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim, usa os dados e o zoom varias vezes. |
+| Foi intuitivo o planejamento financeiro? | Sim. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Sim, parece que gostou. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Sim, de inicio não entendeu que o primeiro dia era o tutorial, tivemos que explicar. |
+| O jogador acessa o celular outras vezes? | Sim. |
+| O jogador identifica os pontos críticos nos dados? | Apenas no planejamento financeiro. |
+|   Que nota você da ao jogo?  | 9 |
+|   O que gostou no jogo?   | Achou bem interativo. |
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Não entendeu muito a questão do armário, tive que explicar para ela que seria um menu de minigames, algum feedback no final do dia. |
+
+---
+
+### 👤 Testador 4
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 18 anos. |
+| Qual sua ocupação no Inteli? | Engenharia de Computação. |
+| Já possui alguma experiência prévia com jogos? | Sim. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Sim, avançou nos dias por conta própria. |
+|   Apresentou dificuldades?   | Um pouco mais na tela do fim do dia. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim, o jogador apertou o espaço para avançar nos diálogos.  |
+| Foi intuitivo o uso do cartão? | Sim, bem intuitivo. |
+| Foi intuitivo o uso do celular? | Não muito, o jogador não usou o celular para guia. |
+| Foi intuitivo o uso do zoom? | Sim, o jogador entendeu a mecânica do zoom bem no inicio. |
+| O jogador usou a tela de dicas? | Acessou a tela de dicas logo antes de começar o jogo. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim. |
+| Foi intuitivo o planejamento financeiro? | Sim. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Não acessou o Minigame, apenas após nós falarmos. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Sim, o jogador utilizou o calendário para ir ao próximo dia. |
+| O jogador acessa o celular outras vezes? | Não. |
+| O jogador identifica os pontos críticos nos dados? | Sim. |
+|   Que nota você da ao jogo?  | 8 |
+|   O que gostou no jogo?   | Gostou do visual. |
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Melhorar os interativos para deixar mais intuitivos, tipo o minigame. |
+
+---
+
+### 👤 Testador 5
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 18 |
+| Qual sua ocupação no Inteli? | Engenharia de Software. |
+| Já possui alguma experiência prévia com jogos? | Bastante, todos os jogos. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Sim. |
+|   Apresentou dificuldades?   | Não. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim. |
+| Foi intuitivo o uso do cartão? | Sim. |
+| Foi intuitivo o uso do celular? | Sim. |
+| Foi intuitivo o uso do zoom? | Sim. |
+| O jogador usou a tela de dicas? | Sim. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim. |
+| Foi intuitivo o planejamento financeiro? | Não. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Não. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Sim. |
+| O jogador acessa o celular outras vezes? | Sim, ele consultou bastante, mas faltou sanar a opção de parcelamento e compreender erros tipo a do papers please mesmo. |
+| O jogador identifica os pontos críticos nos dados? | Sim, porém falta algumas informações para ele ser guiado durante o jogo. Pré pago e outros diálogos parecem estar mal elaborados. |
+|   Que nota você da ao jogo?  | 9 |
+|   O que gostou no jogo?   | Mecânica de passar o cartão e aparecer os dados, celular como guia foi legal. Barulho cutscene. |
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Questão do espaço passar o diálogo, mas com celular na frente. |
+
+---
+
+### 👤 Testador 6
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 19 |
+| Qual sua ocupação no Inteli? | Engenharia da Computação. |
+| Já possui alguma experiência prévia com jogos? | bastante - fps e simulacao. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Apresentou alguns erros durante a gameplay. |
+|   Apresentou dificuldades?   | Não muita. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim, bem intuitivo. |
+| Foi intuitivo o uso do cartão? | Sim. |
+| Foi intuitivo o uso do celular? | Sim, clicou em todos os conceitos. |
+| Foi intuitivo o uso do zoom? | Mais ou menos, demorou pra entender que precisa clicar para poder tomar a decisão. |
+| O jogador usou a tela de dicas? | Sim, na tela inicial. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Mais ou menos, demorou pra entender que precisa do zoom para tomar a decisão. |
+| Foi intuitivo o planejamento financeiro? | Travou. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Sim. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Sim. |
+| O jogador acessa o celular outras vezes? | Não. |
+| O jogador identifica os pontos críticos nos dados? | Cometeu alguns erros, mas entendeu o conceito. |
+|   Que nota você da ao jogo?  | 8 |
+|   O que gostou no jogo?   | Mecânica principal de análise e aprovação ou reprovação. |
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Salvar em local host para voltar de onde bugou, minigame muito fácil. |
+
+---
+
+### 👤 Testador 7
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 18 |
+| Qual sua ocupação no Inteli? | Estudante de Sistemas de Informação. |
+| Já possui alguma experiência prévia com jogos? | Não. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Sim. |
+|   Apresentou dificuldades?   | Tela de fim do dia - não sabia o que fazer. Clicou no calendário e voltou para o dia 1. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim. |
+| Foi intuitivo o uso do cartão? | Foi. |
+| Foi intuitivo o uso do celular? | Mais ou menos. Ela clicou no celular, mas não entendeu que era um espaço de dicas. |
+| Foi intuitivo o uso do zoom? | Foi. |
+| O jogador usou a tela de dicas? | Não. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Foi. |
+| Foi intuitivo o planejamento financeiro? | Ela não entendeu.  |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Não entendeu como chegar lá - deveríamos sinalizar para mostrar. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Foi. |
+| O jogador acessa o celular outras vezes? | Não. |
+| O jogador identifica os pontos críticos nos dados? | Não. |
+|   Que nota você da ao jogo?  | 9 |
+|   O que gostou no jogo?   | O minigame e arrastar o cartão.|
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Alguma sinalização no fim do dia. Falando o que cada elemento representa. |
+---
+
+### 👤 Testador 8
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 51 |
+| Qual sua ocupação no Inteli? | Professora de computação. |
+| Já possui alguma experiência prévia com jogos? | Jogos mais antigos estilo tetris. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Entendeu a mecânica de espaco para pular os diálogos. |
+|   Apresentou dificuldades?   | No primeiro teste, não foi intuitivo o arraste do cartão. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim, foi um processo construído, mas totalmente intuitivo. |
+| Foi intuitivo o uso do cartão? | Sim, é um processo bem construído e, como é uma atividade que se repete bastante, os jogadores constroem memória muscular. |
+| Foi intuitivo o uso do celular? | Muitos jogadores estão clicando no dados e indo para o celular, e necessário arrumar a hitbox. |
+| Foi intuitivo o uso do zoom? | Sim. |
+| O jogador usou a tela de dicas? | Nao usou a livro. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim. |
+| Foi intuitivo o planejamento financeiro? | Mais ou menos, os players veem os dados mas não tem um sentimento de profundidade. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Não.|
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Sim. |
+| O jogador acessa o celular outras vezes? | Não, ela explorou tudo de começo. |
+| O jogador identifica os pontos críticos nos dados? | Sim |
+|   Que nota você da ao jogo?  | 8 |
+|   O que gostou no jogo?   | Gostou das cenas, cenário legal, criativos com os desafios, ensinar sobre momentos de pagar a vista e parcelado. |
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Sair logo no primeiro dia, questão visual do sim e não do feedback, tem que retirar, os players acham que é um botão, questão de mais user experience para o armário e minigames, melhorar botão de voltar no minigame. Questão de acerto nos primeiros dialogos. |
+
+---
 
 ### 5.2.2 Melhorias
 
