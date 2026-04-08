@@ -14,16 +14,18 @@ export default class WelcomeDiaDois extends Phaser.Scene {
 
         // Título do Dia
         this.add.text(this.scale.width / 2, this.scale.height / 2 - 20, 'Dia 2', {
-            fontSize: '32px',
+            fontSize: '48px',
+            fontFamily: 'Arial Black',
             fill: '#fff'
-        }).setOrigin(0.5); // centraliza o texto no ponto definido
+        }).setOrigin(0.5);
 
         this.add.text(
             this.scale.width / 2,
-            this.scale.height / 2 + 30,
+            this.scale.height / 2 + 40,
             'Novos desafios e investimentos te esperam.',
             {
-                fontSize: '18px',
+                fontSize: '20px',
+                fontFamily: 'Arial',
                 fill: '#ccc'
             }
         ).setOrigin(0.5);

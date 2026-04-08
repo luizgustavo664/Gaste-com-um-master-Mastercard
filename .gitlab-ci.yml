@@ -1,11 +1,11 @@
 pages:
   stage: deploy
   script:
-    - rm -rf public
-    - cp -r src/Sprint03/public public
+    - echo "Publishing public/..."
+    - cp index.html public/index.html
     - sed -i "s/__BUILD_ID__/${CI_COMMIT_SHORT_SHA}/g" public/index.html
   artifacts:
     paths:
       - public
-  only:
-    - main
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

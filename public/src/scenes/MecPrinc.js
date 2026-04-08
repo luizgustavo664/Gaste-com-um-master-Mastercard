@@ -18,7 +18,7 @@ export default class MecPrinc extends Phaser.Scene {
         // carrega assets usados apenas nesta cena
         // (outros assets são carregados em Boot.js)
         this.load.image('quadroDados', 'assets/images/ui/quadroDados.png');
-        // this.load.image('npcEmo', 'assets/images/personagens/npcEmo.png');
+        // this.load.image('npcEmo', 'assets/images/npcs/katiaNpc.png');
     }
 
     create() {

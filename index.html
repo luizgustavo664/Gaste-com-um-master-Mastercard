@@ -26,7 +26,27 @@
         const buildMeta = document.querySelector('meta[name="build-id"]');
         const rawBuildId = buildMeta?.content || '';
         const buildId = rawBuildId && rawBuildId !== '__BUILD_ID__' ? rawBuildId : String(Date.now());
-        import(`./src/main.js?v=${encodeURIComponent(buildId)}`);
+
+        // Suporta os 2 cenários:
+        // 1) GitLab Pages: o site é servido a partir do conteúdo de `public/` (basePath `./`)
+        // 2) Repo local: `index.html` fica na raiz e os arquivos do jogo estão em `public/` (basePath `./public/`)
+        const basePathCandidates = ['./', './public/'];
+
+        async function boot() {
+            for (const basePath of basePathCandidates) {
+                try {
+                    window.__SLAM_BASE_PATH__ = basePath;
+                    await import(`${basePath}src/main.js?v=${encodeURIComponent(buildId)}`);
+                    return;
+                } catch (e) {
+                    // tenta o próximo basePath
+                }
+            }
+
+            console.error('Falha ao carregar o jogo. Verifique se `public/src/main.js` está acessível.');
+        }
+
+        boot();
     </script>
 
     <!-- Centraliza o jogo na tela -->
