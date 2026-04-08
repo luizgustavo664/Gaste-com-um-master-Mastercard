@@ -7,7 +7,10 @@
     <!-- load Phaser as a classic script so it defines global Phaser -->
     <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
     <script type="module">
-        import './src/main.js';
+        const isRunningFromPublicDir = window.location.pathname.includes('/public/');
+        const basePath = isRunningFromPublicDir ? './' : './public/';
+        window.__SLAM_BASE_PATH__ = basePath;
+        import(`${basePath}src/main.js`);
     </script>
 
     <!-- Centraliza o jogo na tela -->
