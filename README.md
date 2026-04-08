@@ -4,11 +4,15 @@
 <a href= "https://www.inteli.edu.br/"><img src="../assetsreadmeprovisorio/inteliLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
 </p>
 
-<svg width="100%" height="3"><rect width="100%" height="3" fill="#FFD700"/></svg>
+<div align="center"><svg width="90%" height="3"><rect width="100%" height="3" fill="#FFD700"/></svg></div>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=arial&pause=1000&color=F7F71D&background=FF000000&center=true&vCenter=true&width=506&lines=Ol%C3%A1%2C+bem+vindo+ao+nosso+jogo!;Nosso+projeto+se+chama+...;Gaste+Como+um+Master!;Continue+lendo+para+saber+mais+!)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=arial&pause=1000&color=F7F71D&background=FF000000&center=true&vCenter=true&width=506&lines=Ol%C3%A1%2C+bem+vindo+ao+nosso+jogo!;Nosso+projeto+se+chama+...;Gaste+Como+um+Master!;Continue+lendo+para+saber+mais+!" alt="Typing SVG" style="display:block;margin:0 auto;" />
+  </a>
+</p>
 
-<svg width="100%" height="3"><rect width="100%" height="3" fill="#FFD700"/></svg>
+<div align="center"><svg width="90%" height="3"><rect width="100%" height="3" fill="#FFD700"/></svg></div>
 <p align="center">
 <a href= "https://www.inteli.edu.br/"><img src="../assetsreadmeprovisorio/mastercardLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
 
@@ -43,12 +47,12 @@
 
 ### Instrutores
 
-- <a href="[LinkedIn]">[Crishna Irion]</a>
 - <a href="[LinkedIn]">[Bruna Mayer]</a>
-- <a href="[LinkedIn]">[Fábio Cássio de Souza]</a>
+- <a href="[LinkedIn]">[Crishna Irion]</a>
 - <a href="[LinkedIn]">[Diogo Martins Gonçalves de Morais]</a>
-- <a href="[LinkedIn]">[Natalia Varela da Rocha Kloeckner]</a>
+- <a href="[LinkedIn]">[Fábio Cássio de Souza]</a>
 - <a href="[LinkedIn]">[Geraldo Magela Severino Vasconcelos]</a>
+- <a href="[LinkedIn]">[Natalia Varela da Rocha Kloeckner]</a>
 
 ## 📜 Descrição
 
