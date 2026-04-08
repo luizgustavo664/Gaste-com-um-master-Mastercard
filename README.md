@@ -1,7 +1,7 @@
 ﻿# Inteli - Instituto de Tecnologia e Liderança
 
 <p align="center">
-<a href= "https://www.inteli.edu.br/"><img src="../assetsreadmeprovisorio/inteliLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
+<a href= "https://www.inteli.edu.br/"><img src="documents/assets/assetsreadmeprovisorio/inteliLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
 </p>
 
 <div align="center"><svg width="90%" height="3"><rect width="100%" height="3" fill="#FFD700"/></svg></div>
@@ -14,7 +14,7 @@
 
 <div align="center"><svg width="90%" height="3"><rect width="100%" height="3" fill="#FFD700"/></svg></div>
 <p align="center">
-<a href= "https://www.inteli.edu.br/"><img src="../assetsreadmeprovisorio/mastercardLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
+<a href= "https://www.inteli.edu.br/"><img src="documents/assets/assetsreadmeprovisorio/mastercardLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
 
 <br>
 
@@ -27,12 +27,12 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 20%;" src="../assetsreadmeprovisorio\integrantes\ArthurLoyola.jpeg" width="100px;" alt="" /><br><sub><b>Arthur Loyola</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="../assetsreadmeprovisorio/integrantes/Bento.jpg" width="100px;" alt=""/><br><sub><b>Bento Tenório</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="<foto Dominique>" width="100px;" alt=""/><br><sub><b>Dominique Miller</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="../assetsreadmeprovisorio/integrantes/Luiz.jpg" width="100px;" alt=""/><br><sub><b>Luiz Cazelatto</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="../assetsreadmeprovisorio/integrantes/Luca.jpg" width="100px;" alt=""/><br><sub><b>Luca Ferraresi</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="<foto Mateus>" width="100px;" alt=""/><br><sub><b>Mateus Fischel</b></sub></a></td>
+      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 20%;" src="documents/assets/assetsreadmeprovisorio/integrantes/ArthurLoyola.jpeg" width="100px;" alt="" /><br><sub><b>Arthur Loyola</b></sub></a></td>
+      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Bento.jpg" width="100px;" alt=""/><br><sub><b>Bento Tenório</b></sub></a></td>
+      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Dominique.png" width="100px;" alt=""/><br><sub><b>Dominique Miller</b></sub></a></td>
+      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Luiz.jpg" width="100px;" alt=""/><br><sub><b>Luiz Cazelatto</b></sub></a></td>
+      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Luca.jpg" width="100px;" alt=""/><br><sub><b>Luca Ferraresi</b></sub></a></td>
+      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Mateus.png" width="100px;" alt=""/><br><sub><b>Mateus Fischel</b></sub></a></td>
       <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="<foto Rafael Rivieri>" width="100px;" alt=""/><br><sub><b>Rafael Rivieri</b></sub></a></td>
       <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="<foto Rafael Morgado>" width="100px;" alt=""/><br><sub><b>Rafael Morgado Ferreira</b></sub></a></td>
     </tr>
@@ -63,7 +63,7 @@ O presente projeto consiste em um jogo desenvolvido por estudantes do primeiro a
 A experiência é inspirada em jogos como *Papers, Please* e *Quarantine Zone*, com mecânicas de análise de informação e tomada de decisão em estilo *point and click*. A estética segue o visual de pixel art 16-bit, com interface clara, personagens diversos e feedbacks educativos após cada decisão.
 
 <div align="center">
-  <img src="../assetsreadmeprovisorio\telaInicial.png" width="80%" alt="Tela inicial do jogo Gaste como um Master"/>
+  <img src="documents/assets/assetsreadmeprovisorio/telaInicial.png" width="80%" alt="Tela inicial do jogo Gaste como um Master"/>
   <br><sub>Tela inicial do jogo</sub>
 </div>
 
