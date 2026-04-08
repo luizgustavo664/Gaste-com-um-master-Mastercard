@@ -89,9 +89,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     criarCartao() {
-        const setaKey = this.textures.exists('seta')
-            ? 'seta'
-            : (this.textures.exists('setaFallback') ? 'setaFallback' : null);
+        const setaKey = this.textures.exists('seta') ? 'seta' : null;
 
         if (!setaKey) {
             // Se a seta falhar no Pages, o tutorial ainda funciona sem ela.

@@ -71,9 +71,6 @@ export default class Boot extends Phaser.Scene {
         // Botão visual para pular cutscene (substitui o texto antigo).
         const botaoPularExt = preferWebpImages ? 'webp' : 'png';
         this.load.image('botaoPular', `assets/images/cutscene/botaoPular.${botaoPularExt}`);
-        if (preferWebpImages) {
-            this.load.image('botaoPularFallback', 'assets/images/cutscene/botaoPular.png');
-        }
         if (!disableAudio) {
             // Cutscene inicial (áudios):
             // cada arquivo é carregado separadamente para permitir controle fino de duração por código.
@@ -103,26 +100,24 @@ export default class Boot extends Phaser.Scene {
         this.load.image('card', 'assets/images/ui/creditCard.png');
         const setaExt = preferWebpImages ? 'webp' : 'png';
         this.load.image('seta', `assets/images/ui/Seta.${setaExt}`);
-        if (preferWebpImages) {
-            this.load.image('setaFallback', 'assets/images/ui/Seta.png');
-        }
         this.load.image('KatiaDados', 'assets/images/ui/KatiaDados.png');
         this.load.image('celular', 'assets/images/celular/celular.png');
         this.load.image('appCredito', 'assets/images/celular/appCredito.png');
         this.load.image('appDebito', 'assets/images/celular/appDebito.png');
         this.load.image('appJuros', 'assets/images/celular/appJuros.png');
         this.load.image('appPrePago', 'assets/images/celular/appPrePago.png');
-        this.load.image('fimDoDiaFundo', 'assets/images/telaFimDoDia/fundoFimdeDia.png');
-        this.load.image('fimDoDiaArmario', 'assets/images/telaFimDoDia/armarioSemHover.png');
-        this.load.image('fimDoDiaArmarioHover', 'assets/images/telaFimDoDia/armarioComHover.png');
-        this.load.image('fimDoDiaMonitor', 'assets/images/telaFimDoDia/monitorSemHover.png');
-        this.load.image('fimDoDiaMonitorHover', 'assets/images/telaFimDoDia/monitorComHover.png');
-        this.load.image('fimDoDiaLivro', 'assets/images/telaFimDoDia/livroSemHover.png');
-        this.load.image('fimDoDiaLivroHover', 'assets/images/telaFimDoDia/livroComHover.png');
-        this.load.image('fimDoDiaCalendario', 'assets/images/telaFimDoDia/calendarioSemHover.png');
-        this.load.image('fimDoDiaCalendarioHover', 'assets/images/telaFimDoDia/calendarioComHover.png');
-        this.load.image('fimDoDiaCalendarioZoom', 'assets/images/telaFimDoDia/calendarioZoom.png');
-        this.load.image('planejamentoFundo', 'assets/images/telaFimDoDia/planejamentoFinanceiro/planejamentoFinanceiroFundo.png');
+        const fimDoDiaExt = preferWebpImages ? 'webp' : 'png';
+        this.load.image('fimDoDiaFundo', `assets/images/telaFimDoDia/fundoFimdeDia.${fimDoDiaExt}`);
+        this.load.image('fimDoDiaArmario', `assets/images/telaFimDoDia/armarioSemHover.${fimDoDiaExt}`);
+        this.load.image('fimDoDiaArmarioHover', `assets/images/telaFimDoDia/armarioComHover.${fimDoDiaExt}`);
+        this.load.image('fimDoDiaMonitor', `assets/images/telaFimDoDia/monitorSemHover.${fimDoDiaExt}`);
+        this.load.image('fimDoDiaMonitorHover', `assets/images/telaFimDoDia/monitorComHover.${fimDoDiaExt}`);
+        this.load.image('fimDoDiaLivro', `assets/images/telaFimDoDia/livroSemHover.${fimDoDiaExt}`);
+        this.load.image('fimDoDiaLivroHover', `assets/images/telaFimDoDia/livroComHover.${fimDoDiaExt}`);
+        this.load.image('fimDoDiaCalendario', `assets/images/telaFimDoDia/calendarioSemHover.${fimDoDiaExt}`);
+        this.load.image('fimDoDiaCalendarioHover', `assets/images/telaFimDoDia/calendarioComHover.${fimDoDiaExt}`);
+        this.load.image('fimDoDiaCalendarioZoom', `assets/images/telaFimDoDia/calendarioZoom.${fimDoDiaExt}`);
+        this.load.image('planejamentoFundo', `assets/images/telaFimDoDia/planejamentoFinanceiro/planejamentoFinanceiroFundo.${fimDoDiaExt}`);
         
         //Audio - ASSETS COMPARTILHADOS
         if (!disableAudio) {

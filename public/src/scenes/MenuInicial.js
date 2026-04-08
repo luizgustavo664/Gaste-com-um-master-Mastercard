@@ -17,7 +17,6 @@ export default class MenuInicial extends Phaser.Scene {
         if (!this.textures.exists('fundo')) {
             if (preferWebpImages) {
                 this.load.image('fundo', 'assets/images/ui/imagemFundoMenu.webp');
-                this.load.image('fundoFallback', 'assets/images/ui/imagemFundoMenu.png');
             } else {
                 this.load.image('fundo', 'assets/images/ui/imagemFundoMenu.png');
             }
@@ -25,7 +24,6 @@ export default class MenuInicial extends Phaser.Scene {
         if (!this.textures.exists('logo')) {
             if (preferWebpImages) {
                 this.load.image('logo', 'assets/images/ui/logoFinal.webp');
-                this.load.image('logoFallback', 'assets/images/ui/logoFinal.png');
             } else {
                 this.load.image('logo', 'assets/images/ui/logoFinal.png');
             }
@@ -51,9 +49,7 @@ export default class MenuInicial extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
 
-        const fundoKey = this.textures.exists('fundo')
-            ? 'fundo'
-            : (this.textures.exists('fundoFallback') ? 'fundoFallback' : null);
+        const fundoKey = this.textures.exists('fundo') ? 'fundo' : null;
 
         if (fundoKey) {
             this.add.image(width / 2, height / 2, fundoKey).setScale(1);
@@ -123,9 +119,7 @@ export default class MenuInicial extends Phaser.Scene {
                 this.scene.start('TelaDicas');
             }
         });
-        const logoKey = this.textures.exists('logo')
-            ? 'logo'
-            : (this.textures.exists('logoFallback') ? 'logoFallback' : null);
+        const logoKey = this.textures.exists('logo') ? 'logo' : null;
 
         if (logoKey) {
             this.add.image(width / 2, height / 2 - 180, logoKey).setScale(0.8);
