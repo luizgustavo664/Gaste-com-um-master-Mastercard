@@ -58,10 +58,23 @@
             height: 100vh;
             margin: 0;
         }
+
+        #game-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #game-container canvas {
+            display: block;
+            margin: 0 !important;
+        }
     </style>
 </head>
 
 <body>
+    <div id="game-container"></div>
+
     <script>
         (function resumeAudioAfterGesture() {
             function tryResume() {

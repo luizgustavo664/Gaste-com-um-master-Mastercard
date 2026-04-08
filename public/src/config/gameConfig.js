@@ -11,6 +11,7 @@ export default {
     pixelArt: true,
     width: WIDTH,
     height: HEIGHT,
+    parent: 'game-container',
     loader: {
         baseURL: BASE_URL,
         maxParallelDownloads: 1,  // Reduce to 1 to avoid HTTP/2 protocol errors
