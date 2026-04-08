@@ -541,7 +541,9 @@ O único personagem controlável pelo jogador é o consultor financeiro, protago
 O personagem não possui habilidades irreais ou poderes especiais. Em vez disso, ele utiliza ferramentas profissionais comuns no ambiente de trabalho, como o acesso a dados bancários dos clientes e um celular corporativo com aplicativos de apoio educacional.
 O principal recurso disponível no aparelho é a função de guia informativo, contendo informações sobre crédito, débito, pré-pago e juros.
 Visualmente, o personagem é representado como um jovem adulto com cabelo cacheado, óculos de grau e traje formal, reforçando sua identidade profissional dentro do ambiente bancário.<br>
-<img src="./assets/imagenssecao3/personagemNeutro.png">
+<p align="center">
+  <img src="./assets/imagenssecao3/personagemNeutro.png" width="250">
+</p>
 
 <br>Consultor
 
@@ -553,7 +555,7 @@ Personagem em pixel art para jogo 2D. Jovem profissional com cabelo cacheado cas
 
 <img src="./assets/imagenssecao3/celularInterface.png">
 
-[Link de acesso para Concept Art](https://drive.google.com/file/d/1_MpLhuDA86Q0yi2HaDxdtiCoEVCDw20X/view?usp=sharing)
+[Link de acesso para imagem de maior qualidade](https://drive.google.com/file/d/1_MpLhuDA86Q0yi2HaDxdtiCoEVCDw20X/view?usp=sharing)
 
 <br>Visual do celular
 
@@ -578,7 +580,10 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 
 **Decisão correta:** NÃO parcelar — tinha saldo suficiente para pagar à vista
 
+<p align="center">
 <img src="./assets/imagenssecao3/personagemCego.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroMarcos.png" width="40%">
+</p>
+
 
 **Diálogo de entrada:**
 > Oi, meu nome é Marcos.
@@ -607,7 +612,9 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 
 **Decisão correta:** SIM — usar o cartão pré-pago para não perder o controle do orçamento
 
+<p align="center">
 <img src="./assets/imagenssecao3/personagemJessica.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJessica.png" width="40%">
+</p>
 
 **Diálogo de entrada:**
 > Oi… eu sou a Jéssica. Eu cuido da casa e dos meus filhos sozinha.
@@ -638,7 +645,10 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 
 **Decisão correta:** NÃO comprar — o valor do tênis ultrapassa o saldo disponível e não é uma necessidade
 
+<p align="center">
+
 <img src="./assets/imagenssecao3/personagemMexicano.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroRoberto.png" width="40%">
+</p>
 
 **Diálogo de entrada:**
 > Vi um tênis de R$ 400,00 que gostei muito.
