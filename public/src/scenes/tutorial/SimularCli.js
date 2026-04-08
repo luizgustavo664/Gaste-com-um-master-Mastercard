@@ -5,7 +5,7 @@ import DialogueBox from '../../objects/DialogueBox.js';
 import Draggable from '../../objects/Draggable.js';
 
 // Importa o helper que monta o cenario base compartilhado.
-import { createBaseScene, createCelular, createUserProgressBar } from '../../utils/sceneHelpers.js';
+import { createBaseScene, createCelular, createUserProgressBar, registerTweenCleanup } from '../../utils/sceneHelpers.js';
 
 // Importa o componente que abre o quadro de dados em zoom.
 import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
@@ -49,6 +49,7 @@ export default class SimularCli extends Phaser.Scene {
 
     // Metodo chamado automaticamente pelo Phaser ao criar a cena.
     create() {
+        registerTweenCleanup(this);
         // Guarda referencia do cartao arrastavel do cliente.
         this.cartao = null;
 

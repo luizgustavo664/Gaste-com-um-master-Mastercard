@@ -1,3 +1,4 @@
+import { registerTweenCleanup } from '../utils/sceneHelpers.js';
 export default class TelaDicas extends Phaser.Scene {
     constructor() {
         super({ key: 'TelaDicas' });
@@ -38,6 +39,7 @@ export default class TelaDicas extends Phaser.Scene {
     }
 
     create() {
+        registerTweenCleanup(this);
         const { width, height } = this.scale;
 
         this.add.image(width / 2, height / 2, 'fundo').setDepth(0);

@@ -1,5 +1,6 @@
 // Cena placeholder para conteúdo ainda em desenvolvimento.
 // Mostra uma imagem "EmDesenvolvimento" e um botão para voltar ao menu inicial.
+import { registerTweenCleanup } from '../../utils/sceneHelpers.js';
 export default class EmDesenvolvimento extends Phaser.Scene {
     constructor() {
         super({ key: 'EmDesenvolvimento' });
@@ -11,6 +12,7 @@ export default class EmDesenvolvimento extends Phaser.Scene {
     }
 
     create() {
+        registerTweenCleanup(this);
         const { width } = this.scale;
 
         // Exibe a imagem de placeholder no centro da tela.

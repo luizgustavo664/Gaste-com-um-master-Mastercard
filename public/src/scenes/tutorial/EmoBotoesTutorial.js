@@ -1,6 +1,6 @@
 import DialogueBox from '../../objects/DialogueBox.js';
 import Draggable from '../../objects/Draggable.js';
-import { createBaseScene, createUserProgressBar } from '../../utils/sceneHelpers.js';
+import { createBaseScene, createUserProgressBar, registerTweenCleanup } from '../../utils/sceneHelpers.js';
 import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
 import Celular from '../../objects/celular.js';
 
@@ -19,6 +19,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     create() {
+        registerTweenCleanup(this);
         this.cartao = null;
         this.buttonsShown = false;
         this.seta = null;

@@ -915,6 +915,18 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 | Papel             | Som de papel                                 | Criar imersão ao abrir o zoom nos dados do cliente | Creatorassets. Paper sound effect. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em 25 mar. 2026
 | Cartão            | Som do cartão aparecendo na mesa             | Indicar que o cartão está disponível para ser arrastado até a máquina | Boom sounds. Stamp sound effect. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em 25 mar. 2026
 
+### Lógica de áudio adaptativo (jogo)
+
+O sistema de áudio do jogo possui regras de reprodução que variam conforme o estado da interação (ex.: menu, cutscene, maquininha e feedback). A lógica esperada é:
+
+- **Trilha de fundo (ambiente)**: toca em loop durante menus e/ou cenas de atendimento, com volume constante e sem reiniciar ao trocar entre cenas de UI.
+- **Bip da maquininha (interação)**: toca quando o cartão é aproximado da maquininha (threshold de distância) para confirmar a ação do jogador.
+- **Feedback de decisão (adaptativo)**: ao registrar a decisão na maquininha (aprovar/reprovar), o jogo deve tocar um som curto diferente para:
+  - **Acerto**: SFX positivo (ex.: “success stinger”).
+  - **Erro**: SFX negativo/alerta (ex.: “error stinger”).
+
+Observação: no estado atual do projeto, a interação com a maquininha já possui o **bip**; os SFX específicos de acerto/erro podem ser adicionados como melhoria futura para reforçar o feedback imediato.
+
 <!--Revisado por Mateus-->
 
 ## 3.4. Inventário e Bestiário (sprint 3)

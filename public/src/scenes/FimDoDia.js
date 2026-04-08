@@ -1,5 +1,6 @@
 import ZoomableImageComponent from '../objects/ZoomOutsideToggle.js';
 import GameState from '../utils/GameState.js';
+import { registerTweenCleanup } from '../utils/sceneHelpers.js';
 
 // Tela de encerramento do dia com objetos interativos no quarto.
 export default class FimDoDia extends Phaser.Scene {
@@ -8,6 +9,7 @@ export default class FimDoDia extends Phaser.Scene {
     }
 
     create() {
+        registerTweenCleanup(this);
         this.resetarEstadoInteracoes();
         this.criarFundo();
         this.criarObjetosInterativos();

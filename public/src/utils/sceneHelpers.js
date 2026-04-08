@@ -48,4 +48,14 @@ export function createUserProgressBar(scene, options = {}) {
     return barra;
 }
 
+/**
+ * Registra limpeza de tweens ao sair da cena para evitar vazamento de memória.
+ * @param {Phaser.Scene} scene
+ */
+export function registerTweenCleanup(scene) {
+    scene.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+        scene.tweens.killAll();
+    });
+}
+
 // Outras funcoes utilitarias poderao ser adicionadas aqui no futuro.

@@ -1,4 +1,5 @@
 import GameState from '../utils/GameState.js';
+import { registerTweenCleanup } from '../utils/sceneHelpers.js';
 
 export default class TelaFeedback extends Phaser.Scene {
     constructor() {
@@ -14,6 +15,7 @@ export default class TelaFeedback extends Phaser.Scene {
     }
 
     create() {
+        registerTweenCleanup(this);
         this.resumo = GameState.getResumo();
         this.resultado = this.resumo.ultimoResultado || {};
 

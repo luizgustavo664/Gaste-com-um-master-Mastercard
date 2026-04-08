@@ -1,4 +1,5 @@
 // Cena do menu principal: apresenta ao jogador as opcoes jogar, configuracoes e dicas.
+import { registerTweenCleanup } from '../utils/sceneHelpers.js';
 export default class MenuInicial extends Phaser.Scene {
 
     constructor() {
@@ -27,6 +28,7 @@ export default class MenuInicial extends Phaser.Scene {
     }
 
     create() {
+        registerTweenCleanup(this);
         const { width, height } = this.scale;
 
         this.menuMusic = this.sound.get('musicaFundo');

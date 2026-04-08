@@ -1,5 +1,6 @@
 // Renderiza os frames estáticos da cutscene em camadas.
 // Cada novo frame recebe depth maior para manter o efeito de sobreposição.
+import { registerTweenCleanup } from '../../utils/sceneHelpers.js';
 class CutsceneFrameManager {
 
     constructor(scene, frameConfigs) {
@@ -368,6 +369,7 @@ export default class CutsceneInicial extends Phaser.Scene {
     }
 
     create() {
+        registerTweenCleanup(this);
 
         // cria fundo preto da cutscene
         this.createOverlayBackground();

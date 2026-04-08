@@ -1,5 +1,6 @@
 import ZoomableImageComponent from '../objects/ZoomOutsideToggle.js';
 import GameState from '../utils/GameState.js';
+import { registerTweenCleanup } from '../utils/sceneHelpers.js';
 
 export default class FimDoDia01 extends Phaser.Scene {
     constructor() {
@@ -7,6 +8,7 @@ export default class FimDoDia01 extends Phaser.Scene {
     }
 
     create() {
+        registerTweenCleanup(this);
         this.resetarEstadoInteracoes();
         this.add.image(this.scale.width / 2, this.scale.height / 2, 'fimDoDiaFundo').setDisplaySize(this.scale.width, this.scale.height);
         this.criarObjetosInterativos();
