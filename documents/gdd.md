@@ -797,13 +797,14 @@ Além da identificação, que acontece quando o jogador reconhece no NPC uma sit
 O mundo do jogo se passa em um contexto cotidiano e contemporâneo relacionado ao ambiente financeiro. A experiência é centrada na rotina de trabalho de um consultor financeiro que atende clientes e auxilia na tomada de decisões relacionadas a compras, investimentos e organização financeira.
 A ambientação do jogo alterna principalmente entre dois contextos distintos. O primeiro é o ambiente de trabalho do consultor, representado pelo escritório onde ocorrem os atendimentos aos clientes. Esse espaço possui uma atmosfera mais corporativa, focada em análise de dados financeiros, tomada de decisões e interação com os NPCs.
 O segundo ambiente é a tela de Fim do Dia, que representa o momento em que o personagem retorna para casa após o expediente. Esse espaço possui uma atmosfera mais tranquila e funciona como um momento de pausa na experiência principal, permitindo ao jogador visualizar seu desempenho e realizar atividades relacionadas ao planejamento financeiro do personagem.
-Essa alternância entre os dois ambientes busca representar o equilíbrio entre a vida profissional e a organização financeira pessoal, reforçando a proposta educativa do jogo.
+Além desses contextos, durante os atendimentos o jogo exibe telas de sistema (como a Tela de Feedback) para informar erros e acertos e reforçar o aprendizado, sem configurar uma nova locação explorável.
+Essa alternância entre os ambientes e telas de suporte busca representar o equilíbrio entre a vida profissional e a organização financeira pessoal, reforçando a proposta educativa do jogo.
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 <!--Revisado por Bento-->
-O jogo possui duas principais locações que estruturam a experiência do jogador: o escritório do consultor financeiro e o ambiente de fim de dia.
+O jogo possui duas principais locações que estruturam a experiência do jogador: o escritório do consultor financeiro e o ambiente de fim de dia. Além disso, durante o expediente, uma Tela de Feedback pode ser exibida como camada de sistema para informar erros e acertos do jogador.
 O escritório é o cenário onde ocorre a maior parte da jogabilidade. Nesse ambiente, o jogador permanece na mesa de trabalho do consultor enquanto diferentes clientes chegam para apresentar suas situações financeiras. A interação acontece por meio dos elementos presentes na interface do jogo, como fichas com informações financeiras dos NPCs, opções de diálogo e ferramentas de análise utilizadas para orientar as decisões.
-A segunda locação é a tela de Fim do Dia, que representa a casa do personagem após o expediente. Esse ambiente funciona como um espaço complementar ao escritório, no qual o jogador pode visualizar seu desempenho no trabalho e acessar elementos relacionados ao planejamento financeiro do consultor. Diferentes objetos presentes nesse cenário permitem acessar funcionalidades específicas do jogo, como o monitor, e o calendário.
+A segunda locação é a tela de Fim do Dia, que representa a casa do personagem após o expediente. Esse ambiente funciona como um espaço complementar ao escritório, no qual o jogador pode visualizar seu desempenho no trabalho e acessar elementos relacionados ao planejamento financeiro do consultor. Diferentes objetos presentes nesse cenário permitem acessar funcionalidades específicas do jogo, como o monitor, o calendário, o livro e o guarda-roupa.
 
 #### 3.3.1.1. Tela de Feedback (erros e acertos)
 
@@ -821,7 +822,8 @@ O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do pe
 **Objetos interativos e função de cada um:**
 - **Monitor** → abre o planejamento financeiro com os gastos do dia.
 - **Calendário** → exibe o progresso e permite avançar para o próximo dia.
-- **Livro** → acessa tela de dicas ou minigames.
+- **Livro** → acessa tela de dicas.
+- **Guarda-roupa** → acessa minigames (no momento, o minigame de carrinhos).
 
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-calendario.png — zoom do calendário com marcador de dia -->
 <img src="./assets/imagenssecao3/3.3.1/cliqueCalendario.png" width="80%">
@@ -832,6 +834,8 @@ O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do pe
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-livro.png — tela ao clicar no livro -->
 <img src="./assets/imagenssecao3/3.3.1/cliqueLivro.png" width="80%">
 
+<!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-guarda-roupa.png — tela ao clicar no guarda-roupa (minigame de carrinhos) -->
+
 **Função narrativa da tela:**
 Esta tela atua como transição entre dias, permitindo reflexão sobre desempenho e consequências das escolhas antes de iniciar o próximo atendimento.
 
@@ -841,7 +845,7 @@ Esta tela atua como transição entre dias, permitindo reflexão sobre desempenh
 O jogo não possui deslocamento por mapas (não há “andar” entre áreas). A experiência alterna entre telas internas, principalmente o escritório do consultor (atendimentos) e as telas de transição/suporte, como Feedback (erros e acertos) e Fim do Dia (casa do personagem). A navegação acontece por transições de cena e interações com a interface.<br><br>
 
 - **Interação do Jogador:**<br>
-A interação é majoritariamente Point and Click (apontar e clicar). No escritório, o jogador usa o mouse para acessar o computador do jogo, ler fichas com a realidade financeira de cada cliente e escolher opções de decisão/diálogo. No Fim do Dia, o jogador interage com objetos do quarto (monitor, calendário e livro) para acessar funcionalidades de planejamento e apoio.<br><br>
+A interação é majoritariamente Point and Click (apontar e clicar). No escritório, o jogador usa o mouse para acessar o computador do jogo, ler fichas com a realidade financeira de cada cliente e escolher opções de decisão/diálogo. No Fim do Dia, o jogador interage com objetos do quarto (monitor, calendário, livro e guarda-roupa) para acessar funcionalidades de planejamento, dicas e minigames.<br><br>
 
 - **Dinâmica Principal:**<br>
 A mecânica central é a análise e a tomada de decisão. Em cada atendimento, o jogador precisa entender o que o cliente (NPC) deseja comprar, cruzar essa informação com a situação financeira dele e decidir se a compra faz sentido, orientando-o da melhor forma possível.<br><br>
@@ -887,22 +891,7 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
 3 | ... 
 
-## 3.4. Inventário e Bestiário (sprint 3)
-
-No estado atual do projeto, o jogo não possui sistema de inventário nem bestiário implementados.
-
-O design do jogo foi focado em mecânicas centrais de gameplay, não sendo necessário armazenar itens coletáveis nem registrar criaturas ou inimigos encontrados pelo jogador.
-
-Dessa forma:
-
-Inventário: Não há coleta ou armazenamento de itens durante a jogabilidade.
-
-Bestiário: O jogo não possui sistema de registro ou catalogação de inimigos/criaturas.
-
-Esses sistemas podem ser considerados para versões futuras caso haja expansão do conteúdo ou introdução de novos elementos de progressão.
--->
-
-### 3.3.5. Coleta de arquivos sonoros para o jogo (sprint 4)
+### 3.3.6. Coleta de arquivos sonoros para o jogo (sprint 4)
 *Em um jogo, os sons tem um papel enorme em prender o jogador, dar contexto e aumetar sua imersão no game. Sabendo disso, houve uma coleta de sons variados para serem inseridos no jogo.
 ## 🎧 Sistema de Áudio
 
@@ -917,6 +906,21 @@ Esses sistemas podem ser considerados para versões futuras caso haja expansão 
 | Cartão            | Som do cartão aparecendo na mesa             | Indicar que o cartão está disponível para ser arrastado até a máquina | Boom sounds. Stamp sound effect. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em 25 mar. 2026
 
 <!--Revisado por Mateus-->
+
+## 3.4. Inventário e Bestiário (sprint 3)
+
+No estado atual do projeto, o jogo não possui sistema de inventário nem bestiário implementados.
+
+O design do jogo foi focado em mecânicas centrais de gameplay, não sendo necessário armazenar itens coletáveis nem registrar criaturas ou inimigos encontrados pelo jogador.
+
+Dessa forma:
+
+Inventário: Não há coleta ou armazenamento de itens durante a jogabilidade.
+
+Bestiário: O jogo não possui sistema de registro ou catalogação de inimigos/criaturas.
+
+Esses sistemas podem ser considerados para versões futuras caso haja expansão do conteúdo ou introdução de novos elementos de progressão.
+-->
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2) 
 
@@ -1159,9 +1163,10 @@ Essas mecânicas são desbloqueadas ao final do dia de atendimento.
 
 | Mecânica | Entrada (Input) | Processamento (Sistema) | Saída (Output) |
 |----------|----------------|-------------------------|----------------|
-| Computador (Gestão de Gastos) | Clique no computador | O sistema carrega os dados financeiros do personagem | Exibição de gastos da casa (ex: água, luz) |
+| Monitor (Planejamento Financeiro) | Clique no monitor | O sistema carrega os dados financeiros do personagem | Exibição do planejamento financeiro e dos gastos do dia |
 | Calendário (Progressão) | Clique no calendário | O sistema valida o fim do dia atual | Avanço para o próximo dia |
-| Guarda-roupa (Minigames) | Clique no guarda-roupa | O sistema inicia um minigame | Acesso a atividades secundárias |
+| Livro (Dicas) | Clique no livro | O sistema carrega conteúdos educativos | Exibição de dicas e orientações financeiras |
+| Guarda-roupa (Minigames) | Clique no guarda-roupa | O sistema inicia um minigame | Acesso ao minigame de carrinhos |
 
 ---
 
