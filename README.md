@@ -29,10 +29,10 @@
     <tr>
       <td align="center"><a href="[LinkedIn]"><img style="border-radius: 20%;" src="../assetsreadmeprovisorio\integrantes\ArthurLoyola.jpeg" width="100px;" alt="" /><br><sub><b>Arthur Loyola</b></sub></a></td>
       <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="../assetsreadmeprovisorio/integrantes/Bento.jpg" width="100px;" alt=""/><br><sub><b>Bento Tenório</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="<foto Dominique>" width="100px;" alt=""/><br><sub><b>Dominique Miller</b></sub></a></td>
+      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="../assetsreadmeprovisorio\integrantes\Dominique.png" width="100px;" alt=""/><br><sub><b>Dominique M.</b></sub></a></td>
       <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="../assetsreadmeprovisorio/integrantes/Luiz.jpg" width="100px;" alt=""/><br><sub><b>Luiz Cazelatto</b></sub></a></td>
       <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="../assetsreadmeprovisorio/integrantes/Luca.jpg" width="100px;" alt=""/><br><sub><b>Luca Ferraresi</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="<foto Mateus>" width="100px;" alt=""/><br><sub><b>Mateus Fischel</b></sub></a></td>
+      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="../assetsreadmeprovisorio/integrantes/Mateus.png" width="100px;" alt=""/><br><sub><b>Mateus F.</b></sub></a></td>
       <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="<foto Rafael Rivieri>" width="100px;" alt=""/><br><sub><b>Rafael Rivieri</b></sub></a></td>
       <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="<foto Rafael Morgado>" width="100px;" alt=""/><br><sub><b>Rafael Morgado Ferreira</b></sub></a></td>
     </tr>
