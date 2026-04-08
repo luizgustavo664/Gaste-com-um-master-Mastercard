@@ -538,7 +538,9 @@ O único personagem controlável pelo jogador é o consultor financeiro, protago
 O personagem não possui habilidades irreais ou poderes especiais. Em vez disso, ele utiliza ferramentas profissionais comuns no ambiente de trabalho, como o acesso a dados bancários dos clientes e um celular corporativo com aplicativos de apoio educacional.
 O principal recurso disponível no aparelho é a função de guia informativo, contendo informações sobre crédito, débito, pré-pago e juros.
 Visualmente, o personagem é representado como um jovem adulto com cabelo cacheado, óculos de grau e traje formal, reforçando sua identidade profissional dentro do ambiente bancário.<br>
-<img src="./assets/imagenssecao3/personagemNeutro.png">
+<p align="center">
+  <img src="./assets/imagenssecao3/personagemNeutro.png" width="250">
+</p>
 
 <br>Consultor
 
@@ -550,7 +552,7 @@ Personagem em pixel art para jogo 2D. Jovem profissional com cabelo cacheado cas
 
 <img src="./assets/imagenssecao3/celularInterface.png">
 
-[Link de acesso para Concept Art](https://drive.google.com/file/d/1_MpLhuDA86Q0yi2HaDxdtiCoEVCDw20X/view?usp=sharing)
+[Link de acesso para imagem de maior qualidade](https://drive.google.com/file/d/1_MpLhuDA86Q0yi2HaDxdtiCoEVCDw20X/view?usp=sharing)
 
 <br>Visual do celular
 
@@ -575,7 +577,10 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 
 **Decisão correta:** NÃO parcelar — tinha saldo suficiente para pagar à vista
 
+<p align="center">
 <img src="./assets/imagenssecao3/personagemCego.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroMarcos.png" width="40%">
+</p>
+
 
 **Diálogo de entrada:**
 > Oi, meu nome é Marcos.
@@ -604,7 +609,9 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 
 **Decisão correta:** SIM — usar o cartão pré-pago para não perder o controle do orçamento
 
+<p align="center">
 <img src="./assets/imagenssecao3/personagemJessica.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJessica.png" width="40%">
+</p>
 
 **Diálogo de entrada:**
 > Oi… eu sou a Jéssica. Eu cuido da casa e dos meus filhos sozinha.
@@ -635,7 +642,9 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 
 **Decisão correta:** NÃO comprar — o valor do tênis ultrapassa o saldo disponível e não é uma necessidade
 
+<p align="center">
 <img src="./assets/imagenssecao3/personagemMexicano.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroRoberto.png" width="40%">
+</p>
 
 **Diálogo de entrada:**
 > Vi um tênis de R$ 400,00 que gostei muito.
@@ -664,7 +673,9 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 
 **Decisão correta:** SIM adiar — parcelar comprometeria o orçamento por vários meses sem necessidade imediata
 
+<p align="center">
 <img src="./assets/imagenssecao3/personagemDeficiente.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroCarlos.png" width="40%">
+</p>
 
 **Diálogo de entrada:**
 > Oi, consultor… eu estou tentando organizar melhor minhas finanças.
@@ -695,7 +706,9 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 
 **Decisão correta:** NÃO comprar — sem reserva de emergência, qualquer imprevisto colocaria as finanças em risco
 
+<p align="center">
 <img src="./assets/imagenssecao3/personagemAndrogena.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroAlex.png" width="40%">
+</p>
 
 **Diálogo de entrada:**
 > Quero comprar um smartwatch de R$ 1.650,00.
@@ -724,7 +737,9 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 
 **Decisão correta:** SIM investir — a chapa é um investimento produtivo que pode aumentar a renda do negócio
 
+<p align="center">
 <img src="./assets/imagenssecao3/personagemJulia.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJulia.png" width="40%">
+</p>
 
 **Diálogo de entrada:**
 > Tenho um negócio de lanches.
@@ -752,8 +767,9 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 
 **Aprendizado:** Apresenta as mecânicas do jogo e contextualiza o ambiente de trabalho
 
+<p align="center">
 <img src="./assets/imagenssecao4/chefeKatia.png" width="20%"> <img src="./assets/imagenssecao3/fichas/quadroKatia.png" width="40%">
-
+</p>
 Referências:
 Carlos
 Referência: Sprite criado com Gemini (Nano Banana Pro) a partir de prompt para geração de personagem em pixel art estilo retrô 16-bits.
@@ -794,13 +810,14 @@ Além da identificação, que acontece quando o jogador reconhece no NPC uma sit
 O mundo do jogo se passa em um contexto cotidiano e contemporâneo relacionado ao ambiente financeiro. A experiência é centrada na rotina de trabalho de um consultor financeiro que atende clientes e auxilia na tomada de decisões relacionadas a compras, investimentos e organização financeira.
 A ambientação do jogo alterna principalmente entre dois contextos distintos. O primeiro é o ambiente de trabalho do consultor, representado pelo escritório onde ocorrem os atendimentos aos clientes. Esse espaço possui uma atmosfera mais corporativa, focada em análise de dados financeiros, tomada de decisões e interação com os NPCs.
 O segundo ambiente é a tela de Fim do Dia, que representa o momento em que o personagem retorna para casa após o expediente. Esse espaço possui uma atmosfera mais tranquila e funciona como um momento de pausa na experiência principal, permitindo ao jogador visualizar seu desempenho e realizar atividades relacionadas ao planejamento financeiro do personagem.
-Essa alternância entre os dois ambientes busca representar o equilíbrio entre a vida profissional e a organização financeira pessoal, reforçando a proposta educativa do jogo.
+Além desses contextos, durante os atendimentos o jogo exibe telas de sistema (como a Tela de Feedback) para informar erros e acertos e reforçar o aprendizado, sem configurar uma nova locação explorável.
+Essa alternância entre os ambientes e telas de suporte busca representar o equilíbrio entre a vida profissional e a organização financeira pessoal, reforçando a proposta educativa do jogo.
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 <!--Revisado por Bento-->
-O jogo possui duas principais locações que estruturam a experiência do jogador: o escritório do consultor financeiro e o ambiente de fim de dia.
+O jogo possui duas principais locações que estruturam a experiência do jogador: o escritório do consultor financeiro e o ambiente de fim de dia. Além disso, durante o expediente, uma Tela de Feedback pode ser exibida como camada de sistema para informar erros e acertos do jogador.
 O escritório é o cenário onde ocorre a maior parte da jogabilidade. Nesse ambiente, o jogador permanece na mesa de trabalho do consultor enquanto diferentes clientes chegam para apresentar suas situações financeiras. A interação acontece por meio dos elementos presentes na interface do jogo, como fichas com informações financeiras dos NPCs, opções de diálogo e ferramentas de análise utilizadas para orientar as decisões.
-A segunda locação é a tela de Fim do Dia, que representa a casa do personagem após o expediente. Esse ambiente funciona como um espaço complementar ao escritório, no qual o jogador pode visualizar seu desempenho no trabalho e acessar elementos relacionados ao planejamento financeiro do consultor. Diferentes objetos presentes nesse cenário permitem acessar funcionalidades específicas do jogo, como o monitor, e o calendário.
+A segunda locação é a tela de Fim do Dia, que representa a casa do personagem após o expediente. Esse ambiente funciona como um espaço complementar ao escritório, no qual o jogador pode visualizar seu desempenho no trabalho e acessar elementos relacionados ao planejamento financeiro do consultor. Diferentes objetos presentes nesse cenário permitem acessar funcionalidades específicas do jogo, como o monitor, o calendário, o livro e o guarda-roupa.
 
 #### 3.3.1.1. Tela de Feedback (erros e acertos)
 
@@ -818,7 +835,8 @@ O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do pe
 **Objetos interativos e função de cada um:**
 - **Monitor** → abre o planejamento financeiro com os gastos do dia.
 - **Calendário** → exibe o progresso e permite avançar para o próximo dia.
-- **Livro** → acessa tela de dicas ou minigames.
+- **Livro** → acessa tela de dicas.
+- **Guarda-roupa** → acessa minigames (no momento, o minigame de carrinhos).
 
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-calendario.png — zoom do calendário com marcador de dia -->
 <img src="./assets/imagenssecao3/3.3.1/cliqueCalendario.png" width="80%">
@@ -829,6 +847,8 @@ O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do pe
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-livro.png — tela ao clicar no livro -->
 <img src="./assets/imagenssecao3/3.3.1/cliqueLivro.png" width="80%">
 
+<!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-guarda-roupa.png — tela ao clicar no guarda-roupa (minigame de carrinhos) -->
+
 **Função narrativa da tela:**
 Esta tela atua como transição entre dias, permitindo reflexão sobre desempenho e consequências das escolhas antes de iniciar o próximo atendimento.
 
@@ -838,7 +858,7 @@ Esta tela atua como transição entre dias, permitindo reflexão sobre desempenh
 O jogo não possui deslocamento por mapas (não há “andar” entre áreas). A experiência alterna entre telas internas, principalmente o escritório do consultor (atendimentos) e as telas de transição/suporte, como Feedback (erros e acertos) e Fim do Dia (casa do personagem). A navegação acontece por transições de cena e interações com a interface.<br><br>
 
 - **Interação do Jogador:**<br>
-A interação é majoritariamente Point and Click (apontar e clicar). No escritório, o jogador usa o mouse para acessar o computador do jogo, ler fichas com a realidade financeira de cada cliente e escolher opções de decisão/diálogo. No Fim do Dia, o jogador interage com objetos do quarto (monitor, calendário e livro) para acessar funcionalidades de planejamento e apoio.<br><br>
+A interação é majoritariamente Point and Click (apontar e clicar). No escritório, o jogador usa o mouse para acessar o computador do jogo, ler fichas com a realidade financeira de cada cliente e escolher opções de decisão/diálogo. No Fim do Dia, o jogador interage com objetos do quarto (monitor, calendário, livro e guarda-roupa) para acessar funcionalidades de planejamento, dicas e minigames.<br><br>
 
 - **Dinâmica Principal:**<br>
 A mecânica central é a análise e a tomada de decisão. Em cada atendimento, o jogador precisa entender o que o cliente (NPC) deseja comprar, cruzar essa informação com a situação financeira dele e decidir se a compra faz sentido, orientando-o da melhor forma possível.<br><br>
@@ -884,6 +904,22 @@ Concept da tela de dados tanto do cliente quanto da proposta debatida.
 2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
 3 | ... 
 
+### 3.3.6. Coleta de arquivos sonoros para o jogo (sprint 4)
+*Em um jogo, os sons tem um papel enorme em prender o jogador, dar contexto e aumetar sua imersão no game. Sabendo disso, houve uma coleta de sons variados para serem inseridos no jogo.
+## 🎧 Sistema de Áudio
+
+| Tipo de Som       | Descrição                                      | Função no Jogo                         | Referência
+|------------------|-----------------------------------------------|---------------------------------------| -----------------------------------------------|
+| Trilha sonora     | Música ambiente de elevador                  | Criar imersão e ambientação           | Thepostfk. Refreshing Elevator music. Disponível em: https://www.youtube.com/watch?v=9v9-Nw4nAZg. Acesso em 27 mar. 2026.
+| Clique de botão   | Som curto estilo teclado                     | Feedback ao interagir com menus       | Creatorassets. Click sound effect. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em 25 mar. 2026
+| Bip maquininha    | Som de bip                                   | Dar feedback ao aproximar o cartão da máquina | Soundbag619. Shop scanner beep sound effect. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em 27 mar. 2026
+| Diálogo do NPC    | Som de beep de voz                           | Indicar que o NPC está falando com o jogador  | Pixel Pug Games. Toriel Dialogue sound effect. Disponível em: https://www.youtube.com/watch?v=sZ7fOC8QaAw. Acesso em 27 mar. 2026
+| Trilha sonora     | Música ambiente na cutsecene do jogo         | Criar ambientação e imersão na cutscene | Pixabay. Disponível em: https://pixabay.com/pt/sound-effects/. Acesso em 27 mar. 2026
+| Papel             | Som de papel                                 | Criar imersão ao abrir o zoom nos dados do cliente | Creatorassets. Paper sound effect. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em 25 mar. 2026
+| Cartão            | Som do cartão aparecendo na mesa             | Indicar que o cartão está disponível para ser arrastado até a máquina | Boom sounds. Stamp sound effect. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em 25 mar. 2026
+
+<!--Revisado por Mateus-->
+
 ## 3.4. Inventário e Bestiário (sprint 3)
 
 No estado atual do projeto, o jogo não possui sistema de inventário nem bestiário implementados.
@@ -898,55 +934,6 @@ Bestiário: O jogo não possui sistema de registro ou catalogação de inimigos/
 
 Esses sistemas podem ser considerados para versões futuras caso haja expansão do conteúdo ou introdução de novos elementos de progressão.
 -->
-
-## 3.3.5 Coleta de Arquivos Sonoros para o Jogo (Sprint 4)
-
-Em um jogo, os sons desempenham um papel importante na imersão, no feedback ao jogador e na comunicação de eventos do sistema. Com base nisso, foi realizada a coleta de diferentes arquivos sonoros para apoiar as interações e reforçar o aprendizado durante o gameplay.
-
----
-
-## Sistema de Áudio
-
-| Tipo de Som | Descrição | Função no Jogo | Referência |
-|-------------|----------|----------------|------------|
-| Trilha sonora | Música ambiente de elevador | Criar imersão e ambientação durante o atendimento | Thepostfk. *Refreshing Elevator Music*. Disponível em: https://www.youtube.com/watch?v=9v9-Nw4nAZg. Acesso em 27 mar. 2026 |
-| Clique de botão | Som curto estilo teclado | Fornecer feedback ao interagir com menus | Creatorassets. *Click sound effect*. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em 25 mar. 2026 |
-| Bip da maquininha | Som de bip | Indicar a interação do cartão com a máquina | Soundbag619. *Shop scanner beep sound effect*. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em 27 mar. 2026 |
-| Diálogo do NPC | Som de beep de voz | Indicar que o NPC está se comunicando com o jogador | Pixel Pug Games. *Toriel Dialogue sound effect*. Disponível em: https://www.youtube.com/watch?v=sZ7fOC8QaAw. Acesso em 27 mar. 2026 |
-| Trilha sonora | Música ambiente da cutscene | Criar ambientação e reforçar a narrativa | Pixabay. Disponível em: https://pixabay.com/pt/sound-effects/. Acesso em 27 mar. 2026 |
-| Papel | Som de papel | Reforçar a interação ao abrir o zoom nos dados do cliente | Creatorassets. *Paper sound effect*. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em 25 mar. 2026 |
-| Cartão | Som de impacto leve | Indicar que o cartão apareceu na mesa | Boom Sounds. *Stamp sound effect*. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em 25 mar. 2026 |
-
----
-
-## Lógica de Áudio Adaptativo
-
-O sistema de áudio do jogo utiliza variações sonoras para reforçar o resultado das ações do jogador.
-
-### Funcionamento
-
-- Ao interagir com a maquininha, o som reproduzido varia de acordo com o resultado da decisão:
-  
-  - **Decisão correta:**
-    - reprodução de som positivo (bip limpo/confirmado)
-    - reforça acerto e decisão adequada
-  
-  - **Decisão incorreta:**
-    - reprodução de som diferenciado (bip negativo ou falha)
-    - indica erro e alerta o jogador
-
-### Objetivo
-
-- fornecer feedback imediato  
-- reforçar o aprendizado por meio de estímulos auditivos  
-- aumentar a imersão do jogador  
-
-### Observação
-
-O áudio não altera os sistemas do jogo, atuando exclusivamente como feedback sensorial complementar às decisões do jogador.
-
-
-<!--Revisado por Mateus-->
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2) 
 
@@ -1189,9 +1176,10 @@ Essas mecânicas são desbloqueadas ao final do dia de atendimento.
 
 | Mecânica | Entrada (Input) | Processamento (Sistema) | Saída (Output) |
 |----------|----------------|-------------------------|----------------|
-| Computador (Gestão de Gastos) | Clique no computador | O sistema carrega os dados financeiros do personagem | Exibição de gastos da casa (ex: água, luz) |
+| Monitor (Planejamento Financeiro) | Clique no monitor | O sistema carrega os dados financeiros do personagem | Exibição do planejamento financeiro e dos gastos do dia |
 | Calendário (Progressão) | Clique no calendário | O sistema valida o fim do dia atual | Avanço para o próximo dia |
-| Guarda-roupa (Minigames) | Clique no guarda-roupa | O sistema inicia um minigame | Acesso a atividades secundárias |
+| Livro (Dicas) | Clique no livro | O sistema carrega conteúdos educativos | Exibição de dicas e orientações financeiras |
+| Guarda-roupa (Minigames) | Clique no guarda-roupa | O sistema inicia um minigame | Acesso ao minigame de carrinhos |
 
 ---
 
