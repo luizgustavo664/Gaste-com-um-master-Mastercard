@@ -805,19 +805,49 @@ O jogo possui duas principais locações que estruturam a experiência do jogado
 O escritório é o cenário onde ocorre a maior parte da jogabilidade. Nesse ambiente, o jogador permanece na mesa de trabalho do consultor enquanto diferentes clientes chegam para apresentar suas situações financeiras. A interação acontece por meio dos elementos presentes na interface do jogo, como fichas com informações financeiras dos NPCs, opções de diálogo e ferramentas de análise utilizadas para orientar as decisões.
 A segunda locação é a tela de Fim do Dia, que representa a casa do personagem após o expediente. Esse ambiente funciona como um espaço complementar ao escritório, no qual o jogador pode visualizar seu desempenho no trabalho e acessar elementos relacionados ao planejamento financeiro do consultor. Diferentes objetos presentes nesse cenário permitem acessar funcionalidades específicas do jogo, como o monitor, e o calendário.
 
+#### 3.3.1.1. Tela de Feedback (erros e acertos)
+
+Durante o expediente, o jogo apresenta uma Tela de Feedback responsável por informar ao jogador os erros e acertos do dia, reforçando o aprendizado a partir das decisões tomadas.
+
+<!-- 🖼️ INSERIR IMAGEM: tela-feedback.png — tela mostrando feedback de erros e acertos -->
+<img src="./assets/imagenssecao3/3.3.1/telaFeedback.png" width="80%">
+
+#### 3.3.1.2. Tela de Fim do Dia
+
+O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do personagem, com uma atmosfera mais tranquila e intimista em comparação ao escritório. Esse espaço reforça a transição entre o ritmo de trabalho e o momento de reflexão, oferecendo um local onde o jogador pode revisar resultados e se preparar para a próxima fase.
+
+<img src="./assets/imagenssecao3/3.3.1/telaFimDoDia.png" width="80%">
+
+**Objetos interativos e função de cada um:**
+- **Monitor** → abre o planejamento financeiro com os gastos do dia.
+- **Calendário** → exibe o progresso e permite avançar para o próximo dia.
+- **Livro** → acessa tela de dicas ou minigames.
+
+<!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-calendario.png — zoom do calendário com marcador de dia -->
+<img src="./assets/imagenssecao3/3.3.1/cliqueCalendario.png" width="80%">
+
+<!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-monitor.png — painel de planejamento financeiro aberto -->
+<img src="./assets/imagenssecao3/3.3.1/cliqueMonitor.png" width="80%">
+
+<!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-livro.png — tela ao clicar no livro -->
+<img src="./assets/imagenssecao3/3.3.1/cliqueLivro.png" width="80%">
+
+**Função narrativa da tela:**
+Esta tela atua como transição entre dias, permitindo reflexão sobre desempenho e consequências das escolhas antes de iniciar o próximo atendimento.
+
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 <!--Revisado por Bento-->
 - **Ambientação e Navegação:**<br>
-O jogo se passa inteiramente dentro da sala do consultor. A navegação não consiste em andar por mapas, mas sim em interagir com os elementos do escritório e tomar decisões.<br><br>
+O jogo não possui deslocamento por mapas (não há “andar” entre áreas). A experiência alterna entre telas internas, principalmente o escritório do consultor (atendimentos) e as telas de transição/suporte, como Feedback (erros e acertos) e Fim do Dia (casa do personagem). A navegação acontece por transições de cena e interações com a interface.<br><br>
 
 - **Interação do Jogador:**<br>
-Tudo acontece na mesa de trabalho, no estilo Point and Click (apontar e clicar). O jogador usa o mouse para acessar o computador do jogo, ler fichas com a realidade financeira de cada cliente e escolher as melhores opções de diálogo.<br><br>
+A interação é majoritariamente Point and Click (apontar e clicar). No escritório, o jogador usa o mouse para acessar o computador do jogo, ler fichas com a realidade financeira de cada cliente e escolher opções de decisão/diálogo. No Fim do Dia, o jogador interage com objetos do quarto (monitor, calendário e livro) para acessar funcionalidades de planejamento e apoio.<br><br>
 
 - **Dinâmica Principal:**<br>
 A mecânica central é a análise e a tomada de decisão. Em cada atendimento, o jogador precisa entender o que o cliente (NPC) deseja comprar, cruzar essa informação com a situação financeira dele e decidir se a compra faz sentido, orientando-o da melhor forma possível.<br><br>
 
 - **Progressão do Jogo:**<br>
-Como não há mudança de cenário, o avanço é marcado pela passagem do tempo. O jogo é dividido em dias de trabalho ou turnos. Ao final de cada expediente, o jogador recebe um painel de desempenho e então avança para o próximo dia.<br><br>
+O jogo é dividido em dias de trabalho/turnos. O avanço é marcado pela passagem do tempo e pela conclusão dos atendimentos: ao final do expediente, o jogador recebe feedback sobre suas decisões e acessa a tela de Fim do Dia antes de avançar para o próximo dia.<br><br>
 
 - **Progresso e Recompensas:**<br>
 Para transmitir evolução ao jogador, o jogo utiliza um sistema de customização. O dinheiro (bônus) obtido ao realizar bons atendimentos pode ser gasto em uma loja virtual acessada pelo computador do escritório, permitindo a compra de itens para personalizar o personagem e trazer novidades visuais à tela.
@@ -1673,39 +1703,28 @@ As fases deste dia focam nas mecânicas básicas de educação financeira:
 
 ### Fase 1 – Marcos
 
-<img src="./assets/imagenssecao4/npcs/personagemCego.png" width="20%">
+<img src="./assets/imagenssecao3/personagemCego.png" width="25%">
 
-Marcos deseja comprar um fogão no valor de R$ 500, possuindo saldo suficiente para pagamento à vista, mas considera parcelar.
-
-O jogador deve identificar que o parcelamento é desnecessário e gera custo adicional.
-
-**Aprendizado:** diferença entre débito e crédito e impacto dos juros.
+- **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
+- **Conceito financeiro (no sistema):** parcelamento vs. pagamento à vista e custo de juros (`NpcData.js` → `configDecisao.id: caso-marcos`)
 
 ---
 
 ### Fase 2 – Jéssica
 
-<img src="./assets/imagenssecao4/npcs/personagemMulher2.png" width="20%">
+<img src="./assets/imagenssecao3/personagemJessica.png" width="25%">
 
-Jéssica precisa comprar material escolar no valor de R$ 300, equivalente ao seu saldo disponível.
-
-Ela considera utilizar um cartão pré-pago para manter controle do orçamento.
-
-O jogador deve reconhecer que o cartão pré-pago ajuda a evitar gastos além do limite.
-
-**Aprendizado:** controle de gastos e uso consciente de ferramentas financeiras.
+- **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
+- **Conceito financeiro (no sistema):** cartão pré-pago como ferramenta de controle de orçamento/limite (`NpcData.js` → `configDecisao.id: caso-jessica`)
 
 ---
 
 ### Fase 3 – Roberto
 
-<img src="./assets/imagenssecao4/npcs/personagemMexicano.png" width="20%">
+<img src="./assets/imagenssecao3/personagemMexicano.png" width="25%">
 
-Roberto deseja comprar um tênis de R$ 400, mas possui apenas R$ 200 disponíveis.
-
-O jogador deve identificar que a compra não é necessária no momento.
-
-**Aprendizado:** priorização de gastos e consumo consciente.
+- **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
+- **Conceito financeiro (no sistema):** priorização de gastos/consumo consciente (necessidade vs. desejo) (`NpcData.js` → `configDecisao.id: caso-roberto`)
 
 ---
 
@@ -1719,39 +1738,28 @@ As fases introduzem conceitos mais avançados:
 
 ### Fase 1 – Carlos
 
-<img src="./assets/imagenssecao4/npcs/personagemDeficiente.png" width="20%">
+<img src="./assets/imagenssecao3/personagemDeficiente.png" width="25%">
 
-Carlos deseja comprar uma geladeira de R$ 1.200, mas possui apenas R$ 300 disponíveis.
-
-Ele considera parcelar, mesmo não sendo uma necessidade imediata.
-
-O jogador deve identificar que o ideal é adiar a compra e se planejar.
-
-**Aprendizado:** planejamento financeiro e adiamento de consumo.
+- **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
+- **Conceito financeiro (no sistema):** planejamento financeiro e adiamento de consumo/evitar comprometimento do orçamento (`NpcData.js` → `configDecisao.id: caso-carlos`)
 
 ---
 
 ### Fase 2 – Alex
 
-<img src="./assets/imagenssecao4/npcs/personagemAndrogena.png" width="20%">
+<img src="./assets/imagenssecao3/personagemAndrogena.png" width="25%">
 
-Alex deseja comprar um smartwatch de R$ 1.650, possuindo renda suficiente, mas sem reserva de emergência.
-
-O jogador deve avaliar o risco de realizar a compra sem segurança financeira.
-
-**Aprendizado:** comprometimento da renda futura e importância da reserva.
+- **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
+- **Conceito financeiro (no sistema):** reserva de emergência e risco de compra sem colchão financeiro (`NpcData.js` → `configDecisao.id: caso-alex`)
 
 ---
 
 ### Fase 3 – Júlia
 
-<img src="./assets/imagenssecao4/npcs/personagemMulher.png" width="20%">
+<img src="./assets/imagenssecao3/personagemJulia.png" width="25%">
 
-Júlia deseja investir R$ 3.500 em um equipamento para seu negócio, com parcelas de R$ 350.
-
-O jogador deve analisar o impacto das parcelas e o potencial retorno do investimento.
-
-**Aprendizado:** avaliação de investimento e impacto financeiro no longo prazo.
+- **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
+- **Conceito financeiro (no sistema):** avaliação de investimento e impacto de parcelas no longo prazo (`NpcData.js` → `configDecisao.id: caso-julia`)
 
 ---
 
