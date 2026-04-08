@@ -113,6 +113,31 @@ Caso você apenas deseja testar o jogo, sem instalar nenhum programa, basta aces
 Observação: o jogo foi feito para o navegador Google Chrome, portanto há alguns outros navegadores em que ele poderá não ser compatível.
 
 ## 🗃 Histórico de lançamentos
+- **0.5.0** - Sprint 5 _(em andamento)_
+  - Testes de usabilidade e jogabilidade com jogadores reais (playtests)
+  - Revisão e refinamento geral do jogo
+  - Substituição de assets gerados por IA por ilustrações coesas
+  - Refatoração dos concepts dos NPCs para alinhamento visual
+  - Reformulação do tutorial
+  - Novos sons implementados
+  - Tela de parabéns ao final do jogo
+  - Deploy e publicação via GitHub Pages
+  - Revisão completa da documentação do GDD
+  - Apresentação final (pitch)
+  
+- **0.4.0** - Sprint 4
+  - Implementação do minigame do carrinho com estilingue e física cinemática (MU no eixo X e MUV no eixo Y)
+  - Programação completa dos dias 1 e 2 de atendimento
+  - Tela de fim do dia com assets e sistema de calendário
+  - Tela de feedback ao final de cada dia
+  - Barra de progresso com sistema de acertos e erros
+  - Mecânica do celular como guia financeiro in-game
+  - Aba de atalhos e mecânicas acessível durante o jogo
+  - Sistema de metrificação de ganhos e gastos do consultor
+  - Design das informações financeiras de todos os NPCs
+  - Reestruturação completa dos diálogos dos NPCs com alinhamento pedagógico
+  - Novos sons adicionados ao jogo
+  - Sistema de debug para agilizar o desenvolvimento
 
 - **0.3.0** - Sprint 3
   - Implementação da cutscene de abertura com áudio
