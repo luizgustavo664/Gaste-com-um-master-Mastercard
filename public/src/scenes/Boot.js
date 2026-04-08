@@ -14,6 +14,7 @@ export default class Boot extends Phaser.Scene {
         const hostname =
             typeof window !== 'undefined' && window.location ? window.location.hostname : '';
         const isGitLabPages = hostname.includes('.pages.');
+        const preferWebpImages = isGitLabPages;
 
         // Salvaguarda: no GitLab Pages alguns navegadores falham intermitentemente ao carregar mp3 (ERR_HTTP2_PROTOCOL_ERROR),
         // o que acaba quebrando cenas que tentam tocar áudio. Mantemos o jogo jogável sem áudio.
@@ -61,13 +62,18 @@ export default class Boot extends Phaser.Scene {
 
         // Cutscene inicial (imagens):
         // os frames já estão na resolução final do jogo; apenas carregamos as texturas.
-        this.load.image('cenaUm', 'assets/images/cutscene/cenaUm.png');
-        this.load.image('cenaDois', 'assets/images/cutscene/cenaDois.png');
-        this.load.image('cenaTres', 'assets/images/cutscene/cenaTres.png');
-        this.load.image('cenaQuatro', 'assets/images/cutscene/cenaQuatro.png');
-        this.load.image('cenaCinco', 'assets/images/cutscene/cenaCinco.png');
+        const cutsceneImageExt = preferWebpImages ? 'webp' : 'png';
+        this.load.image('cenaUm', `assets/images/cutscene/cenaUm.${cutsceneImageExt}`);
+        this.load.image('cenaDois', `assets/images/cutscene/cenaDois.${cutsceneImageExt}`);
+        this.load.image('cenaTres', `assets/images/cutscene/cenaTres.${cutsceneImageExt}`);
+        this.load.image('cenaQuatro', `assets/images/cutscene/cenaQuatro.${cutsceneImageExt}`);
+        this.load.image('cenaCinco', `assets/images/cutscene/cenaCinco.${cutsceneImageExt}`);
         // Botão visual para pular cutscene (substitui o texto antigo).
-        this.load.image('botaoPular', 'assets/images/cutscene/botaoPular.png');
+        const botaoPularExt = preferWebpImages ? 'webp' : 'png';
+        this.load.image('botaoPular', `assets/images/cutscene/botaoPular.${botaoPularExt}`);
+        if (preferWebpImages) {
+            this.load.image('botaoPularFallback', 'assets/images/cutscene/botaoPular.png');
+        }
         if (!disableAudio) {
             // Cutscene inicial (áudios):
             // cada arquivo é carregado separadamente para permitir controle fino de duração por código.
@@ -95,7 +101,11 @@ export default class Boot extends Phaser.Scene {
         this.load.image('buttonHome', 'assets/images/ui/buttonHome.png');
         this.load.image('ideia', 'assets/images/ui/Lightbulb.png');
         this.load.image('card', 'assets/images/ui/creditCard.png');
-        this.load.image('seta', 'assets/images/ui/Seta.png');
+        const setaExt = preferWebpImages ? 'webp' : 'png';
+        this.load.image('seta', `assets/images/ui/Seta.${setaExt}`);
+        if (preferWebpImages) {
+            this.load.image('setaFallback', 'assets/images/ui/Seta.png');
+        }
         this.load.image('KatiaDados', 'assets/images/ui/KatiaDados.png');
         this.load.image('celular', 'assets/images/celular/celular.png');
         this.load.image('appCredito', 'assets/images/celular/appCredito.png');

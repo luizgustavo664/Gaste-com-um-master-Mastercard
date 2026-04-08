@@ -423,9 +423,19 @@ export default class CutsceneInicial extends Phaser.Scene {
         const buttonMarginRight = 24;
         const buttonMarginBottom = 1;
 
+        const botaoPularKey = this.textures.exists('botaoPular')
+            ? 'botaoPular'
+            : (this.textures.exists('botaoPularFallback') ? 'botaoPularFallback' : null);
+
+        if (!botaoPularKey) {
+            // Se o asset do botão não carregar, ainda permite pular pelo clique em qualquer lugar.
+            this.input.once('pointerdown', () => this.sequenceController.skipSequence());
+            return;
+        }
+
         // cria botão de pular cutscene
         this.skipLabel = this.add
-            .image(this.scale.width - buttonMarginRight, this.scale.height - buttonMarginBottom, 'botaoPular')
+            .image(this.scale.width - buttonMarginRight, this.scale.height - buttonMarginBottom, botaoPularKey)
             .setScale(0.25)
             .setOrigin(1, 1)
             .setDepth(200)

@@ -6,14 +6,29 @@ export default class MenuInicial extends Phaser.Scene {
     }
 
     preload() {
+        const hostname =
+            typeof window !== 'undefined' && window.location ? window.location.hostname : '';
+        const isGitLabPages = hostname.includes('.pages.');
+        const preferWebpImages = isGitLabPages;
+
         const disableAudio =
             typeof window !== 'undefined' && window.__SLAM_DISABLE_AUDIO__ === true;
 
         if (!this.textures.exists('fundo')) {
-            this.load.image('fundo', 'assets/images/ui/imagemFundoMenu.png');
+            if (preferWebpImages) {
+                this.load.image('fundo', 'assets/images/ui/imagemFundoMenu.webp');
+                this.load.image('fundoFallback', 'assets/images/ui/imagemFundoMenu.png');
+            } else {
+                this.load.image('fundo', 'assets/images/ui/imagemFundoMenu.png');
+            }
         }
         if (!this.textures.exists('logo')) {
-            this.load.image('logo', 'assets/images/ui/logoFinal.png');
+            if (preferWebpImages) {
+                this.load.image('logo', 'assets/images/ui/logoFinal.webp');
+                this.load.image('logoFallback', 'assets/images/ui/logoFinal.png');
+            } else {
+                this.load.image('logo', 'assets/images/ui/logoFinal.png');
+            }
         }
 
         if (!this.textures.exists('botao')) {
@@ -36,7 +51,16 @@ export default class MenuInicial extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
 
-        this.add.image(width / 2, height / 2, 'fundo').setScale(1);
+        const fundoKey = this.textures.exists('fundo')
+            ? 'fundo'
+            : (this.textures.exists('fundoFallback') ? 'fundoFallback' : null);
+
+        if (fundoKey) {
+            this.add.image(width / 2, height / 2, fundoKey).setScale(1);
+        } else {
+            // Salvaguarda: se a imagem de fundo falhar no Pages, ainda mostra um fundo sólido.
+            this.add.rectangle(width / 2, height / 2, width, height, 0x000000, 1);
+        }
 
         this.criarBotaoMenu({
             key: 'botao',
@@ -99,7 +123,13 @@ export default class MenuInicial extends Phaser.Scene {
                 this.scene.start('TelaDicas');
             }
         });
-        this.add.image(width / 2, height / 2 - 180, 'logo').setScale(0.8);
+        const logoKey = this.textures.exists('logo')
+            ? 'logo'
+            : (this.textures.exists('logoFallback') ? 'logoFallback' : null);
+
+        if (logoKey) {
+            this.add.image(width / 2, height / 2 - 180, logoKey).setScale(0.8);
+        }
 
     }
 

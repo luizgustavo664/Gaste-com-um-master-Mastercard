@@ -89,18 +89,29 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     criarCartao() {
-        this.seta = this.add.image(145, 675, 'seta')
-            .setScale(0.05)
-            .setDepth(1);
+        const setaKey = this.textures.exists('seta')
+            ? 'seta'
+            : (this.textures.exists('setaFallback') ? 'setaFallback' : null);
 
-        this.tweens.add({
-            targets: this.seta,
-            scale: 0.06,
-            duration: 500,
-            ease: 'Sine.easeInOut',
-            yoyo: true,
-            repeat: -1
-        });
+        if (!setaKey) {
+            // Se a seta falhar no Pages, o tutorial ainda funciona sem ela.
+            this.seta = null;
+        } else {
+            this.seta = this.add.image(145, 675, setaKey)
+                .setScale(0.05)
+                .setDepth(1);
+        }
+
+        if (this.seta) {
+            this.tweens.add({
+                targets: this.seta,
+                scale: 0.06,
+                duration: 500,
+                ease: 'Sine.easeInOut',
+                yoyo: true,
+                repeat: -1
+            });
+        }
 
         this.cartao = new Draggable(this, 200, 650, 'cartao')
             .setScale(0.12)
