@@ -11,6 +11,7 @@ export default {
     pixelArt: true,
     width: WIDTH,
     height: HEIGHT,
+    parent: 'game-container',
     scale: {
         mode: Phaser.Scale.FIT,
         autoCenter: Phaser.Scale.CENTER_BOTH,
