@@ -11,6 +11,22 @@ export default class Boot extends Phaser.Scene {
 
     // preload() é chamado automaticamente antes de create(); carregue assets aqui.
     preload() {
+        const hostname =
+            typeof window !== 'undefined' && window.location ? window.location.hostname : '';
+        const isGitLabPages = hostname.includes('.pages.');
+
+        // Salvaguarda: no GitLab Pages alguns navegadores falham intermitentemente ao carregar mp3 (ERR_HTTP2_PROTOCOL_ERROR),
+        // o que acaba quebrando cenas que tentam tocar áudio. Mantemos o jogo jogável sem áudio.
+        // Para reativar áudio no Pages futuramente, basta setar `window.__SLAM_DISABLE_AUDIO__ = false` antes do Boot.
+        const disableAudio =
+            typeof window !== 'undefined' && typeof window.__SLAM_DISABLE_AUDIO__ === 'boolean'
+                ? window.__SLAM_DISABLE_AUDIO__
+                : isGitLabPages;
+
+        if (typeof window !== 'undefined') {
+            window.__SLAM_DISABLE_AUDIO__ = disableAudio;
+        }
+
         // Mitiga erros intermitentes de rede/HTTP2 no Pages reduzindo concorrência e aumentando retentativas.
         // (Mesmo com config global em `gameConfig.js`, reforçamos aqui para garantir que o LoaderPlugin pegue.)
         this.load.enableParallel = false;
@@ -52,19 +68,21 @@ export default class Boot extends Phaser.Scene {
         this.load.image('cenaCinco', 'assets/images/cutscene/cenaCinco.png');
         // Botão visual para pular cutscene (substitui o texto antigo).
         this.load.image('botaoPular', 'assets/images/cutscene/botaoPular.png');
-        // Cutscene inicial (áudios):
-        // cada arquivo é carregado separadamente para permitir controle fino de duração por código.
-        // Observação: no projeto a pasta é "sonsCutscene" (sem espaço no caminho físico).
-        this.load.audio('despertador', 'assets/images/cutscene/sonsCutscene/cenaAcordando/despertador.mp3');
-        this.load.audio('somSusto', 'assets/images/cutscene/sonsCutscene/cenaAcordando/somSusto.mp3');
-        this.load.audio('arrumandoCama', 'assets/images/cutscene/sonsCutscene/cenaAcordando/arrumandoCama.mp3');
-        this.load.audio('correndo', 'assets/images/cutscene/sonsCutscene/cenaCarro/correndo.mp3');
-        this.load.audio('abrindoCarro', 'assets/images/cutscene/sonsCutscene/cenaCarro/abrindoCarro.mp3');
-        this.load.audio('somCarroAndando', 'assets/images/cutscene/sonsCutscene/cenaTransito/somCarroAndando.mp3');
-        this.load.audio('somEngarrafamento', 'assets/images/cutscene/sonsCutscene/cenaTransito/engarrafamento.mp3');
-        this.load.audio('somTrabalho', 'assets/images/cutscene/sonsCutscene/cenaTrabalho/somTrabalho.mp3');
-        this.load.audio('somAlivio', 'assets/images/cutscene/sonsCutscene/cenaTrabalho/somAlivio.mp3');
-        this.load.audio('somElevador', 'assets/images/cutscene/sonsCutscene/cenaElevador/somElevador.mp3');
+        if (!disableAudio) {
+            // Cutscene inicial (áudios):
+            // cada arquivo é carregado separadamente para permitir controle fino de duração por código.
+            // Observação: no projeto a pasta é "sonsCutscene" (sem espaço no caminho físico).
+            this.load.audio('despertador', 'assets/images/cutscene/sonsCutscene/cenaAcordando/despertador.mp3');
+            this.load.audio('somSusto', 'assets/images/cutscene/sonsCutscene/cenaAcordando/somSusto.mp3');
+            this.load.audio('arrumandoCama', 'assets/images/cutscene/sonsCutscene/cenaAcordando/arrumandoCama.mp3');
+            this.load.audio('correndo', 'assets/images/cutscene/sonsCutscene/cenaCarro/correndo.mp3');
+            this.load.audio('abrindoCarro', 'assets/images/cutscene/sonsCutscene/cenaCarro/abrindoCarro.mp3');
+            this.load.audio('somCarroAndando', 'assets/images/cutscene/sonsCutscene/cenaTransito/somCarroAndando.mp3');
+            this.load.audio('somEngarrafamento', 'assets/images/cutscene/sonsCutscene/cenaTransito/engarrafamento.mp3');
+            this.load.audio('somTrabalho', 'assets/images/cutscene/sonsCutscene/cenaTrabalho/somTrabalho.mp3');
+            this.load.audio('somAlivio', 'assets/images/cutscene/sonsCutscene/cenaTrabalho/somAlivio.mp3');
+            this.load.audio('somElevador', 'assets/images/cutscene/sonsCutscene/cenaElevador/somElevador.mp3');
+        }
 
         //Elementos - ASSETS COMPARTILHADOS
         this.load.image('cartao', 'assets/images/ui/cartao.png');
@@ -97,9 +115,11 @@ export default class Boot extends Phaser.Scene {
         this.load.image('planejamentoFundo', 'assets/images/telaFimDoDia/planejamentoFinanceiro/planejamentoFinanceiroFundo.png');
         
         //Audio - ASSETS COMPARTILHADOS
-        this.load.audio('blipEmo', 'assets/audio/audioEmo.mp3');
-        this.load.audio('bipMaquininha', 'assets/audio/bipMaquininha.mp3');
-        this.load.audio('musicaFundo', 'assets/audio/musicaDeFundo.mp3');
+        if (!disableAudio) {
+            this.load.audio('blipEmo', 'assets/audio/audioEmo.mp3');
+            this.load.audio('bipMaquininha', 'assets/audio/bipMaquininha.mp3');
+            this.load.audio('musicaFundo', 'assets/audio/musicaDeFundo.mp3');
+        }
 
         //npcs
         this.load.image('carlos', 'assets/images/npcs/carlosNpc.png');

@@ -202,7 +202,12 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         if (distanciaCartaoMaquininha < 70) {
             this.mostrarQuadroDados();
             this.quadroAberto = true;
-            this.sound.play('bipMaquininha');
+
+            const disableAudio =
+                typeof window !== 'undefined' && window.__SLAM_DISABLE_AUDIO__ === true;
+            if (!disableAudio && this.cache.audio.exists('bipMaquininha')) {
+                this.sound.play('bipMaquininha');
+            }
 
             this.tweens.add({
                 targets: this.cartao,

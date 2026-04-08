@@ -324,7 +324,11 @@ export default class SimularCli extends Phaser.Scene {
             this.mostrarQuadroDados();
 
             // toca som da maquininha
-            this.sound.play('bipMaquininha');
+            const disableAudio =
+                typeof window !== 'undefined' && window.__SLAM_DISABLE_AUDIO__ === true;
+            if (!disableAudio && this.cache.audio.exists('bipMaquininha')) {
+                this.sound.play('bipMaquininha');
+            }
 
             // move o cartão automaticamente para a maquininha
             this.tweens.add({

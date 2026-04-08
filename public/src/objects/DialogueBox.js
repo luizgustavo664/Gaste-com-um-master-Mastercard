@@ -10,7 +10,13 @@ export default class DialogueBox {
         this.velocidade = config.velocidade || 40;
 
         // som opcional que toca a cada letra
-        this.som = config.som ? scene.sound.add(config.som, { volume: 0.1 }) : null;
+        const disableAudio =
+            typeof window !== 'undefined' && window.__SLAM_DISABLE_AUDIO__ === true;
+
+        this.som =
+            !disableAudio && config.som && scene.cache.audio.exists(config.som)
+                ? scene.sound.add(config.som, { volume: 0.1 })
+                : null;
 
         // objeto de texto exibido na tela
         this.texto = scene.add.text(x, y, '', {

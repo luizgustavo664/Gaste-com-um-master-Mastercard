@@ -6,6 +6,9 @@ export default class MenuInicial extends Phaser.Scene {
     }
 
     preload() {
+        const disableAudio =
+            typeof window !== 'undefined' && window.__SLAM_DISABLE_AUDIO__ === true;
+
         if (!this.textures.exists('fundo')) {
             this.load.image('fundo', 'assets/images/ui/imagemFundoMenu.png');
         }
@@ -25,7 +28,7 @@ export default class MenuInicial extends Phaser.Scene {
             this.load.image('botaoDicasMenu', 'assets/images/ui/botaoDicas.png');
         }
 
-        if (!this.cache.audio.exists('musicaFundo')) {
+        if (!disableAudio && !this.cache.audio.exists('musicaFundo')) {
             this.load.audio('musicaFundo', 'assets/audio/musicaDeFundo.mp3');
         }
     }
@@ -41,11 +44,33 @@ export default class MenuInicial extends Phaser.Scene {
             y: 540,
             scale: 0.95,
             onClick: () => {
+                const disableAudio =
+                    typeof window !== 'undefined' && window.__SLAM_DISABLE_AUDIO__ === true;
+
+                const hasCutsceneAssets =
+                    this.textures.exists('cenaUm') &&
+                    this.textures.exists('cenaDois') &&
+                    this.textures.exists('cenaTres') &&
+                    this.textures.exists('cenaQuatro') &&
+                    this.textures.exists('cenaCinco') &&
+                    this.textures.exists('botaoPular');
+
+                // Se assets da cutscene falharam (ex.: erro HTTP2 no Pages), pula direto para a próxima cena jogável.
+                if (!hasCutsceneAssets) {
+                    this.scene.start('WelcomeScene');
+                    return;
+                }
+
+                if (disableAudio || !this.cache.audio.exists('musicaFundo')) {
+                    this.scene.start('CutsceneInicial');
+                    return;
+                }
+
                 if (!this.menuMusic) {
                     this.menuMusic = this.sound.add('musicaFundo', { loop: true, volume: 0.5 });
                 }
 
-                if (!this.menuMusic.isPlaying) {
+                if (this.menuMusic && !this.menuMusic.isPlaying) {
                     this.sound.context.resume().then(() => {
                         this.menuMusic.play();
                     });
