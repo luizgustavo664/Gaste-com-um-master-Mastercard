@@ -51,7 +51,7 @@ const NpcData = {
         spriteCliente: 'carlos',
 
         // Escalas para NPCs padrão
-        escalaNPC: 0.6,
+        escalaNPC: 4.0,
         escalaQuadro: 0.20,
 
         // Enquanto nao houver documento proprio, este NPC reutiliza o quadro padrao.
@@ -94,7 +94,7 @@ const NpcData = {
 
     marcos: {
         spriteCliente: 'marcos',
-        escalaNPC: 0.6,
+        escalaNPC: 4.0,
         escalaQuadro: 0.20,
         imagemDados: 'quadroDadosMarcos',
         intro: [
@@ -127,7 +127,7 @@ const NpcData = {
 
     jessica: {
         spriteCliente: 'jessica',        
-        escalaNPC: 0.6,
+        escalaNPC: 4.0,
         escalaQuadro: 0.20,
         imagemDados: 'quadroDadosJessica',
         intro: [
@@ -162,7 +162,7 @@ const NpcData = {
 
     roberto: {
         spriteCliente: 'roberto',        
-        escalaNPC: 0.6,
+        escalaNPC: 4.0,
         escalaQuadro: 0.20,
         imagemDados: 'quadroDadosRoberto',
         intro: [
@@ -195,7 +195,7 @@ const NpcData = {
 
     alex: {
         spriteCliente: 'alex',        
-        escalaNPC: 0.6,
+        escalaNPC: 4.0,
         escalaQuadro: 0.20,
         imagemDados: 'quadroDadosAlex',
         intro: [
@@ -229,7 +229,7 @@ const NpcData = {
 
     julia: {
         spriteCliente: 'julia',        
-        escalaNPC: 1,
+        escalaNPC: 4.0,
         escalaQuadro: 0.20,
         imagemDados: 'quadroDadosJulia',
         intro: [
