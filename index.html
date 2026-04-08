@@ -49,26 +49,19 @@
         boot();
     </script>
 
-    <!-- Layout do jogo -->
+    <!-- Centraliza o jogo na tela -->
     <style>
-        html,
         body {
-            width: 100%;
-            height: 100%;
-            margin: 0;
-            overflow: hidden;
-        }
-
-        #game-container {
-            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
             height: 100vh;
+            margin: 0;
         }
     </style>
 </head>
 
 <body>
-    <div id="game-container"></div>
-
     <script>
         (function resumeAudioAfterGesture() {
             function tryResume() {
