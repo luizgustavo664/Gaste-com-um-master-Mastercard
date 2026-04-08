@@ -20,6 +20,8 @@ import SimularCli from './scenes/tutorial/SimularCli.js';
 import FeedbackBom from './scenes/tutorial/FeedbackBom.js';
 import FeedbackRuim from './scenes/tutorial/FeedbackRuim.js';
 import TelaFeedback from './scenes/TelaFeedback.js';
+import TelaParabens from './scenes/telaParabéns.js';
+import TelaGameOver from './scenes/TelaGameOver.js';
 import WelcomeDiaUm from './dia01/WelcomediaUM.js';
 import IntroCarlos from './dia01/introCarlos.js';
 import WelcomeDiaDois from './dia02/WelcomediaDois.js';
@@ -41,6 +43,8 @@ gameConfig.scene = [
     FeedbackBom,
     FeedbackRuim,
     TelaFeedback,
+    TelaParabens,
+    TelaGameOver,
     WelcomeDiaUm,
     IntroCarlos,
     MinigameCarrinho,

@@ -39,6 +39,7 @@ export default class TelaDicas extends Phaser.Scene {
 
     create() {
         const { width, height } = this.scale;
+        this.transitionLocked = false;
 
         this.add.image(width / 2, height / 2, 'fundo').setDepth(0);
 
@@ -91,6 +92,8 @@ export default class TelaDicas extends Phaser.Scene {
         });
 
         this.buttonBack.on('pointerdown', () => {
+            if (this.transitionLocked) return;
+            this.transitionLocked = true;
             this.restaurarEscala(this.buttonBack);
             this.scene.start(this.returnSceneKey);
         });

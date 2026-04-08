@@ -47,6 +47,11 @@ export default class WelcomeDiaUm extends Phaser.Scene {
 
                 // Pega o primeiro NPC da fila (Marcos) e inicia a simulação diretamente
                 const primeiroNpc = GameState.getProximoNpc();
+                if (!primeiroNpc) {
+                    console.warn('Nenhum NPC disponivel para iniciar o Dia 1.');
+                    this.scene.start('TelaFeedback');
+                    return;
+                }
                 this.scene.start("SimularCli", { npc: primeiroNpc });
 
             });

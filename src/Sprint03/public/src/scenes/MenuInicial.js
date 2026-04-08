@@ -28,6 +28,7 @@ export default class MenuInicial extends Phaser.Scene {
 
     create() {
         const { width, height } = this.scale;
+        this.transitionLocked = false;
 
         this.menuMusic = this.sound.get('musicaFundo');
 
@@ -97,6 +98,8 @@ export default class MenuInicial extends Phaser.Scene {
         });
 
         botao.on('pointerdown', () => {
+            if (this.transitionLocked) return;
+            this.transitionLocked = true;
             this.restaurarEscala(botao);
             onClick();
         });

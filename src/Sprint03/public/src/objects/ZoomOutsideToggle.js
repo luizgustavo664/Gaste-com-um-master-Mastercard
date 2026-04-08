@@ -61,6 +61,8 @@ export default class ZoomableImageComponent {
         this.isZoomed = true
 
         // cria um fundo escuro por trás da imagem
+        // O overlay ajuda a destacar o conteudo ampliado e tambem funciona
+        // como area de clique para fechar o zoom.
         this.overlay = this.scene.add.rectangle(
             0,
             0,
@@ -94,6 +96,8 @@ export default class ZoomableImageComponent {
             ease: 'Cubic.easeOut'
         })
 
+        // Alvos extras acompanham o mesmo deslocamento para preservar a
+        // composicao visual do conjunto ampliado.
         this.extraTargetStates.forEach((state) => {
             this.scene.tweens.add({
                 targets: state.target,
@@ -107,6 +111,7 @@ export default class ZoomableImageComponent {
         })
 
         // dispara evento avisando que o zoom foi aberto
+        // A cena pode ouvir esse evento para continuar o fluxo apos o zoom.
         this.scene.events.emit('zoomOpened')
 
     }
