@@ -67,7 +67,7 @@ A experiência é inspirada em jogos como *Papers, Please* e *Quarantine Zone*, 
   <br><sub>Tela inicial do jogo</sub>
 </div>
 
-[🎮 Acesse nosso jogo aqui!]([link para o jogo])
+[🎮 Acesse nosso jogo aqui!](https://graduacao.pages.git.inteli.edu.br/2026-1a/t24/g03/)
 
 ## 📁 Estrutura de pastas
 
