@@ -2013,8 +2013,20 @@ Os utilitários em `utils/` garantem a integridade lógica do sistema:
 
 ## 4.5. Revisão do MVP (sprint 5)
 
-Esta seção consolida a revisão do MVP realizada na sprint 5. No momento, o conteúdo detalhado da revisão (itens revisados, ajustes aplicados e pendências) ainda está em consolidação e será atualizado após a validação final do grupo.
+Telas finais:
+As telas de parabéns e de game over finalizam o jogo e retornam o jogador ao menu inicial. Caso o jogador atinja mais de 50% da barra de progresso, a tela de parabéns será mostrada a ele, o parabenizando por ter conseguido completar o jogo e retornando-o ao menu inicial. Caso o jogador não atinja mais de 50% na barra de progresso, a tela de game over será mostrada a ele, o retornando ao menu inicial para o usuário tentar completar o jogo novamente.
 
+Tela de Game Over:
+
+<Img src="./assets/imagenssecao4/telaGameover1.png" width="50%">
+<Img src="./assets/imagenssecao4/telaGameover2.png" width="50%">
+<Img src="./assets/imagenssecao4/telaGameover3.png" width="50%">
+
+Tela de Parabéns:
+
+<Img src="./assets/imagenssecao4/telaParabens1.png" width="50%">
+<Img src="./assets/imagenssecao4/telaParabens2.png" width="50%">
+<Img src="./assets/imagenssecao4/telaParabens3.png" width="50%">
 
 
 <a id="c5"></a>
