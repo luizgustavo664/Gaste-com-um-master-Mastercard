@@ -555,7 +555,7 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Decisão correta:** NÃO parcelar — tinha saldo suficiente para pagar à vista
 
 <p align="center">
-<img src="./assets/imagenssecao3/personagemCego.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroMarcos.png" width="40%">
+<img src="./assets\npcs\marcosNpc.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroMarcos.png" width="40%">
 </p>
 
 
@@ -587,7 +587,7 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Decisão correta:** SIM — usar o cartão pré-pago para não perder o controle do orçamento
 
 <p align="center">
-<img src="./assets/imagenssecao3/personagemJessica.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJessica.png" width="40%">
+<img src="./assets\npcs\jessicaNpc.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJessica.png" width="40%">
 </p>
 
 **Diálogo de entrada:**
@@ -620,7 +620,7 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Decisão correta:** NÃO comprar — o valor do tênis ultrapassa o saldo disponível e não é uma necessidade
 
 <p align="center">
-<img src="./assets/imagenssecao3/personagemMexicano.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroRoberto.png" width="40%">
+<img src="./assets\npcs/robertoNpc.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroRoberto.png" width="40%">
 </p>
 
 **Diálogo de entrada:**
@@ -651,7 +651,7 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Decisão correta:** SIM adiar — parcelar comprometeria o orçamento por vários meses sem necessidade imediata
 
 <p align="center">
-<img src="./assets/imagenssecao3/personagemDeficiente.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroCarlos.png" width="40%">
+<img src="./assets\npcs/carlosNpc.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroCarlos.png" width="40%">
 </p>
 
 **Diálogo de entrada:**
@@ -1788,7 +1788,7 @@ As fases deste dia focam nas mecânicas básicas de educação financeira:
 
 ### Fase 1 – Marcos
 
-<img src="./assets/imagenssecao3/personagemCego.png" width="25%">
+<img src="./assets\npcs\marcosNpc.png" width="25%">
 
 - **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
 - **Conceito financeiro (no sistema):** parcelamento vs. pagamento à vista e custo de juros (`NpcData.js` → `configDecisao.id: caso-marcos`)
@@ -1797,7 +1797,7 @@ As fases deste dia focam nas mecânicas básicas de educação financeira:
 
 ### Fase 2 – Jéssica
 
-<img src="./assets/imagenssecao3/personagemJessica.png" width="25%">
+<img src="./assets\npcs\jessicaNpc.png" width="25%">
 
 - **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
 - **Conceito financeiro (no sistema):** cartão pré-pago como ferramenta de controle de orçamento/limite (`NpcData.js` → `configDecisao.id: caso-jessica`)
@@ -1806,7 +1806,7 @@ As fases deste dia focam nas mecânicas básicas de educação financeira:
 
 ### Fase 3 – Roberto
 
-<img src="./assets/imagenssecao3/personagemMexicano.png" width="25%">
+<img src="./assets\npcs/robertoNpc.png" width="25%">
 
 - **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
 - **Conceito financeiro (no sistema):** priorização de gastos/consumo consciente (necessidade vs. desejo) (`NpcData.js` → `configDecisao.id: caso-roberto`)
@@ -1823,7 +1823,7 @@ As fases introduzem conceitos mais avançados:
 
 ### Fase 1 – Carlos
 
-<img src="./assets/imagenssecao3/personagemDeficiente.png" width="25%">
+<img src="./assets\npcs/carlosNpc.png" width="25%">
 
 - **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
 - **Conceito financeiro (no sistema):** planejamento financeiro e adiamento de consumo/evitar comprometimento do orçamento (`NpcData.js` → `configDecisao.id: caso-carlos`)
