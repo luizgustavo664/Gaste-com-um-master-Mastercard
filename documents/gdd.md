@@ -1996,21 +1996,40 @@ Os utilitários em `utils/` garantem a integridade lógica do sistema:
 
 ## 4.5. Revisão do MVP (sprint 5)
 
+### 4.5.1. Restruturação do Projeto
+
+Durante o desenvolvimento, a estrutura inicial do projeto organizava o código-fonte (`src/`) por sprints, com pastas como `src/sprint03/`, `src/sprint04/`, etc. Essa abordagem, embora facilitasse o controle de versões durante o desenvolvimento, trouxe grandes dificuldades para o deploy via GitLab Pages. O principal problema era a incompatibilidade dos caminhos de assets e arquivos com o ambiente de produção web, onde os arquivos precisam estar acessíveis a partir da raiz do domínio.
+
+A estrutura anterior causou uma "dor de cabeça" significativa, pois o GitLab Pages não conseguia localizar corretamente os recursos, levando a falhas no carregamento do jogo. Para resolver isso, foi necessária uma reestruturação completa: mover a pasta `src/` para dentro de `public/`, alinhando-se às melhores práticas para aplicações web hospedadas em plataformas como GitLab Pages ou GitHub Pages.
+
+Essa mudança exigiu ajustes nos caminhos de carregamento de assets no arquivo `Boot.js`, que é responsável pelo preload centralizado de recursos. Anteriormente, os caminhos eram relativos às pastas de sprint (ex.: `src/sprint03/assets/imagem.png`), e após a reestruturação, passaram a ser relativos à nova localização (ex.: `public/src/assets/imagem.png`). Essa alteração garantiu o funcionamento correto do jogo no ambiente de produção.
+
+Abaixo, imagens ilustrando a estrutura antes e após a reestruturação:
+
+**Estrutura antes da reestruturação (por sprints):**
+<Img src="./assets/imagenssecao4/4.5/antesdaRestruturação.png" width="50%">
+
+**Estrutura após a reestruturação (src dentro de public):**
+<Img src="./assets/imagenssecao4/4.5/restruturacaoDoProjeto.png" width="50%">
+
+Essa reestruturação foi essencial para o sucesso do deploy e destacou a importância de considerar desde o início a compatibilidade com plataformas de hospedagem web.
+
+### 4.5.2. Telas finais
+
 Telas finais:
 As telas de parabéns e de game over finalizam o jogo e retornam o jogador ao menu inicial. Caso o jogador atinja mais de 50% da barra de progresso, a tela de parabéns será mostrada a ele, o parabenizando por ter conseguido completar o jogo e retornando-o ao menu inicial. Caso o jogador não atinja mais de 50% na barra de progresso, a tela de game over será mostrada a ele, o retornando ao menu inicial para o usuário tentar completar o jogo novamente.
 
-Tela de Game Over:
+#### Tela de Game Over
 
 <Img src="./assets/imagenssecao4/telaGameover1.png" width="50%">
 <Img src="./assets/imagenssecao4/telaGameover2.png" width="50%">
 <Img src="./assets/imagenssecao4/telaGameover3.png" width="50%">
 
-Tela de Parabéns:
+#### Tela de Parabéns
 
 <Img src="./assets/imagenssecao4/telaParabens1.png" width="50%">
 <Img src="./assets/imagenssecao4/telaParabens2.png" width="50%">
 <Img src="./assets/imagenssecao4/telaParabens3.png" width="50%">
-
 
 <a id="c5"></a>
 # 5. Testes
