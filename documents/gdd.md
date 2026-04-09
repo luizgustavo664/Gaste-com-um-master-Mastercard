@@ -1317,7 +1317,7 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
     - Jogos de 7 erros
 
 - Ferramentas utilizadas:
-    - Geração de imagem generativa — ChatGPT
+    - Geração de imagem generativa — Gemini (nano banana)
     - Edição gráfica — Photoshop (efeito de hover)
 
 - Processo de criação do cenário (prompt):
@@ -1326,9 +1326,9 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 - Elementos criados com IA generativa:
     - Tela de fundo
-    - Armário aberto e fechado
-    - Livro aberto e fechado
-    - Monitor desligado e ligado
+    - Armário (aberto e fechado)
+    - Livro (aberto e fechado)
+    - Monitor (desligado e ligado)
     - Calendário
 
 - Processo de criação de elementos separados (assets):
@@ -1336,7 +1336,7 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
     - “objetos de quarto em pixel art estilo jogo indie, assets de jogo em pixel art, mesa de madeira, monitor de computador, livro fechado, gaveteiro, armário de madeira, prateleiras de madeira, lâmpada pendente, janela com lua e estrelas, calendário de parede, cada objeto isolado, fundo transparente ou fundo simples, estilo pixel art 16-bit, arte limpa para assets de jogo, vista frontal, estilo retrô de videogame”
 
 - Edição adicional:
-    - Para o efeito de hover, foi utilizado Photoshop para adicionar uma outline amarela.
+    - Para o efeito de hover up, foi utilizado o Photoshop para adicionar uma outline amarela.
 
 ---
 
@@ -1924,35 +1924,6 @@ Tela de dicas
 ## Arquivo FimDoDia.js: 
 <!--- revisado por bento -->
 O arquivo FimDoDia.js representa a cena de encerramento de um dia no jogo. Ele funciona como uma tela interativa em que o jogador sai do fluxo principal de atendimento e entra em um ambiente de “quarto” ou “casa”, onde pode clicar em objetos diferentes para executar ações antes de avançar para o próximo dia. Em vez de ser só uma tela estática, essa cena serve como um pequeno hub de transição entre dias, porque reúne atividades extras, consulta de informações e o avanço do calendário.
-
-### Referências e processo de criação dos assets (Tela fim do dia)
-
-**Referências visuais:**
-
-- Arte da série de games *Papa's Freezeria*
-- Jogos de 7 erros
-
-**IA generativa (modelo utilizado):** Gemini (“nano banana”)
-
-**Prompt utilizado (cenário / fundo):**
-
-“fundo de quarto aconchegante em pixel art, estilo jogo indie retrô, parede azul com textura suave, prateleiras de madeira na parede, lâmpada pendente emitindo luz quente, janela redonda mostrando céu noturno com lua crescente e estrelas, pequeno calendário na parede marcando 10 de março, iluminação suave e acolhedora, atmosfera tranquila noturna, cenário vazio sem móveis principais, pixel art detalhado estilo 16-bit, cenário de jogo 2D visto de frente, estética de videogame retrô, background para jogo”
-
-**Elementos criados com IA generativa:**
-
-- Tela de fundo
-- Armário (aberto e fechado)
-- Livro (aberto e fechado)
-- Monitor (desligado e ligado)
-- Calendário
-
-**Efeito de hover (hover up):**
-
-- Foi utilizado o Photoshop para adicionar uma outline amarela.
-
-**Prompt utilizado (elementos separados):**
-
-“objetos de quarto em pixel art estilo jogo indie, assets de jogo em pixel art, mesa de madeira, monitor de computador, livro fechado, gaveteiro, armário de madeira, prateleiras de madeira, lâmpada pendente, janela com lua e estrelas, calendário de parede, cada objeto isolado, fundo transparente ou fundo simples, estilo pixel art 16-bit, arte limpa para assets de jogo, vista frontal, estilo retrô de videogame”
 
  <img src="./assets/imagenssecao4/codigo-livro.png"> <br>
  Conecta a tela de fim do dia com a tela de dicas, permitindo que o objeto livro acesse a cena de dicas
