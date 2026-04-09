@@ -826,6 +826,9 @@ Durante o expediente, o jogo apresenta uma Tela de Feedback responsável por inf
 <!-- 🖼️ INSERIR IMAGEM: tela-feedback.png — tela mostrando feedback de erros e acertos -->
 <img src="./assets/imagenssecao3/3.3.1/telaFeedback.png" width="80%">
 
+Referências: Tela criada com ChatGpt (modelo DALL-E da OpenAI) a partir de prompt para geração de personagem em pixel art estilo retrô 16-bits.
+Prompt dado ao chatGpt: Tela de resumo do dia em pixel art, interface de jogo 2D em um escritório. Fundo com mesa, computador, estante, relógio e plantas. À esquerda, o personagem principal do nosso jogo. No centro, dois painéis: um caderno verde com 'Resultado do Caso' mostrando acerto e escolha correta, e uma prancheta vermelha com 'Resumo Geral' exibindo valores financeiros. No topo, título 'Resumo do Tutorial'. Na parte inferior, o botão vermelho escrito 'CONTINUAR'. Estilo pixel art detalhado, cores vibrantes, proporção 16:9.
+
 #### 3.3.1.2. Tela de Fim do Dia
 
 O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do personagem, com uma atmosfera mais tranquila e intimista em comparação ao escritório. Esse espaço reforça a transição entre o ritmo de trabalho e o momento de reflexão, oferecendo um local onde o jogador pode revisar resultados e se preparar para a próxima fase.

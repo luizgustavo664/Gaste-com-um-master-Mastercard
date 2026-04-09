@@ -33,9 +33,8 @@ export default class TelaFeedback extends Phaser.Scene {
 
     criarCabecalho() {
         const { width } = this.scale;
-        // Agora o tutorial é identificado como Dia 0
         const isTutorial = this.resumo.dia === 0;
-        
+
         const titulo = isTutorial ? 'Resumo do Tutorial' : `Resumo do Dia ${this.resumo.dia}`;
         const subtitulo = isTutorial && this.resultado.acertou
             ? 'Voce concluiu o caso e registrou sua decisao.'
@@ -61,7 +60,7 @@ export default class TelaFeedback extends Phaser.Scene {
     criarPersonagem() {
         const { height } = this.scale;
 
-        this.add.image(210, height/2, 'feedbackPersonagem')
+        this.add.image(210, height / 2, 'feedbackPersonagem')
             .setScale(1.5)
             .setDepth(2);
     }
@@ -91,7 +90,7 @@ export default class TelaFeedback extends Phaser.Scene {
         }).setOrigin(0.5).setDepth(2);
 
         this.add.text(width * 0.45, height * 0.42,
-            `Status: ${this.resultado.acertou ? 'Acerto' : 'Erro'}\nEscolha: ${escolhaJogador}\nOpcão correta: ${escolhaCorreta}`,
+            `Status: ${this.resultado.acertou ? 'Acerto' : 'Erro'}\nEscolha: ${escolhaJogador}\nOpcao correta: ${escolhaCorreta}`,
             {
                 fontFamily: 'Arial',
                 fontSize: '22px',
@@ -121,45 +120,51 @@ export default class TelaFeedback extends Phaser.Scene {
     }
 
     criarBotaoContinuar() {
-    const { width, height } = this.scale;
+        const { width, height } = this.scale;
+        const escalaNormal = 0.45;
 
-    const escalaNormal = 0.45;
+        this.botao = this.add.image(width / 2, height * 0.9, 'feedbackBotaoContinuar')
+            .setScale(escalaNormal)
+            .setInteractive({ cursor: 'pointer' });
 
-    this.botao = this.add.image(width / 2, height * 0.9, 'feedbackBotaoContinuar')
-        .setScale(escalaNormal)
-        .setInteractive({ cursor: 'pointer' });
+        this.botao.on('pointerover', () => {
+            if (this.tweenHover) this.tweenHover.stop();
 
-    this.botao.on('pointerover', () => {
-        if (this.tweenHover) this.tweenHover.stop();
-
-        this.tweenHover = this.tweens.add({
-            targets: this.botao,
-            scaleX: escalaNormal * 1.2,
-            scaleY: escalaNormal * 1.2,
-            duration: 400,
-            yoyo: true,
-            repeat: -1
+            this.tweenHover = this.tweens.add({
+                targets: this.botao,
+                scaleX: escalaNormal * 1.2,
+                scaleY: escalaNormal * 1.2,
+                duration: 400,
+                yoyo: true,
+                repeat: -1
+            });
         });
-    });
 
-    this.botao.on('pointerout', () => {
-        if (this.tweenHover) {
-            this.tweenHover.stop();
-            this.tweenHover = null;
-        }
-        this.botao.setScale(escalaNormal);
-    });
-
-    this.botao.on('pointerdown', () => {
-        this.cameras.main.fadeOut(400, 0, 0, 0);
-        this.cameras.main.once('camerafadeoutcomplete', () => {
-            GameState.proximoDia();
-            // Sempre volta para o mesmo quarto, que agora é inteligente
-            this.scene.start('FimDoDia');
+        this.botao.on('pointerout', () => {
+            if (this.tweenHover) {
+                this.tweenHover.stop();
+                this.tweenHover = null;
+            }
+            this.botao.setScale(escalaNormal);
         });
-    });
-}
 
+        this.botao.on('pointerdown', () => {
+            this.cameras.main.fadeOut(400, 0, 0, 0);
+            this.cameras.main.once('camerafadeoutcomplete', () => {
+                const barraFinal = GameState.getBarraProgressoDia();
+                const terminouDiaTres = this.resumo.dia === 3;
+
+                if (terminouDiaTres) {
+                    const cenaFinal = barraFinal.percentual > 0.5 ? 'TelaParabens' : 'TelaGameOver';
+                    this.scene.start(cenaFinal);
+                    return;
+                }
+
+                GameState.proximoDia();
+                this.scene.start('FimDoDia');
+            });
+        });
+    }
 
     formatarMoeda(valor) {
         return `R$ ${Number(valor).toFixed(2).replace('.', ',')}`;
