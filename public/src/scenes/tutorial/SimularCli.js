@@ -151,6 +151,10 @@ export default class SimularCli extends Phaser.Scene {
             .setScale(0.12)
             .setDepth(2);
 
+        if (this.cache.audio.exists('somCartao')) {
+            this.sound.play('somCartao');
+        }
+
         // Ajusta a rotacao para o visual esperado.
         this.cartao.angle = 90;
 
@@ -207,6 +211,9 @@ export default class SimularCli extends Phaser.Scene {
             return;
         }
 
+        if (this.cache.audio.exists('somBotoes')) {
+            this.sound.play('somBotoes');
+        }
         this.decisionLocked = true;
 
         if (this.buttonNoRed) {

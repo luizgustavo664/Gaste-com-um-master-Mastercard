@@ -185,6 +185,7 @@ export default class Celular extends Phaser.GameObjects.Container {
         scene.add.existing(this);
         this.setDepth(6);
         this.setScrollFactor(0);
+        this.playSpawnSound();
     }
 
     // Inicializa o estado interno usado pelo componente.
@@ -200,6 +201,18 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.typingIndex = 0;
         this.currentTypedText = '';
         this.fullText = '';
+    }
+
+    // Toca o som de entrada quando o celular surge na tela.
+    playSpawnSound() {
+        if (!this.scene.cache.audio.exists('somCel')) return;
+        this.scene.sound.play('somCel');
+    }
+
+    // Toca o som dos aplicativos internos do celular.
+    playAppButtonSound() {
+        if (!this.scene.cache.audio.exists('somPapel')) return;
+        this.scene.sound.play('somPapel');
     }
 
     // Calcula as posicoes do celular em cada etapa da animacao.
@@ -631,6 +644,7 @@ export default class Celular extends Phaser.GameObjects.Container {
 
     // Coordena todo o fluxo do clique em um aplicativo.
     handleAppClick(appName, callbackName) {
+        this.playAppButtonSound();
         this.playButtonFeedback(appName);
         this.hideInfoPopup();
         this.movePhoneForInfo(appName);
