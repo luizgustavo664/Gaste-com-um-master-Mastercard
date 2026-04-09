@@ -684,7 +684,7 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Decisão correta:** NÃO comprar — sem reserva de emergência, qualquer imprevisto colocaria as finanças em risco
 
 <p align="center">
-<img src="./assets/imagenssecao3/personagemAndrogena.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroAlex.png" width="40%">
+<img src="./assets\npcs\alexNpc.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroAlex.png" width="40%">
 </p>
 
 **Diálogo de entrada:**
@@ -715,7 +715,7 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Decisão correta:** SIM investir — a chapa é um investimento produtivo que pode aumentar a renda do negócio
 
 <p align="center">
-<img src="./assets/imagenssecao3/personagemJulia.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJulia.png" width="40%">
+<img src="./assets\npcs/juliaNpc.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJulia.png" width="40%">
 </p>
 
 **Diálogo de entrada:**
@@ -745,31 +745,15 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Aprendizado:** Apresenta as mecânicas do jogo e contextualiza o ambiente de trabalho
 
 <p align="center">
-<img src="./assets/imagenssecao4/chefeKatia.png" width="20%"> <img src="./assets/imagenssecao3/fichas/quadroKatia.png" width="40%">
+<img src="./assets/imagenssecao4/chefeKatia.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroKatia.png" width="40%">
 </p>
-Referências:
-Carlos
-Referência: Sprite criado com Gemini (Nano Banana Pro) a partir de prompt para geração de personagem em pixel art estilo retrô 16-bits.
-Prompt: "Crie um sprite em pixel art no mesmo estilo retrô 16-bits dos personagens do meu jogo, mantendo a mesma densidade de pixels, bordas limpas e sombreamento simples, sem blur ou efeitos modernos. O personagem se chama Carlos, é um homem de cerca de 30 anos, com cabelo castanho curto, pele clara e olhos verdes, com uma expressão amigável. Ele veste uma camisa social branca e possui um braço robótico metálico com detalhes em azul. O personagem deve aparecer do peito para cima, centralizado, em fundo neutro, mantendo exatamente o mesmo estilo visual dos outros personagens do jogo."<br>
 
-Marcos
-Referência: Base de sprite retirada de [https://www.vecteezy.com/free-vector/pixel-avatar](https://www.vecteezy.com/free-vector/pixel-avatar) e modificada com Gemini para representar um personagem cego mantendo o mesmo estilo pixel art.
-prompt:"Use exatamente o mesmo estilo de pixel art da imagem de referência, mantendo o design do personagem, a paleta de cores, o sombreamento e as proporções originais. O personagem deve permanecer idêntico ao original: mesmo rosto, cabelo castanho curto, tom de pele, expressão amigável e mesmas roupas. O estilo deve continuar sendo pixel art retrô de 16 bits, com densidade de pixels consistente, bordas limpas e sem blur ou efeitos modernos. A única modificação deve ser representar que o personagem é cego. Para isso, altere apenas a região dos olhos, adicionando óculos escuros simples em pixel art ou ajustando os olhos para indicar deficiência visual, sem modificar o restante do personagem. Não redesenhe o personagem, não mude o estilo artístico e não adicione novos elementos além dessa pequena modificação visual."<br>
+### **Referências:**
 
-Jéssica
-Referência: Personagem criado com ChatGPT a partir de prompt para retrato em pixel art estilo retrô 8/16 bits.
-prompt:"Retrato em pixel art de uma jovem mulher em estilo retrô de 8/16 bits. Ela tem um corte de cabelo curto castanho-escuro, estilo chanel, com as pontas levemente desarrumadas e uma franja lateral que cobre parte de um dos olhos. Seu olho visível é azul brilhante. Ela tem pele clara, traços faciais simples em pixel art, lábios pequenos e vermelhos e uma expressão neutra e calma. A personagem é mostrada do peito para cima, olhando para frente. Ela veste uma blusa vermelha simples de mangas curtas. O sprite utiliza contornos pretos nítidos, sombreamento mínimo e paleta de cores clássica de jogos retrô. Fundo transparente com um padrão quadriculado típico de softwares de edição de sprites. Personagem centralizada, bordas de pixel nítidas, tamanho de pixel consistente."<br>
+Todos os personagens foram inspirados em designs originais de um pacote de assets com licença gratuita para uso comercial, feito pelo artista - Batareya - , disponível em:
+[Pixel Art Retro Portraits – Human Pack](https://batareya.itch.io/pixel-art-retro-portraits-human-pack-50-portraits)
 
-Roberto
-Referência: Sprite criado com Gemini (Nano Banana Pro) a partir de prompt para personagem masculino em pixel art 16-bit.
-prompt: "Homem adulto de bigode em pixel art 16-bit. Ele tem pele bronzeada, cabelo preto cacheado e olhos castanhos. Ele veste uma jaqueta de moletom cinza escura aberta sobre uma camiseta vermelha. Fundo branco puro, pose de busto direta. Estilo retrô detalhado."<br>
 
-Júlia
-Referência: [https://in.pinterest.com/pin/593771532167070857/](https://in.pinterest.com/pin/593771532167070857/)
-
-Mariana
-Referência: Sprite criado com Gemini (Nano Banana Pro) a partir de prompt para personagem em pixel art estilo retrô 16-bits.
-Prompt:"Crie um sprite de personagem em pixel art no mesmo estilo retrô 16-bits dos personagens do meu jogo, mantendo a mesma densidade de pixels, bordas limpas e sombreamento simples, sem blur ou efeitos modernos. A personagem se chama Mariana, é uma jovem adulta com cabelo ruivo preso em um coque alto, pele clara e expressão confiante. Ela tem um estilo andrógino e veste uma camiseta branca simples com um pequeno detalhe em cores do arco-íris, representando sua identidade LGBT. O personagem deve aparecer do peito para cima, centralizado, com fundo neutro, mantendo exatamente o mesmo estilo visual dos outros personagens do jogo."<br>
 
 ### 3.2.2.1. Antagonistas
 <!--Revisado por Bento-->
@@ -779,7 +763,7 @@ O jogo não possui vilões e antagonistas tradicionais. Os principais desafios e
 <!-- a-->
 
 A construção dos personagens de Gaste Como Um Master foi pensada para representar de forma ampla e intencional a diversidade da população brasileira, especialmente os grupos mais afetados pela falta de educação financeira. Segundo a ANBIMA (2022), 58% dos brasileiros não conseguem poupar dinheiro ao final do mês, e esse índice é ainda maior entre jovens de 18 a 25 anos e trabalhadores de baixa renda, exatamente o público-alvo do jogo.
-Para refletir essa realidade, os NPCs foram construídos com perfis demográficos distintos e complementares. Em termos de gênero, o elenco inclui personagens masculinos (Carlos, Marcos, Roberto), femininos (Jéssica, Júlia, Mariana) e de identidade andrógina (Mariana, que também representa a comunidade LGBT). Em termos de raça e origem, os personagens apresentam diferentes tons de pele e traços, evitando um elenco homogêneo. Há também representação de pessoas com deficiência: Carlos possui um braço robótico e Marcos é cego. As faixas etárias variam entre jovens iniciantes (Roberto), adultos em fase produtiva (Jéssica, Carlos) e profissionais mais estabelecidos (Júlia).
+Para refletir essa realidade, os NPCs foram construídos com perfis demográficos distintos e complementares. Em termos de gênero, o elenco inclui personagens masculinos (Carlos, Marcos, Roberto), femininos (Jéssica, Júlia, Alex) e de identidade andrógina (Alex, que também representa a comunidade LGBT). Em termos de raça e origem, os personagens apresentam diferentes tons de pele e traços, evitando um elenco homogêneo. Há também representação de pessoas com deficiência: Carlos possui um braço robótico e Marcos é cego. As faixas etárias variam entre jovens iniciantes (Roberto), adultos em fase produtiva (Jéssica, Carlos) e profissionais mais estabelecidos (Júlia).
 Além da identificação, que acontece quando o jogador reconhece no NPC uma situação parecida com a sua, a diversidade do elenco também cumpre um papel de ampliação de empatia: ao atender personagens com realidades diferentes da sua, o jogador é exposto a contextos financeiros que talvez nunca tenha vivido, desenvolvendo uma visão mais plural sobre as dificuldades econômicas enfrentadas por diferentes grupos sociais. Dessa forma, o jogo se torna não apenas um espaço de aprendizado individual, mas também uma ferramenta de consciência social.
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
@@ -1832,7 +1816,7 @@ As fases introduzem conceitos mais avançados:
 
 ### Fase 2 – Alex
 
-<img src="./assets/imagenssecao3/personagemAndrogena.png" width="25%">
+<img src="./assets\npcs\alexNpc.png" width="25%">
 
 - **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
 - **Conceito financeiro (no sistema):** reserva de emergência e risco de compra sem colchão financeiro (`NpcData.js` → `configDecisao.id: caso-alex`)
@@ -1841,7 +1825,7 @@ As fases introduzem conceitos mais avançados:
 
 ### Fase 3 – Júlia
 
-<img src="./assets/imagenssecao3/personagemJulia.png" width="25%">
+<img src="./assets\npcs/juliaNpc.png" width="25%">
 
 - **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
 - **Conceito financeiro (no sistema):** avaliação de investimento e impacto de parcelas no longo prazo (`NpcData.js` → `configDecisao.id: caso-julia`)
