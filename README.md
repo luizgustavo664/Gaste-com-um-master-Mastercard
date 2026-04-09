@@ -29,12 +29,12 @@
     <tr>
       <td align="center"><a href="https://www.linkedin.com/in/arthur-loyola/"><img style="border-radius: 20%;" src="documents/other/assetsreadme/integrantes/ArthurLoyola.jpeg" width="100px;" alt="" /><br><sub><b>Arthur Loyola</b></sub></a></td>
       <td align="center"><a href="https://www.linkedin.com/in/bentorodrigues/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Bento.jpg" width="100px;" alt=""/><br><sub><b>Bento Tenório</b></sub></a></td>
-      <td align="center"><a href="https://www.linkedin.com/in/dominique-lacerda-miller-8039703b7/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Dominique.png" width="60px;" alt=""/><br><sub><b>Dominique M.</b></sub></a></td>
-      <td align="center"><a href="https://www.linkedin.com/search/results/all/?keywords=Luiz%20Cazelatto"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Luiz.jpg" width="100px;" alt=""/><br><sub><b>Luiz Cazelatto</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/dominique-lacerda-miller-8039703b7/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Dominique.png" width="90px;" alt=""/><br><sub><b>Dominique M.</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/luiz-gustavo-campos-cazelatto/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Luiz.jpg" width="100px;" alt=""/><br><sub><b>Luiz Cazelatto</b></sub></a></td>
       <td align="center"><a href="https://www.linkedin.com/in/luca-ferraresi-540a65249"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Luca.jpg" width="100px;" alt=""/><br><sub><b>Luca Ferraresi</b></sub></a></td>
-      <td align="center"><a href="https://www.linkedin.com/search/results/all/?keywords=Mateus%20Fischel"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Mateus.png" width="100px;" alt=""/><br><sub><b>Mateus Fischel</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/mateus-fischel-124131266/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Mateus.png" width="100px;" alt=""/><br><sub><b>Mateus Fischel</b></sub></a></td>
       <td align="center"><a href="https://www.linkedin.com/in/rafael-rivieri-472a263bb"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/rafaelR.JPG" width="100px;" alt=""/><br><sub><b>Rafael Rivieri</b></sub></a></td>
-      <td align="center"><a href="https://www.linkedin.com/search/results/all/?keywords=Rafael%20Morgado%20Ferreira"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/rafaelM.png" width="80px;" alt=""/><br><sub><b>Rafael Morgado</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/rafael-morgado-ferreira-811a1b3bb/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/rafaelM.png" width="100px;" alt=""/><br><sub><b>Rafael M.</b></sub></a></td>
     </tr>
   </table>
 </div>
@@ -171,7 +171,7 @@ Este projeto está licenciado sob <b>Creative Commons Attribution 4.0 Internatio
 - <b>Instituição:</b> Inteli - Instituto de Tecnologia e Liderança
 - <b>Autores:</b>
   <a href="https://www.linkedin.com/in/arthur-loyola/">Arthur Loyola</a>, <a href="https://www.linkedin.com/in/bentorodrigues/">Bento Tenório</a>,
-  <a href="https://www.linkedin.com/in/dominique-lacerda-miller-8039703b7/">Dominique Miller</a>, <a href="https://www.linkedin.com/search/results/all/?keywords=Luiz%20Cazelatto">Luiz Cazelatto</a>,
-  <a href="https://www.linkedin.com/in/luca-ferraresi-540a65249">Luca Ferraresi</a>, <a href="https://www.linkedin.com/search/results/all/?keywords=Mateus%20Fischel">Mateus Fischel</a>,
-  <a href="https://www.linkedin.com/in/rafael-rivieri-472a263bb">Rafael Rivieri</a>, <a href="https://www.linkedin.com/search/results/all/?keywords=Rafael%20Morgado%20Ferreira">Rafael Morgado Ferreira</a>
+  <a href="https://www.linkedin.com/in/dominique-lacerda-miller-8039703b7/">Dominique Miller</a>, <a href="https://www.linkedin.com/in/luiz-gustavo-campos-cazelatto/">Luiz Cazelatto</a>,
+  <a href="https://www.linkedin.com/in/luca-ferraresi-540a65249">Luca Ferraresi</a>, <a href="https://www.linkedin.com/in/mateus-fischel-124131266/">Mateus Fischel</a>,
+  <a href="https://www.linkedin.com/in/rafael-rivieri-472a263bb">Rafael Rivieri</a>, <a href="https://www.linkedin.com/in/rafael-morgado-ferreira-811a1b3bb/">Rafael Morgado Ferreira</a>
 - <b>Template:</b> baseado no <a href="https://github.com/Intelihub/Template_M1">Template_M1 (InteliHub)</a>
