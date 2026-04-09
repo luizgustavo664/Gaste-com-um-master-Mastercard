@@ -2075,7 +2075,7 @@ Com base nos testes realizados, as melhorias priorizadas são:
 <a id="c6"></a>
 # 6. Conclusões e trabalhos futuros (sprint 5)
 
-O projeto **Gaste como um Master** demonstra atingir de forma consistente seu objetivo principal de promover educação financeira por meio da gamificação. A proposta se destaca ao inserir o jogador em situações simuladas inspiradas no cotidiano, exigindo análise de renda, gastos e uso de crédito. Esse formato contribui diretamente para o desenvolvimento do pensamento crítico e da tomada de decisão financeira, especialmente considerando o público-alvo com pouca experiência no tema. Além disso, o uso de feedback imediato após cada escolha reforça o aprendizado, pois permite ao jogador compreender as consequências de suas decisões dentro de um contexto prático. :contentReference[oaicite:0]{index=0}
+O projeto **Gaste como um Master** demonstra atingir de forma consistente seu objetivo principal de promover educação financeira por meio da gamificação. A proposta se destaca ao inserir o jogador em situações simuladas inspiradas no cotidiano, exigindo análise de renda, gastos e uso de crédito. Esse formato contribui diretamente para o desenvolvimento do pensamento crítico e da tomada de decisão financeira, especialmente considerando o público-alvo com pouca experiência no tema. Além disso, o uso de feedback imediato após cada escolha reforça o aprendizado, pois permite ao jogador compreender as consequências de suas decisões dentro de um contexto prático. 
 
 ## Pontos fortes
 
@@ -2083,7 +2083,7 @@ A análise dos playtests e da pesquisa com usuários evidencia diversos aspectos
 
 Outro ponto forte são as mecânicas interativas, especialmente a ação de arrastar o cartão, a interação com os clientes e o uso do celular como ferramenta de apoio, que tornam a experiência mais dinâmica e envolvente. A clareza do objetivo do jogo também foi bem percebida, com jogadores compreendendo seu papel como consultores financeiros e valorizando a etapa de análise de dados para tomada de decisão.
 
-Além disso, o sistema de recompensa, baseado no ganho de salário conforme o desempenho, foi considerado motivador, assim como a progressão por dias, que contribui para o senso de evolução. A temática do jogo e seu design geral também foram elogiados, assim como a inspiração em jogos como *Papers, Please*, o que indica uma base conceitual sólida. Elementos específicos, como o minigame, também foram destacados positivamente por parte dos jogadores, reforçando o potencial de diversificação da experiência. :contentReference[oaicite:1]{index=1}
+Além disso, o sistema de recompensa, baseado no ganho de salário conforme o desempenho, foi considerado motivador, assim como a progressão por dias, que contribui para o senso de evolução. A temática do jogo e seu design geral também foram elogiados, assim como a inspiração em jogos como *Papers, Please*, o que indica uma base conceitual sólida. Elementos específicos, como o minigame, também foram destacados positivamente por parte dos jogadores, reforçando o potencial de diversificação da experiência.
 
 ## Pontos a melhorar
 
@@ -2095,7 +2095,7 @@ O feedback após erros, embora presente, foi considerado pouco explicativo em al
 
 Questões visuais também foram destacadas, incluindo textos com problemas de legibilidade, erros de gramática e inconsistências no design, que em alguns momentos foi percebido como pouco polido. Em termos técnicos, foram relatados problemas de fluidez, atrasos na resposta do sistema e ausência de funcionalidades como salvamento de progresso.
 
-Além disso, a repetição da mecânica central pode reduzir o engajamento ao longo do tempo, e a simplicidade das decisões, muitas vezes binárias, pode limitar a profundidade da reflexão do jogador, mesmo sendo adequada ao público iniciante. :contentReference[oaicite:2]{index=2}
+Além disso, a repetição da mecânica central pode reduzir o engajamento ao longo do tempo, e a simplicidade das decisões, muitas vezes binárias, pode limitar a profundidade da reflexão do jogador, mesmo sendo adequada ao público iniciante.
 
 ## Propostas de melhoria
 
@@ -2103,13 +2103,13 @@ Diante das limitações identificadas, as melhorias devem focar principalmente n
 
 A interface também deve ser revisada, com a inclusão de indicadores visuais mais claros, melhor organização das informações e maior destaque para elementos interativos. Os feedbacks podem ser aprimorados para explicar de forma mais clara o motivo dos acertos e erros, utilizando exemplos simples que reforcem o aprendizado sem aumentar excessivamente a complexidade.
 
-Além disso, recomenda-se diversificar as situações apresentadas ao jogador, reduzindo a repetitividade e aumentando o engajamento. Ajustes técnicos, como correção de bugs, melhoria de desempenho e revisão textual, também são essenciais para elevar o nível de qualidade do projeto. :contentReference[oaicite:3]{index=3}
+Além disso, recomenda-se diversificar as situações apresentadas ao jogador, reduzindo a repetitividade e aumentando o engajamento. Ajustes técnicos, como correção de bugs, melhoria de desempenho e revisão textual, também são essenciais para elevar o nível de qualidade do projeto. 
 
 ## Possibilidades futuras
 
 O projeto apresenta alto potencial de expansão, podendo evoluir com a inclusão de novos cenários, maior variedade de NPCs e aumento gradual da complexidade das situações, sempre mantendo a acessibilidade ao público iniciante.
 
-A introdução de sistemas adicionais, como indicadores mais visíveis de risco ou progresso, pode enriquecer a experiência sem torná-la excessivamente complexa. Também há oportunidades para criação de novos modos de jogo, como desafios específicos ou narrativas mais estruturadas, além de melhorias contínuas na interface e na personalização da experiência do usuário. :contentReference[oaicite:4]{index=4}
+A introdução de sistemas adicionais, como indicadores mais visíveis de risco ou progresso, pode enriquecer a experiência sem torná-la excessivamente complexa. Também há oportunidades para criação de novos modos de jogo, como desafios específicos ou narrativas mais estruturadas, além de melhorias contínuas na interface e na personalização da experiência do usuário. 
 
 <a id="c7"></a>
 # 7. Referências (sprint 5)
