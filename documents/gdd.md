@@ -841,27 +841,27 @@ Prompt utilizado:
 - **Barra de progressão** → A barra de progressão determina os acertos e erros do usuário conforme sua pontuação ao longo do dia (fase), gradualmente muda seu tom de cor a cada acerto e erro efetuado, sendo o ganho extra do jogador ao final do dia, afetando a pontuação. A barra de progressão funciona da seguinte maneira, o jogador preenche ela ao acertar uma decisão no jogo, e diminui ao errar, tendo uma mudança de cor ao acertar, começando do vazio e enchendo gradualmente a cada acerto, primeiro acerto, 20% de progresso da barra fica vermelha, segundo acerto, barra em 40% e fica em um tom mais amarelado, 60% sendo um amarelo mais claro, 80% sendo mais esverdeado e 100% sendo completamente verde. A barra de progresso está presente no campo superior esquerdo da tela, acima do quadro do cliente na vertical, como principal indicador das “tips” recebidas, além da mecânica impactar os ganhos do jogador conforme o jogo.
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.1.3/barradeprogressãovazia.png" width="80%">
+  <img src="./assets/imagenssecao3/3.3.1.3/barradeprogressãovazia.png" width="30%">
 </p>
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.1.3/barradeProgressão20%25.png" width="80%">
+  <img src="./assets/imagenssecao3/3.3.1.3/barradeProgressão20%25.png" width="30%">
 </p>
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.1.3/barradeProgressão40%25.png" width="80%">
+  <img src="./assets/imagenssecao3/3.3.1.3/barradeProgressão40%25.png" width="30%">
 </p>
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.1.3/barradeProgressão60%25.png" width="80%">
+  <img src="./assets/imagenssecao3/3.3.1.3/barradeProgressão60%25.png" width="30%">
 </p>
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.1.3/barradeProgressão80%25.png" width="80%">
+  <img src="./assets/imagenssecao3/3.3.1.3/barradeProgressão80%25.png" width="30%">
 </p>
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.1.3/barradeProgressão100%25.png" width="80%">
+  <img src="./assets/imagenssecao3/3.3.1.3/barradeProgressão100%25.png" width="30%">
 </p>
 
 **Processo de criação (barra de progresso):**
@@ -976,7 +976,6 @@ Inventário: Não há coleta ou armazenamento de itens durante a jogabilidade.
 Bestiário: O jogo não possui sistema de registro ou catalogação de inimigos/criaturas.
 
 Esses sistemas podem ser considerados para versões futuras caso haja expansão do conteúdo ou introdução de novos elementos de progressão.
--->
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2) 
 
@@ -1436,7 +1435,7 @@ Prompt utilizado:
     - “Utilizando o meu personagem, e na tela verde, informações do salário do personagem e na tela vermelha informações sobre quantos clientes o jogador acertou e errou, refaça a primeira tela.”
 
 ---
-### 3.9.1 Concepts que precisam de mudanças
+### 3.9.1 Concepts que precisam de mudanças (Sprint 04)
 
 1. Concepts dos NPC's (alinhar os estilos para manter uma ordem visual);
 
