@@ -848,9 +848,9 @@ Criado por: Gemini (Nano Banana).
 Prompt utilizado:
 “fundo de quarto aconchegante em pixel art, estilo jogo indie retrô, parede azul com textura suave, prateleiras de madeira na parede, lâmpada pendente emitindo luz quente, janela redonda mostrando céu noturno com lua crescente e estrelas, pequeno calendário na parede marcando 10 de março, iluminação suave e acolhedora, atmosfera tranquila noturna, cenário vazio sem móveis principais, pixel art detalhado estilo 16-bit, cenário de jogo 2D visto de frente, estética de videogame retrô, background para jogo”.
 
-##### 3.3.1.3 
+#### 3.3.1.3 
 
-**Objetos interativos e função de cada um:**
+**Função e mecânica da barra de progressão:**
 - **Barra de progressão** → A barra de progressão determina os acertos e erros do usuário conforme sua pontuação ao longo do dia (fase), gradualmente muda seu tom de cor a cada acerto e erro efetuado, sendo o ganho extra do jogador ao final do dia, afetando a pontuação. A barra de progressão funciona da seguinte maneira, o jogador preenche ela ao acertar uma decisão no jogo, e diminui ao errar, tendo uma mudança de cor ao acertar, começando do vazio e enchendo gradualmente a cada acerto, primeiro acerto, 20% de progresso da barra fica vermelha, segundo acerto, barra em 40% e fica em um tom mais amarelado, 60% sendo um amarelo mais claro, 80% sendo mais esverdeado e 100% sendo completamente verde. A barra de progresso está presente no campo superior esquerdo da tela, acima do quadro do cliente na vertical, como principal indicador das “tips” recebidas, além da mecânica impactar os ganhos do jogador conforme o jogo.
 
 <p align="center">
