@@ -20,21 +20,21 @@
 
 # Gaste como um Master — Simulação Financeira Educativa
 
-## 💸 [Gaste Como um Master]
+## 💸 Gaste Como um Master
 
 ## 👨‍🎓 Integrantes:
 
 <div align="center">
   <table>
     <tr>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 20%;" src="documents/assets/assetsreadmeprovisorio/integrantes/ArthurLoyola.jpeg" width="100px;" alt="" /><br><sub><b>Arthur Loyola</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Bento.jpg" width="100px;" alt=""/><br><sub><b>Bento Tenório</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Dominique.png" width="90px;" alt=""/><br><sub><b>Dominique M.</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Luiz.jpg" width="100px;" alt=""/><br><sub><b>Luiz Cazelatto</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Luca.jpg" width="100px;" alt=""/><br><sub><b>Luca Ferraresi</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Mateus.png" width="100px;" alt=""/><br><sub><b>Mateus Fischel</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/rafaelR.JPG" width="100px;" alt=""/><br><sub><b>Rafael Rivieri</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/rafaelM.png" width="100px;" alt=""/><br><sub><b>Rafael M.</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/arthur-loyola/"><img style="border-radius: 20%;" src="documents/assets/assetsreadmeprovisorio/integrantes/ArthurLoyola.jpeg" width="100px;" alt="" /><br><sub><b>Arthur Loyola</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/bentorodrigues/"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Bento.jpg" width="100px;" alt=""/><br><sub><b>Bento Tenório</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/dominique-lacerda-miller-8039703b7/"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Dominique.png" width="60px;" alt=""/><br><sub><b>Dominique M.</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/search/results/all/?keywords=Luiz%20Cazelatto"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Luiz.jpg" width="100px;" alt=""/><br><sub><b>Luiz Cazelatto</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/luca-ferraresi-540a65249"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Luca.jpg" width="100px;" alt=""/><br><sub><b>Luca Ferraresi</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/search/results/all/?keywords=Mateus%20Fischel"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Mateus.png" width="100px;" alt=""/><br><sub><b>Mateus Fischel</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/rafael-rivieri-472a263bb"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/rafaelR.JPG" width="100px;" alt=""/><br><sub><b>Rafael Rivieri</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/search/results/all/?keywords=Rafael%20Morgado%20Ferreira"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/rafaelM.png" width="80px;" alt=""/><br><sub><b>Rafael Morgado</b></sub></a></td>
     </tr>
   </table>
 </div>
@@ -43,16 +43,16 @@
 
 ### Orientador(a)
 
-- <a href="LinkedIn do orientador">[Laíza Ribeiro Silva]</a>
+- <a href="https://www.linkedin.com/in/laizaribeiro/">Laíza Ribeiro Silva</a>
 
 ### Instrutores
 
-- <a href="[LinkedIn]">Bruna Mayer</a>
-- <a href="[LinkedIn]">Crishna Irion</a>
-- <a href="[LinkedIn]">Diogo Martins Gonçalves de Morais</a>
-- <a href="[LinkedIn]">Fábio Cássio de Souza</a>
-- <a href="[LinkedIn]">Geraldo Magela Severino Vasconcelos</a>
-- <a href="[LinkedIn]">Natalia Varela da Rocha Kloeckner</a>
+- <a href="https://www.linkedin.com/in/bruna-mayer/">Bruna Mayer</a>
+- <a href="https://www.linkedin.com/in/crishna-irion-7b5aa311/">Crishna Irion</a>
+- <a href="https://www.linkedin.com/in/diogo-martins-gonçalves-de-morais-96404732/">Diogo Martins Gonçalves de Morais</a>
+- <a href="https://www.linkedin.com/in/fabiocassiosouza/">Fábio Cássio de Souza</a>
+- <a href="https://www.linkedin.com/in/geraldo-magela-severino-vasconcelos-22b1b220/">Geraldo Magela Severino Vasconcelos</a>
+- <a href="https://www.linkedin.com/in/natalia-k-37a62052/">Natalia Varela da Rocha Kloeckner</a>
 
 ## 📜 Descrição
 
