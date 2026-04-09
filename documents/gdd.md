@@ -2244,6 +2244,383 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 
 *O grupo realizou alguns testes externos com pessoas de diferentes faixas etárias, para que fosse obtido um resultado mais abrangente.*
 
+### 👤 Testador 1
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino. |
+| Em qual etapa educacional você se encontra? | Ensino Superior. |
+| Com qual frequência você joga videogames? | Jogo ao menos uma vez por semana. |
+| O jogo foi muito frustrante. | Discordou totalmente. |
+| O jogo foi muito confuso. | Discordou totalmente. |
+| O jogo foi muito irritante. | Discordou totalmente. |
+| O jogo foi muito entediante. | Discordou totalmente. |
+| O jogo é muito divertido. | Concordo parcialmente. |
+| O jogo foi muito intuitivo. | Concordo totalmente. |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente. |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo totalmente. |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente. |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo parcialmente. |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente. |
+| O que você mais gostou no jogo? | Ele te ensina com exemplos que acontecem na vida real. |
+| O que você menos gostou no jogo? | Falta de uma escrita "espaço para pular" no canto de todo card pulável, visto que fiquei preso em uma etapa e não tinha entendido que deveria pular para continuar. Parece que entrei em looping do dia 1 a partir do que seria o dia 3. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Só na parte que não sabia que deveria pular a fala. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Acredito que a explicação quando o jogador erra poderia ser mais clara, poderia explicar melhor por que ele está errado e por que o certo está certo. |
+
+---
+
+### 👤 Testador 2
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 50 + |
+| Qual o seu gênero? | Feminino |
+| Em qual etapa educacional você se encontra? | Pós-graduada. |
+| Com qual frequência você joga videogames? | Nunca jogo |
+| O jogo foi muito frustrante. | Não concordou nem discordou |
+| O jogo foi muito confuso. | Concordo parcialmente |
+| O jogo foi muito irritante. | Concordo parcialmente |
+| O jogo foi muito entediante. | Concordo parcialmente |
+| O jogo é muito divertido. | Não concordou nem discordou |
+| O jogo foi muito intuitivo. | Discordou totalmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Concordo parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Discordou parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou parcialmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Discordou parcialmente |
+| O que você mais gostou no jogo? | A ideia central sobre endividamento. |
+| O que você menos gostou no jogo? | A tela onde tem uma mesa com armário. Não entendi por que o armário leva para um supermercado. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Eu não consegui finalizar, não entendi minha pontuação. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Precisa ser mais intuitivo, sem dúvidas na jornada do jogo. |
+
+---
+
+### 👤 Testador 3
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 26 - 50 |
+| Qual o seu gênero? | Feminino |
+| Em qual etapa educacional você se encontra? | Já terminei. |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Discordou parcialmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Não concordou nem discordou |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Não concordou nem discordou |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Não concordou nem discordou |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo parcialmente |
+| O que você mais gostou no jogo? | Do minijogo. |
+| O que você menos gostou no jogo? | Muitos diálogos. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Instruções talvez mais evidentes. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Parabéns, o jogo ficou incrível! |
+
+---
+
+### 👤 Testador 4
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Não concordou nem discordou |
+| O jogo foi muito confuso. | Discordou totalmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Não concordou nem discordou |
+| O jogo foi muito intuitivo. | Concordo parcialmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo totalmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou totalmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | A parte de análise. |
+| O que você menos gostou no jogo? | A parte de ir para casa. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Sim, o jogo tem bastante problema rodando. Travou algumas vezes, demorou para iniciar e tive que parar no meio porque parou de rodar. Fora isso, a parte de análise financeira é bem legal. |
+
+---
+
+### 👤 Testador 5
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo ao menos uma vez por mês |
+| O jogo foi muito frustrante. | Discordou parcialmente |
+| O jogo foi muito confuso. | Não concordou nem discordou |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou parcialmente |
+| O jogo é muito divertido. | Não concordou nem discordou |
+| O jogo foi muito intuitivo. | Discordou parcialmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Não concordou nem discordou |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Não concordou nem discordou |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Não concordou nem discordou |
+| O que você mais gostou no jogo? | O objetivo principal. |
+| O que você menos gostou no jogo? | Confusão em algumas telas. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | A do monitor. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | O jogo está bom. |
+
+---
+
+### 👤 Testador 6
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Feminino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Nunca jogo |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Discordou totalmente |
+| O jogo foi muito intuitivo. | Discordou parcialmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou totalmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Não concordou nem discordou |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Design. |
+| O que você menos gostou no jogo? | Nada.  |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Parabéns pelo trabalho desenvolvido.  |
+
+---
+
+### 👤 Testador 7
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 15 - 17 |
+| Qual o seu gênero? | Feminino |
+| Em qual etapa educacional você se encontra? | Ensino Médio |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou totalmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou parcialmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Design e a ideia de pôr o jogo do carrinho. |
+| O que você menos gostou no jogo? | Em determinado momento, senti falta de instruções no jogo (expliquei nas próximas perguntas). |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Sim, ao finalizar o tutorial, fiquei confusa em como começar um novo dia. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Achei o jogo legal e bem detalhado, mas depois que a parte do tutorial acaba, seria interessante colocar uma instrução para o jogador saber que, para iniciar um novo dia, precisa clicar no calendário e no botão verde dentro dele. |
+
+---
+
+### 👤 Testador 8
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou parcialmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Não concordou nem discordou |
+| O jogo é muito divertido. | Não concordou nem discordou |
+| O jogo foi muito intuitivo. | Concordo parcialmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Discordou parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo parcialmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | O design do jogo. |
+| O que você menos gostou no jogo? | No celular, fica cortado. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Não. |
+
+---
+
+### 👤 Testador 9
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 15 - 17 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou parcialmente |
+| O jogo foi muito confuso. | Discordou totalmente |
+| O jogo foi muito irritante. | Não concordou nem discordou |
+| O jogo foi muito entediante. | Não concordou nem discordou |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Concordo totalmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Não concordou nem discordou |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo totalmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Arremessar comida no carrinho de compras. |
+| O que você menos gostou no jogo? | Arte. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não, e talvez isso seja um problema. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Alguns efeitos sonoros são desnecessariamente altos; a presença de uma única trilha sonora é extremamente enjoativa; erro de continuidade com a transição do quarto (noite) para o mercado (manhã) (e por que um armário é a transição?); softlock ao usar o monitor e tentar fechar a tela antes de a animação terminar; o uso excessivo do Gemini deixa o jogo muito esquisito. |
+
+---
+
+### 👤 Testador 10
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Nunca jogo |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo totalmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Não concordou nem discordou |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou totalmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | O ganho de salário baseado no acerto ou não da decisão. |
+| O que você menos gostou no jogo? | Nada. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Saber os momentos de clicar na tecla de espaço para avançar o jogo e as falas. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Achei o jogo legal, muito top! 🚀 |
+
+---
+
+### 👤 Testador 11
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Médio |
+| Com qual frequência você joga videogames? | Jogo ao menos uma vez por semana |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Acredito que a temática dele. Me interesso pela área de Consultoria. |
+| O que você menos gostou no jogo? | Gostei bastante do jogo. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Apenas parabenizar o grupo! |
+
+---
+
+### 👤 Testador 12
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 15 - 17 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou parcialmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou totalmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou parcialmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Eu gostei dos elementos interagíveis do jogo. Deixou bem dinâmico. |
+| O que você menos gostou no jogo? | Gramática (falta de acentuação, pontuação, letras maiúsculas, etc.). |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não.  |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Ajustar a gramática, atualizar o tutorial com fotos recentes, tirar a lupa que não existe e arrumar o alinhamento de assets. |
+
+---
+
+### 👤 Testador 13
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 15 - 17 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou parcialmente |
+| O jogo foi muito confuso. | Discordou totalmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Concordo parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo totalmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou parcialmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Gostei muito das mecânicas do jogo, é uma maneira bastante eficiente de ensinar sobre educação financeira com o jogo parecendo Papers, Please. |
+| O que você menos gostou no jogo? | Não gostei do design do jogo, parece muito com IA, e além disso, algumas regras são confusas, e algumas telas não se encaixam com a arte do jogo. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Parabéns pelo projeto, foram feitas muitas dinâmicas diferentes em um curto período de tempo, porém as artes poderiam ser mais bem-feitas. |
+
+---
+
+### 👤 Testador 14
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo ao menos uma vez por semana |
+| O jogo foi muito frustrante. | Discordou parcialmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Discordou parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | A interação cliente-consultor. |
+| O que você menos gostou no jogo? | Nada |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | As instruções. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Não. |
+
+---
 
 ### 5.2.2 Melhorias
 
