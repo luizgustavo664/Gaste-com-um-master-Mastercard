@@ -63,26 +63,26 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         });
 
         this.blipEmo.iniciar([
-            'Para comecar de uma olhada na sua mesa de trabalho, aqui e onde tudo acontece.',
+            'Para começar dê uma olhada na sua mesa de trabalho, aqui é onde tudo acontece.',
             'Quando um cliente chegar, ele vai apresentar o pedido dele.',
-            'Voce deve analisar os documentos e verificar se tudo esta correto.',
-            'Para isso pegue o cartao dele e encoste na maquininha.'
+            'Você deve analisar os documentos e verificar se tudo está correto.',
+            'Para isso pegue o cartão dele e encoste na maquininha.'
         ], () => {
             this.criarCartao();
 
             this.blipEmo.iniciar([
-                'Arraste o cartao ate a maquininha para analisar os dados, apos isso clique sobre os dados do cliente para ter uma melhor visualizacao.'
+                'Arraste o cartão até a maquininha para analisar os dados, após isso clique sobre os dados do cliente para ter uma melhor visualização.'
             ]);
         });
     }
 
     explicarMecanica() {
         this.blipEmo.iniciar([
-            'Antes de aprovar qualquer coisa, confira se os dados estao corretos.',
-            'Compare as informacoes e veja se nao ha inconsistencias.',
-            'Se estiver tudo certo, pressione o botao verde para aprovar.',
-            'Se encontrar algum problema, pressione o botao vermelho para rejeitar.',
-            'Selecione qualquer um dos botoes para continuar, nao se preocupe, isso e so um tutorial!'
+            'Antes de aprovar qualquer coisa, confira se os dados estão corretos.',
+            'Compare as informações e veja se não há inconsistências.',
+            'Se estiver tudo certo, pressione o botão verde para aprovar.',
+            'Se encontrar algum problema, pressione o botão vermelho para rejeitar.',
+            'Selecione qualquer um dos botões para continuar, não se preocupe, isso é só um tutorial!'
         ], () => {
             this.showButtons();
         });
