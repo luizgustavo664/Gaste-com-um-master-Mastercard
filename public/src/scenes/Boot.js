@@ -144,7 +144,7 @@ export default class Boot extends Phaser.Scene {
     }
 
     create() {
-        this.input.setDefaultCursor('url("./assets/images/ui/cursor.png"), pointer');
+        this.input.setDefaultCursor('url("' + this.load.baseURL + 'assets/images/ui/cursor.png"), pointer');
 
         const hasDebugScene = Boolean(
             DEBUG_SCENE && this.scene?.manager?.keys && this.scene.manager.keys[DEBUG_SCENE]
