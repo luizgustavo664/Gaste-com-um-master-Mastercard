@@ -3,12 +3,27 @@ import Draggable from '../../objects/Draggable.js';
 import { createBaseScene, createUserProgressBar } from '../../utils/sceneHelpers.js';
 import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
 import Celular from '../../objects/celular.js';
+import NpcData from '../../utils/NpcData.js';
 
 // Tutorial: ensina o jogador a arrastar o cartao ate a maquininha, abrir/fechar o zoom
 // dos dados do cliente e, por fim, escolher aprovar (verde) ou rejeitar (vermelho).
 export default class EmoBotoesTutorial extends Phaser.Scene {
     constructor() {
         super({ key: 'EmoBotoesTutorial' });
+    }
+
+    init(data = {}) {
+        const npcKey = data.npc || data.npcId || 'dante';
+        this.npcKey = npcKey;
+
+        const npcPorChave = NpcData[npcKey];
+        const npcPorObjeto = data.npcDados;
+        this.npcDados = npcPorObjeto || npcPorChave || NpcData.katia || NpcData.dante;
+
+        // Defaults para manter compatibilidade com NPCs incompletos.
+        this.npcDados.spriteCliente = this.npcDados.spriteCliente || 'katianpc';
+        this.npcDados.imagemDados = this.npcDados.imagemDados || 'quadroDados';
+        this.npcDados.escalaNPC = this.npcDados.escalaNPC || 4.0;
     }
 
     preload() {
@@ -28,18 +43,18 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         this.quadroAberto = false;
 
         this.criarCenario();
-        this.criarNPC();
         this.criarUI();
         this.iniciarDialogo();
 
     }
 
     criarCenario() {
-        createBaseScene(this, { spriteCliente: 'katianpc', escalaNPC: 4.0 });
+        createBaseScene(this, {
+            spriteCliente: this.npcDados.spriteCliente,
+            escalaNPC: this.npcDados.escalaNPC
+        });
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
-
-    criarNPC() {}
 
     criarUI() {
         const { width, height } = this.scale;
@@ -144,11 +159,11 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         this.addButtonHover(this.buttonYesGreen);
 
         this.buttonNoRed.setInteractive().on('pointerdown', () => {
-            this.scene.start('SimularCli');
+            this.scene.start('SimularCli', { npc: this.npcKey });
         });
 
         this.buttonYesGreen.setInteractive().on('pointerdown', () => {
-            this.scene.start('SimularCli');
+            this.scene.start('SimularCli', { npc: this.npcKey });
         });
     }
 
@@ -175,14 +190,15 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     mostrarQuadroDados() {
-        this.quadro = this.add.image(800, 650, 'KatiaDados')
-            .setScale(0.35)
+        const escala = this.npcDados.escalaQuadro || 0.35;
+        this.quadro = this.add.image(800, 650, this.npcDados.imagemDados)
+            .setScale(escala)
             .setAlpha(0);
 
         this.tweens.add({
             targets: this.quadro,
             alpha: 1,
-            scale: 0.35,
+            scale: escala,
             duration: 400,
             ease: 'Back.Out'
         });
