@@ -87,7 +87,7 @@ BANCO CENTRAL DO BRASIL. Instituição de pagamento. Disponível em: https://www
 
 <img src="./assets/imagenssecao1/swot.png">
 
-Forças
+**Forças**
 
 Tema educativo relevante: Esta é uma força pois o tema é real e impacta a qualidade de vida de diversas pessoas, aumentando assim o valor do jogo.
 Mecânica simples e acessível: É uma vantagem pois facilita o aprendizado para qualquer jogador.
@@ -95,7 +95,7 @@ Plataforma mobile acessível: Este é um ponto forte, pois o jogo tem um maior a
 Orientação de uma marca global consolidada e reconhecida: A orientação da Mastercard é positiva pois concede uma maior credibilidade ao jogo.
 Público-alvo bem definido: Com isso, o jogo pode alcançar seu público-alvo desejo de uma forma mais eficaz.
 
-Fraquezas
+**Fraquezas**
 
 Número baixo de níveis: É um problema pois reduz o tempo de jogo.
 Ciclo de jogo repetitivo: Este é um ponto fraco, pois reduz a motivação dos jogadores.
@@ -104,14 +104,14 @@ Conteúdo inicial reduzido: Ponto fraco pois reduz a variedade de experiências 
 Experiência limitada da equipe: Falha pois pode causar desafios técnicos no jogo.
 Limitações de recursos: É problemático pois podem dificultar melhorias e expansões do jogo.
 
-Oportunidades
+**Oportunidades**
 
 Crescimento da educação financeira: Esta é uma oportunidade, pois cria mais demanda pelo jogo, que é uma ferramenta educacional.
 Possibilidade de uso em escolas: Isso se torna positivo pois abre mais possibilidades para o jogo de uma forma educativa.
 Expansão futura do jogo: Vantagem pois o jogo pode ser expandido no futuro.
 Mercado mobile em expansão: Com um maior público, abre mais possibilidades para o jogo.
 
-Ameaças
+**Ameaças**
 
 Concorrência no mercado de jogos de plataforma mobile: Esta é uma ameaça, pois o jogo pode ser substituído por outro.
 Baixo interesse em jogos educativos: Ameaçador pois algumas pessoas podem preferir jogar por diversão.
@@ -124,31 +124,27 @@ SWOTTEMPLATE. Mastercard competitors. Disponível em: https://swottemplate.com/b
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2) 
 <!-- Seção 1.1.3 artefato 4 revisado por Dominique -->
+<!-- revisão sprint 5 por Dominique-->
 
-Missão:
+**Missão:**
 
 Promover educação financeira de forma prática e acessível por meio de uma experiência digital gamificada, incentivando os jogadores a aprender a organizar seus gastos, tomar decisões conscientes e melhorar sua saúde financeira enquanto se divertem.
 
-Visão:
+**Visão:**
 
 Tornar-se uma ferramenta digital de referência no ensino de educação financeira para jovens e iniciantes, utilizando a gamificação como meio de promover aprendizado significativo e mudança de comportamento financeiro.
 
-Valores:
+**Valores:**
 
-- Inclusão e acessibilidade
-O jogo é desenvolvido para ser acessível a diferentes públicos, garantindo que qualquer pessoa possa aprender e participar da experiência.
+-Inclusão e acessibilidade
 
-- Educação financeira prática
-O aprendizado acontece por meio da prática, incentivando o jogador a tomar decisões financeiras e entender suas consequências.
+-Educação financeira prática
 
-- Consciência e responsabilidade financeira
-O jogo estimula escolhas conscientes sobre gastos, planejamento e priorização de recursos.
+-Consciência financeira
 
-- Pensamento estratégico
-Os jogadores são incentivados a analisar situações, planejar ações e tomar decisões financeiras de forma estratégica.
+-Pensamento estratégico
 
-- Melhoria contínua da experiência
-O projeto busca evoluir constantemente, aprimorando a jogabilidade e a experiência do usuário com base em testes e feedback.
+-Melhoria contínua
 
 NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 23 fev. 2026.
 
