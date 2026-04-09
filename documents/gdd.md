@@ -2012,6 +2012,10 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 
 ### 5.2.1 Registros de testes
 
+*O registro de teste é o processo documentado de identificar, relatar e rastrear falhas, erros (bugs), problemas de desempenho ou sugestões de melhoria encontrados durante o desenvolvimento de um jogo.*
+
+#### 5.2.1.1 Registro de testes internos
+
 *Durante o Playtest, o grupo anotou algumas observações das ações dos jogadores, seu desenvolvimento durante o jogo e algumas sugestões deles e montou um relatório de cada jogador.*
 
 ### 👤 Testador 1
@@ -2236,6 +2240,10 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 |   O que poderia melhorar no jogo?   | Sair logo no primeiro dia, questão visual do sim e não do feedback, tem que retirar, os players acham que é um botão, questão de mais user experience para o armário e minigames, melhorar botão de voltar no minigame. Questão de acerto nos primeiros dialogos. |
 
 ---
+## 5.2.1.2  Registros de testes externos
+
+*O grupo realizou alguns testes externos com pessoas de diferentes faixas etárias, para que fosse obtido um resultado mais abrangente.*
+
 
 ### 5.2.2 Melhorias
 
