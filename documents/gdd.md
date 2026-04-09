@@ -855,6 +855,19 @@ O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do pe
 **Função narrativa da tela:**
 Esta tela atua como transição entre dias, permitindo reflexão sobre desempenho e consequências das escolhas antes de iniciar o próximo atendimento.
 
+**Referências e processo de criação (assets da Tela de Fim do Dia):**
+
+- Referências:
+    - Arte da série de games: Papa's Freezeria
+    - Jogos de 7 erros
+
+- Ferramentas utilizadas:
+    - Geração de imagem generativa — Gemini (nano banana)
+
+- Processo de criação do cenário (prompt) — fundo da tela:
+
+    - “fundo de quarto aconchegante em pixel art, estilo jogo indie retrô, parede azul com textura suave, prateleiras de madeira na parede, lâmpada pendente emitindo luz quente, janela redonda mostrando céu noturno com lua crescente e estrelas, pequeno calendário na parede marcando 10 de março, iluminação suave e acolhedora, atmosfera tranquila noturna, cenário vazio sem móveis principais, pixel art detalhado estilo 16-bit, cenário de jogo 2D visto de frente, estética de videogame retrô, background para jogo”
+
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 <!--Revisado por Bento-->
 - **Ambientação e Navegação:**<br>
@@ -1310,37 +1323,7 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 ### 3.9. Referências e Processo de Criação dos Elementos Visuais (adicionado na sprint 3)
 
-1. Tela de Fim de Dia
-
-- Referências:
-    - Arte da série de games: Papa's Freezeria
-    - Jogos de 7 erros
-
-- Ferramentas utilizadas:
-    - Geração de imagem generativa — Gemini (nano banana)
-    - Edição gráfica — Photoshop (efeito de hover)
-
-- Processo de criação do cenário (prompt):
-
-    - “fundo de quarto aconchegante em pixel art, estilo jogo indie retrô, parede azul com textura suave, prateleiras de madeira na parede, lâmpada pendente emitindo luz quente, janela redonda mostrando céu noturno com lua crescente e estrelas, pequeno calendário na parede marcando 10 de março, iluminação suave e acolhedora, atmosfera tranquila noturna, cenário vazio sem móveis principais, pixel art detalhado estilo 16-bit, cenário de jogo 2D visto de frente, estética de videogame retrô, background para jogo”
-
-- Elementos criados com IA generativa:
-    - Tela de fundo
-    - Armário (aberto e fechado)
-    - Livro (aberto e fechado)
-    - Monitor (desligado e ligado)
-    - Calendário
-
-- Processo de criação de elementos separados (assets):
-
-    - “objetos de quarto em pixel art estilo jogo indie, assets de jogo em pixel art, mesa de madeira, monitor de computador, livro fechado, gaveteiro, armário de madeira, prateleiras de madeira, lâmpada pendente, janela com lua e estrelas, calendário de parede, cada objeto isolado, fundo transparente ou fundo simples, estilo pixel art 16-bit, arte limpa para assets de jogo, vista frontal, estilo retrô de videogame”
-
-- Edição adicional:
-    - Para o efeito de hover up, foi utilizado o Photoshop para adicionar uma outline amarela.
-
----
-
-2. Cutscene
+1. Cutscene
 
 - Ferramentas utilizadas:
     - Geração de imagem generativa — ChatGPT
@@ -1351,25 +1334,24 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 ---
 
-3. Personagens
+2. Personagens
 
 - Referências:
     - Artes produzidas por ChatGPT e Gemini (temporárias, serão substituídas na próxima sprint).
 
 ---
 
-4. Celular (Interface In-game)
+3. Celular (Interface In-game)
 
-- Ferramentas utilizadas:
-    - Geração de imagem generativa — ChatGPT
+Criado por: Gemini (Nano Banana)
 
-- Prompt utilizado:
+Prompt utilizado:
 
-    - “Chat, eu quero que você crie a imagem de um celular para o meu jogo Gaste como um Master, mostrando a tela como se fosse um guia financeiro interno do jogo. O design deve parecer parte da interface do game, fundo escuro e botões bem destacados com os títulos ‘Crédito’, ‘Débito’, ‘Pré-pago’ e ‘Juros’. Quero que o celular seja centralizado, com estilo 2D.”
+“Uma imagem de pixel art no estilo retro de 8 bits ou 16 bits de um smartphone, parecida com image_0.png, com o visor exibindo um "Menu de Conta de Cartão de Crédito". O topo da tela mostra o horário "12:30", a barra de sinal e um logotipo de bandeira de cartão (laranja/amarelo) no canto superior direito, tudo em pixel art. Abaixo, há quatro botões de opção, cada um com um ícone e texto correspondente: O primeiro botão é verde e tem um ícone de um cartão de crédito amarelo e o texto "Crédito". O segundo botão é azul claro e tem um ícone de um cartão de crédito amarelo com uma marca de seleção verde e o texto "Débito". O terceiro botão é laranja e tem um ícone de um cartão de crédito verde com um símbolo de Wi-Fi e o texto "Pré-pago". O quarto botão é vermelho e tem um ícone de um monte de moedas de ouro com uma seta vermelha apontando para cima e o texto "Juros". O fundo do visor é um degradê de azul pixelado. O smartphone em si tem um corpo preto pixelado com um botão central na parte inferior. A estética geral é limpa, colorida e evocativa de jogos de console clássicos.”
 
 ---
 
-5. Barra de Progressão
+4. Barra de Progressão
 
 - Ferramentas utilizadas:
     - Geração de imagem generativa — ChatGPT
@@ -1394,7 +1376,7 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 ---
 
-6. Elementos de HUD
+5. Elementos de HUD
 
 - Ferramentas utilizadas:
     - Geração de imagem generativa — ChatGPT
@@ -1411,7 +1393,7 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 ---
 
-7. Tela de Feedback
+6. Tela de Feedback
 
 - Ferramentas utilizadas:
     - Geração de imagem generativa — ChatGPT
