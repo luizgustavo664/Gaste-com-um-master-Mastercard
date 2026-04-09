@@ -58,7 +58,7 @@ export default class Boot extends Phaser.Scene {
         this.load.image('buttonBack', 'assets/images/botoesM1/botaoVoltar.png'); //usado em TelaFimDoDia
 
         //Personagem - ASSETS COMPARTILHADOS
-        this.load.image('npcEmo', 'assets/images/npcs/katiaNpc.png');
+        this.load.image('katianpc', 'assets/images/npcs/katiaNpc.png');
 
         // Cutscene inicial (imagens):
         // os frames já estão na resolução final do jogo; apenas carregamos as texturas.

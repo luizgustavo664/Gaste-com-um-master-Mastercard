@@ -18,8 +18,8 @@ export default class FeedbackRuim extends Phaser.Scene {
     preload() {
         // Carrega assets específicos desta cena, se necessário.
         // (Outros assets comuns já estão disponíveis no cache.)
-        if (!this.textures.exists('npcEmo')) {
-            this.load.image('npcEmo', 'assets/images/npcs/katiaNpc.png');
+        if (!this.textures.exists('katianpc')) {
+            this.load.image('katianpc', 'assets/images/npcs/katiaNpc.png');
         }
     }
 

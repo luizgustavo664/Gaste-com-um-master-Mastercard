@@ -11,7 +11,7 @@ export default class Intro02 extends Phaser.Scene {
         this.cameras.main.fadeIn(500, 0, 0, 0);
         
         // Monta o cenário com a Kátia (escala 4.0 como definido antes)
-        createBaseScene(this, { spriteCliente: 'npcEmo', escalaNPC: 4.0 });
+        createBaseScene(this, { spriteCliente: 'katianpc', escalaNPC: 4.0 });
 
         const { width } = this.scale;
         this.add.image(width * 0.625, 200, 'caixaDialogo').setScale(1.25);

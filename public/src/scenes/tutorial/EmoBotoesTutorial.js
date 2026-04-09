@@ -14,8 +14,8 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     preload() {
         // Assets comuns carregados em Boot.js.
         // Esta cena só usa assets já disponíveis no cache.
-        if (!this.textures.exists('npcEmo')) {
-            this.load.image('npcEmo', 'assets/images/npcs/katiaNpc.png');
+        if (!this.textures.exists('katianpc')) {
+            this.load.image('katianpc', 'assets/images/npcs/katiaNpc.png');
         }
 
     }
@@ -35,7 +35,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     criarCenario() {
-        createBaseScene(this, { spriteCliente: 'npcEmo', escalaNPC: 4.0 });
+        createBaseScene(this, { spriteCliente: 'katianpc', escalaNPC: 4.0 });
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
 

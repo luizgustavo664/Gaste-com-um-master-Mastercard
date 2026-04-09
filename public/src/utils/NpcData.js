@@ -5,7 +5,7 @@ const NpcData = {
     // NPC padrao do tutorial.
     dante: {
         // Chave da imagem usada para representar o cliente na cena.
-        spriteCliente: 'npcEmo',
+        spriteCliente: 'katianpc',
 
         // Escalas específicas para a Kátia (tutorial)
         escalaNPC: 4.0,
