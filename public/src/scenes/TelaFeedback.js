@@ -154,6 +154,11 @@ export default class TelaFeedback extends Phaser.Scene {
             if (this.transitionLocked) return;
             this.transitionLocked = true;
             this.botao.disableInteractive();
+
+            if (this.cache.audio.exists('somBotoes')) {
+                this.sound.play('somBotoes');
+            }
+
             this.cameras.main.fadeOut(400, 0, 0, 0);
             this.cameras.main.once('camerafadeoutcomplete', () => {
                 if (this.ehFimDaPartida()) {

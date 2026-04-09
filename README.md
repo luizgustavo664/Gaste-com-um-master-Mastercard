@@ -1,7 +1,7 @@
 ﻿# Inteli - Instituto de Tecnologia e Liderança
 
 <p align="center">
-<a href= "https://www.inteli.edu.br/"><img src="documents/assets/assetsreadmeprovisorio/inteliLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
+<a href= "https://www.inteli.edu.br/"><img src="documents/other/assetsreadme/inteliLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
 </p>
 
 <div align="center"><svg width="90%" height="3"><rect width="100%" height="3" fill="#FFD700"/></svg></div>
@@ -14,27 +14,27 @@
 
 <div align="center"><svg width="90%" height="3"><rect width="100%" height="3" fill="#FFD700"/></svg></div>
 <p align="center">
-<a href= "https://www.inteli.edu.br/"><img src="documents/assets/assetsreadmeprovisorio/mastercardLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
+<a href= "https://www.inteli.edu.br/"><img src="documents/other/assetsreadme/mastercardLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
 
 <br>
 
 # Gaste como um Master — Simulação Financeira Educativa
 
-## 💸 [Gaste Como um Master]
+## 💸 Gaste Como um Master
 
 ## 👨‍🎓 Integrantes:
 
 <div align="center">
   <table>
     <tr>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 20%;" src="documents/assets/assetsreadmeprovisorio/integrantes/ArthurLoyola.jpeg" width="100px;" alt="" /><br><sub><b>Arthur Loyola</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Bento.jpg" width="100px;" alt=""/><br><sub><b>Bento Tenório</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Dominique.png" width="90px;" alt=""/><br><sub><b>Dominique M.</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Luiz.jpg" width="100px;" alt=""/><br><sub><b>Luiz Cazelatto</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Luca.jpg" width="100px;" alt=""/><br><sub><b>Luca Ferraresi</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/Mateus.png" width="100px;" alt=""/><br><sub><b>Mateus Fischel</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/rafaelR.JPG" width="100px;" alt=""/><br><sub><b>Rafael Rivieri</b></sub></a></td>
-      <td align="center"><a href="[LinkedIn]"><img style="border-radius: 10%;" src="documents/assets/assetsreadmeprovisorio/integrantes/rafaelM.png" width="100px;" alt=""/><br><sub><b>Rafael M.</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/arthur-loyola/"><img style="border-radius: 20%;" src="documents/other/assetsreadme/integrantes/ArthurLoyola.jpeg" width="100px;" alt="" /><br><sub><b>Arthur Loyola</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/bentorodrigues/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Bento.jpg" width="100px;" alt=""/><br><sub><b>Bento Tenório</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/dominique-lacerda-miller-8039703b7/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Dominique.png" width="90px;" alt=""/><br><sub><b>Dominique M.</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/luiz-gustavo-campos-cazelatto/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Luiz.jpg" width="100px;" alt=""/><br><sub><b>Luiz Cazelatto</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/luca-ferraresi-540a65249"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Luca.jpg" width="100px;" alt=""/><br><sub><b>Luca Ferraresi</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/mateus-fischel-124131266/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/Mateus.png" width="100px;" alt=""/><br><sub><b>Mateus Fischel</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/rafael-rivieri-472a263bb"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/rafaelR.JPG" width="100px;" alt=""/><br><sub><b>Rafael Rivieri</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/rafael-morgado-ferreira-811a1b3bb/"><img style="border-radius: 10%;" src="documents/other/assetsreadme/integrantes/rafaelM.png" width="100px;" alt=""/><br><sub><b>Rafael M.</b></sub></a></td>
     </tr>
   </table>
 </div>
@@ -43,16 +43,16 @@
 
 ### Orientador(a)
 
-- <a href="LinkedIn do orientador">[Laíza Ribeiro Silva]</a>
+- <a href="https://www.linkedin.com/in/laizaribeiro/">Laíza Ribeiro Silva</a>
 
 ### Instrutores
 
-- <a href="[LinkedIn]">Bruna Mayer</a>
-- <a href="[LinkedIn]">Crishna Irion</a>
-- <a href="[LinkedIn]">Diogo Martins Gonçalves de Morais</a>
-- <a href="[LinkedIn]">Fábio Cássio de Souza</a>
-- <a href="[LinkedIn]">Geraldo Magela Severino Vasconcelos</a>
-- <a href="[LinkedIn]">Natalia Varela da Rocha Kloeckner</a>
+- <a href="https://www.linkedin.com/in/bruna-mayer/">Bruna Mayer</a>
+- <a href="https://www.linkedin.com/in/crishna-irion-7b5aa311/">Crishna Irion</a>
+- <a href="https://www.linkedin.com/in/diogo-martins-gonçalves-de-morais-96404732/">Diogo Martins Gonçalves de Morais</a>
+- <a href="https://www.linkedin.com/in/fabiocassiosouza/">Fábio Cássio de Souza</a>
+- <a href="https://www.linkedin.com/in/geraldo-magela-severino-vasconcelos-22b1b220/">Geraldo Magela Severino Vasconcelos</a>
+- <a href="https://www.linkedin.com/in/natalia-k-37a62052/">Natalia Varela da Rocha Kloeckner</a>
 
 ## 📜 Descrição
 
@@ -63,11 +63,11 @@ O presente projeto consiste em um jogo desenvolvido por estudantes do primeiro a
 A experiência é inspirada em jogos como *Papers, Please* e *Quarantine Zone*, com mecânicas de análise de informação e tomada de decisão em estilo *point and click*. A estética segue o visual de pixel art 16-bit, com interface clara, personagens diversos e feedbacks educativos após cada decisão.
 
 <div align="center">
-  <img src="documents/assets/assetsreadmeprovisorio/telaInicial.png" width="80%" alt="Tela inicial do jogo Gaste como um Master"/>
+  <img src="documents/other/assetsreadme/telaInicial.png" width="80%" alt="Tela inicial do jogo Gaste como um Master"/>
   <br><sub>Tela inicial do jogo</sub>
 </div>
 
-[🎮 Acesse nosso jogo aqui!]([link para o jogo])
+[🎮 Acesse nosso jogo aqui!](https://graduacao.pages.git.inteli.edu.br/2026-1a/t24/g03/)
 
 ## 📁 Estrutura de pastas
 
@@ -91,30 +91,24 @@ src/
 └── assets/              ← Imagens, sons e spritesheets organizados por seção
 ```
 
-## 🔧 Como executar o código
+## 🔧 Como executar o jogo
 
-<b>Executar o código:</b>
-Caso você seja um programador ou deseja fazer a execução do código desenvolvido para esse projeto basta instalar a versão mais recente do Visual Studio Code (VS Code) e instalar a extensão Live Server.
+### Rodar localmente (recomendado: VS Code + Live Server)
 
-Para instalar o VS Code basta acessar o seguinte link:
-<a href="https://code.visualstudio.com/Download">Download</a>
-
-
-E para realizar a configuração siga os passos abaixo:
-<a href="https://code.visualstudio.com/docs/setup/setup-overview">Setup Manual</a>
+1. Instale o Visual Studio Code (VS Code): <a href="https://code.visualstudio.com/Download">Download</a>
+2. Instale a extensão <b>Live Server</b> (Ritwick Dey): <a href="https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer">Marketplace</a>
+3. Abra a pasta <code>g03/</code> no VS Code.
+4. Abra o arquivo <code>g03/index.html</code> e clique em <b>Go Live</b> (ou botão direito → <b>Open with Live Server</b>).
+5. O navegador vai abrir o jogo em um endereço local (ex.: <code>http://127.0.0.1:5500/</code>).
 
 
-Por fim, o último recurso que deve ser instalado e configurado é o live server, para isso basta seguir o tutorial abaixo:
-<a href="https://learn.microsoft.com/pt-br/visualstudio/liveshare/use/install-live-share-visual-studio-code">Microsoft Tutorial</a>
+### Jogar online (GitLab Pages)
 
-Com todos os programas e extensões devidamente configurados é necessário que você acesse o VS Code, abra o arquivo intitulado ‘index.html’ e o execute utilizando o live server, dessa forma é esperado que uma guia seja aberta no seu navegador.
+Se o projeto estiver publicado no GitLab Pages, acesse a URL do Pages do repositório (GitLab → <b>Settings</b> → <b>Pages</b>).
 
-<b>Jogar o Game:</b>
+- Link do jogo (Pages): <code>[https://malafisor-arthurloyola.github.io/SpendLikeAMaster/]</code>
 
-Caso você apenas deseja testar o jogo, sem instalar nenhum programa, basta acessar o jogo publicado do GitLab Pages, disponível no link abaixo:
-<a href="abcde">Jogue Agora!</a> colocar lunk
-
-Observação: o jogo foi feito para o navegador Google Chrome, portanto há alguns outros navegadores em que ele poderá não ser compatível.
+Observação: o jogo foi testado principalmente no Google Chrome; em outros navegadores podem ocorrer incompatibilidades.
 
 ## 🗃 Histórico de lançamentos
 - **0.5.0** - Sprint 5 _(em andamento)_
@@ -168,4 +162,16 @@ Observação: o jogo foi feito para o navegador Google Chrome, portanto há algu
 
 ## 📋 Licença/License
 
-<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Intelihub/Template_M1">MODELO GIT INTELI</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://github.com/Intelihub/Template_M1">Inteli, Arthur Dantas Pereira Loyola, Bento Rodrigues Tenório, Dominique Lacerda Miller, Luiz Gustavo Campos Cazelatto, Luca Mancuso Ferraresi, Mateus Villas Boas Fischel, Rafael Campos Bibancos Rivieri, Rafael Morgado Ferreira</a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
+Este projeto está licenciado sob <b>Creative Commons Attribution 4.0 International (CC BY 4.0)</b>:
+<a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
+
+<b>Atribuição (attribution):</b>
+
+- <b>Projeto:</b> Gaste como um Master (Grupo G03)
+- <b>Instituição:</b> Inteli - Instituto de Tecnologia e Liderança
+- <b>Autores:</b>
+  <a href="https://www.linkedin.com/in/arthur-loyola/">Arthur Loyola</a>, <a href="https://www.linkedin.com/in/bentorodrigues/">Bento Tenório</a>,
+  <a href="https://www.linkedin.com/in/dominique-lacerda-miller-8039703b7/">Dominique Miller</a>, <a href="https://www.linkedin.com/in/luiz-gustavo-campos-cazelatto/">Luiz Cazelatto</a>,
+  <a href="https://www.linkedin.com/in/luca-ferraresi-540a65249">Luca Ferraresi</a>, <a href="https://www.linkedin.com/in/mateus-fischel-124131266/">Mateus Fischel</a>,
+  <a href="https://www.linkedin.com/in/rafael-rivieri-472a263bb">Rafael Rivieri</a>, <a href="https://www.linkedin.com/in/rafael-morgado-ferreira-811a1b3bb/">Rafael Morgado Ferreira</a>
+- <b>Template:</b> baseado no <a href="https://github.com/Intelihub/Template_M1">Template_M1 (InteliHub)</a>

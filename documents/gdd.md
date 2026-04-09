@@ -3,9 +3,9 @@
 
 # GDD - Game Design Document - Módulo 1 - Inteli
 
-**_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
-
 ## Nome do Grupo
+
+G03 — Gaste como um Master
 
 #### Nomes dos integrantes do grupo
 
@@ -47,13 +47,15 @@ Rafael Morgado Ferreira
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprints 1 a 4) <!-- Seção 1 revisada por Luca após feedback da sprint 2 -->
+<a id="c1"></a>
+# 1. Introdução (sprints 1 a 4) <!-- Seção 1 revisada por Luca após feedback da sprint 2 -->
 
 ## 1.1. Plano Estratégico do Projeto
 
 ### 1.1.1. Contexto da indústria (sprint 2)
 
 O setor de pagamentos e serviços financeiros digitais, tanto no Brasil quanto internacionalmente, inclui grandes players como Mastercard, Visa e Paypal (IE UNIVERSITY, 2026), além de empresas nacionais e fintechs como Cielo, Nubank e Mercado Pago (DISTRITO, 2026). A indústria atua principalmente no modelo B2B2C (Business-to-Business-to-Consumer), onde as bandeiras conectam bancos, lojas e consumidores para que os pagamentos aconteçam, e geram receita cobrando taxas por transação e oferecendo serviços como segurança e análise de dados (ADOBE, 2025). Com o crescimento dos pagamentos digitais, a digitalização do crédito, o avanço do Embedded Finance e o uso de IA para prevenção de fraudes (DOCK, 2025), o mercado torna-se cada vez mais competitivo, inovador e promissor para a inclusão financeira e o fortalecimento das práticas de sustentabilidade e métricas ESG.
+
 Nesse contexto, a dinâmica competitiva é marcada pela disputa entre grandes players globais, como Visa e Mastercard, e pelo avanço de soluções digitais e fintechs que ampliam a competição por inovação e experiência do usuário. No Brasil, o sistema Pix exerce forte pressão competitiva ao oferecer transações instantâneas e de baixo custo, reduzindo a dependência do cartão em diversas situações e impactando diretamente o modelo de receita das bandeiras (QUARTR, 2026).
 
 DISTRITO. Maiores fintechs do mercado brasileiro. Disponível em: https://www.distrito.me/blog/maiores-fintechs-do-mercado-brasileiro. Acesso em: 23 fev. 2026. IE UNIVERSITY. Top fintech companies. Disponível em: https://www.ie.edu/uncover-ie/top-fintech-companies-master-in-financial-technology/. Acesso em: 23 fev. 2026. ADOBE. What is B2B2C ecommerce? Disponível em: https://business.adobe.com/blog/basics/what-is-b2b2c-ecommerce. Acesso em: 23 fev. 2026. DOCK. Tendências 2026 no setor financeiro. Disponível em: https://dock.tech/fluid/blog/financeiro/tendencias-2026/. Acesso em: 23 fev. 2026. QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https://quartr.com/insights/edge/visa-and-mastercard-the-global-payment-duopoly. Acesso em: 27 mar. 2026.
@@ -63,48 +65,29 @@ DISTRITO. Maiores fintechs do mercado brasileiro. Disponível em: https://www.di
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2) 
 <!-- Seção 1.1.1.1 artefato 4 revisado por Dominique -->
+<!-- revisão sprint 5 por Dominique-->
 
-**Ameaça de Novos Entrantes:**
-A ameaça de novos entrantes no setor em que o jogo da Mastercard está inserido pode ser considerada baixa. Criar uma empresa que concorra diretamente com a Mastercard exige alto investimento em tecnologia, segurança cibernética e infraestrutura global de processamento de pagamentos (DOCK, 2024). 
-Além disso, existem barreiras regulatórias impostas por órgãos como o Banco Central do Brasil, que regulam arranjos de pagamento e exigem forte conformidade regulatória (BANCO CENTRAL DO BRASIL, 2026; MATTOS FILHO, 2026). Outro fator relevante é a confiança da marca e as parcerias com bancos emissores no mundo todo. Segundo relatório da própria Mastercard, a empresa opera em mais de 200 países e territórios (MASTERCARD, 2026), o que demonstra elevada escala global e forte barreira de entrada. Assim, embora outras fintechs possam criar soluções digitais, competir diretamente no nível de bandeira global é difícil.
+**Ameaça de Novos Entrantes:** A ameaça de novos entrantes no setor em que o jogo da Mastercard está inserido pode ser considerada baixa. Criar uma empresa que concorra diretamente com a Mastercard exige alto investimento em tecnologia, segurança cibernética e infraestrutura global de processamento de pagamentos (DOCK, 2024). Além disso, existem barreiras regulatórias impostas por órgãos como o Banco Central do Brasil, que regulam arranjos de pagamento e exigem forte conformidade regulatória (BANCO CENTRAL DO BRASIL, 2026; MATTOS FILHO, 2026). Outro fator relevante é a confiança da marca e as parcerias com bancos emissores no mundo todo. Segundo relatório da própria Mastercard, a empresa opera em mais de 200 países e territórios (MASTERCARD, 2026), o que demonstra elevada escala global e forte barreira de entrada. Assim, embora outras fintechs possam criar soluções digitais, competir diretamente no nível de bandeira global é difícil.
 
-**Análise da Ameaça de Produtos ou Serviços Substitutos:** 
+**Análise da Ameaça de Produtos ou Serviços Substitutos:** A ameaça de substitutos, por outro lado, é mais significativa. No Brasil, o sistema de pagamentos instantâneos Pix, já representa parcela relevante das transações financeiras e reduz a dependência do cartão em algumas situações (BANCO CENTRAL DO BRASIL, 2026). Somando a isso, carteiras digitais como PayPal e Apple Pay ampliam as opções de pagamento disponíveis ao consumidor (CAPITALONESHOPPING, 2026). Segundo estatísticas globais de redes de pagamento, alternativas digitais e métodos emergentes tendem a crescer em volume e participação de mercado (COINLAW, 2026). Criptomoedas também surgem como alternativa em determinados nichos. Esses substitutos podem reduzir parcialmente o poder das bandeiras tradicionais, especialmente em pagamentos do dia a dia. Portanto, a ameaça de substitutos é alta, pois oferecem conveniência e, em alguns casos, custos menores.
 
-A ameaça de substitutos, por outro lado, é mais significativa. No Brasil, o sistema de pagamentos instantâneos Pix, já representa parcela relevante das transações financeiras e reduz a dependência do cartão em algumas situações  (BANCO CENTRAL DO BRASIL, 2026). 	
-Somando a isso, carteiras digitais como PayPal e Apple Pay ampliam as opções de pagamento disponíveis ao consumidor (CAPITALONESHOPPING, 2026). Segundo estatísticas globais de redes de pagamento, alternativas digitais e métodos emergentes tendem a crescer em volume e participação de mercado (COINLAW, 2026). Criptomoedas também surgem como alternativa em determinados nichos.
-Esses substitutos podem reduzir parcialmente o poder das bandeiras tradicionais, especialmente em pagamentos do dia a dia. Portanto, a ameaça de substitutos é alta, pois oferecem conveniência e, em alguns casos, custos menores.
+**Poder de barganha dos fornecedores:** O poder de barganha dos fornecedores é moderado. No caso da Mastercard, os principais fornecedores incluem bancos emissores, empresas de tecnologia, infraestrutura digital e desenvolvedores de software. Embora a Mastercard tenha grande poder econômico, ela depende de bancos parceiros para emitir cartões e expandir sua base de clientes (WISE, 2026). Ademais, plataformas tecnológicas globais e sistemas de nuvem possuem relevância estratégica para a operação (DOCK, 2024). No entanto, devido ao porte da Mastercard e à sua capacidade de negociar em escala global, esses fornecedores dificilmente conseguem pressioná-la de forma significativa. Assim, o poder de barganha existe, mas é limitado.
 
-**Poder de barganha dos fornecedores:**
-O poder de barganha dos fornecedores é moderado. No caso da Mastercard, os principais fornecedores incluem bancos emissores, empresas de tecnologia, infraestrutura digital e desenvolvedores de software. Embora a Mastercard tenha grande poder econômico, ela depende de bancos parceiros para emitir cartões e expandir sua base de clientes  (WISE, 2026). 	
-Ademais, plataformas tecnológicas globais e sistemas de nuvem possuem relevância estratégica para a operação (DOCK, 2024). No entanto, devido ao porte da Mastercard e à sua capacidade de negociar em escala global, esses fornecedores dificilmente conseguem pressioná-la de forma significativa. Assim, o poder de barganha existe, mas é limitado.
+**Poder de barganha dos clientes:** Já o poder de barganha dos clientes pode ser considerado moderado. A Mastercard, sendo uma rede de processamento de pagamentos e não um banco emissor (WISE, 2026), considera seus clientes as instituições financeiras, fintechs e grandes corporações que emitem seus cartões e utilizam sua tecnologia. Bancos podem optar por trabalhar com mais de uma bandeira, como Visa e Mastercard simultaneamente, aumentando seu poder de negociação. Grandes varejistas também pressionam por redução de taxas de transação. Nesse contexto, consumidores finais podem migrar para meios alternativos como Pix ou carteiras digitais (BANCO CENTRAL DO BRASIL, 2026). Dessa forma, embora a Mastercard tenha forte posição de mercado (QUARTR, 2026), seus clientes possuem alternativas viáveis, elevando seu poder de barganha.
 
-Poder de barganha dos clientes:
-Já o poder de barganha dos clientes pode ser considerado moderado. A Mastercard, sendo uma rede de processamento de pagamentos e não um banco emissor  (WISE, 2026), considera seus clientes as instituições financeiras, fintechs e grandes corporações que emitem seus cartões e utilizam sua tecnologia. Bancos podem optar por trabalhar com mais de uma bandeira, como Visa e Mastercard simultaneamente, aumentando seu poder de negociação. Grandes varejistas também pressionam por redução de taxas de transação. 
-Nesse contexto, consumidores finais podem migrar para meios alternativos como Pix ou carteiras digitais (BANCO CENTRAL DO BRASIL, 2026). Dessa forma, embora a Mastercard tenha forte posição de mercado (QUARTR, 2026), seus clientes possuem alternativas viáveis, elevando seu poder de barganha.
+**Rivalidade entre concorrentes existentes:** A rivalidade entre os concorrentes no setor de pagamentos é alta, especialmente entre as grandes redes como Visa e Mastercard. Dados de 2025 mostram que a Visa detém cerca de 52,2% do mercado global de cartões por participação de mercado, enquanto a Mastercard representa aproximadamente 21,6%, uma diferença significativa, mas ainda assim indicativa de competição intensa, já que juntas dominam grande parte do setor (QUARTR, 2026). Essa posição de liderança das duas empresas é tão consolidada que, fora da China, Visa e Mastercard respondem por cerca de 90 % do processamento de pagamentos eletrônicos, ou seja, as duas empresas dominam a maior parte do mercado de forma conjunta, criando um cenário de forte rivalidade entre elas para manter e expandir participação (QUARTR, 2026). Adicionalmente, estatísticas de transações e volumes reforçam essa disputa: segundo análises setoriais, em setores de varejo, a Visa processa volumes mais elevados do que a Mastercard com grande domínio em transações físicas e online, ao mesmo tempo em que a Mastercard foca também em segmentos premium e mercados emergentes, o que intensifica a competição por nichos (PAVIC, 2026). Mesmo com esse domínio de mercado, outros players como a China UnionPay e fintechs como PayPal e Stripe estão crescendo em segmentos específicos ou integrando-se a novas formas de pagamento, o que pode aumentar a pressão competitiva no futuro. Embora esses concorrentes não superem diretamente Mastercard e Visa em escala global, eles contribuem para um ambiente competitivo mais dinâmico. 
 
-**Rivalidade entre concorrentes existentes:**
-A rivalidade entre os concorrentes no setor de pagamentos é alta, especialmente entre as grandes redes como Visa e Mastercard. Dados de 2025 mostram que a Visa detém cerca de 52,2% do mercado global de cartões por participação de mercado, enquanto a Mastercard representa aproximadamente 21,6%, uma diferença significativa, mas ainda assim indicativa de competição intensa, já que juntas dominam grande parte do setor (QUARTR, 2026).
-Essa posição de liderança das duas empresas é tão consolidada que, fora da China, Visa e Mastercard respondem por cerca de 90 % do processamento de pagamentos eletrônicos, ou seja, as duas empresas dominam a maior parte do mercado de forma conjunta, criando um cenário de forte rivalidade entre elas para manter e expandir participação (QUARTR, 2026).
-Adicionalmente, estatísticas de transações e volumes reforçam essa disputa: segundo análises setoriais, em setores de varejo, a Visa processa volumes mais elevados do que a Mastercard com grande domínio em transações físicas e online, ao mesmo tempo em que a Mastercard foca também em segmentos premium e mercados emergentes, o que intensifica a competição por nichos (PAVIC, 2026).
-Mesmo com esse domínio de mercado, outros players como a China UnionPay e fintechs como PayPal e Stripe estão crescendo em segmentos específicos ou integrando-se a novas formas de pagamento, o que pode aumentar a pressão competitiva no futuro. Embora esses concorrentes não superem diretamente Mastercard e Visa em escala global, eles contribuem para um ambiente competitivo mais dinâmico. Portanto a rivalidade é considerada alta (QUARTR, 2026).
+Essa disputa influencia diretamente a definição de taxas cobradas aos parceiros, a necessidade de inovação constante e a busca por acordos estratégicos com bancos e empresas, já que cada player tenta se diferenciar para manter ou ampliar sua participação de mercado. Dessa forma, a rivalidade impacta não apenas a participação de mercado, mas também as estratégias de precificação, inovação e parcerias no setor. Portanto a rivalidade é considerada alta (QUARTR, 2026).
 
-BANCO CENTRAL DO BRASIL. Instituição de pagamento. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/instituicaopagamento. Acesso em: 24 fev. 2026.
-MATTOS FILHO. Banco Central: normas de segurança. Disponível em: https://www.mattosfilho.com.br/unico/banco-central-normas-seguranca/. Acesso em: 24 fev. 2026.
-DOCK. Infraestrutura de pagamentos e a importância da tecnologia. Disponível em: https://dock.tech/fluid/blog/financeiro/infraestrutura-de-pagamentos/. Acesso em: 24 fev. 2026.
-COINLAW. Global payment network statistics. Disponível em: https://coinlaw.io/global-payment-network-statistics/. Acesso em: 24 fev. 2026.
-CAPITALONESHOPPING. Digital Wallet Statistics (2026): Users, Growth Rate & Trends. Disponível em: https://capitaloneshopping.com/research/digital-wallet-statistics. Acesso em: 24 fev. 2026.
-WISE. Mastercard: o que é e como funciona o cartão de crédito. Disponível em: https://wise.com/br/blog/mastercard-cartao-de-credito. Acesso em: 24 fev. 2026.
-BANCO CENTRAL DO BRASIL. Pix em números — estatísticas. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas. Acesso em: 24 fev. 2026.
-REVENUE MEMO. Payment processing industry statistics. Disponível em: https://www.revenuememo.com/p/payment-processing-industry-statistics. Acesso em: 24 fev. 2026.
-QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https://quartr.com/insights/company-research/visa-and-mastercard-the-global-payment-duopoly. Acesso em: 24 fev. 2026.
-PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results (LinkedIn). Disponível em: https://www.linkedin.com/pulse/analysis-comparison-visa-mastercards-latest-results-fiscal-pavic--dzsee. Acesso em: 24 fev. 2026.
+BANCO CENTRAL DO BRASIL. Instituição de pagamento. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/instituicaopagamento. Acesso em: 24 fev. 2026. MATTOS FILHO. Banco Central: normas de segurança. Disponível em: https://www.mattosfilho.com.br/unico/banco-central-normas-seguranca/. Acesso em: 24 fev. 2026. DOCK. Infraestrutura de pagamentos e a importância da tecnologia. Disponível em: https://dock.tech/fluid/blog/financeiro/infraestrutura-de-pagamentos/. Acesso em: 24 fev. 2026. COINLAW. Global payment network statistics. Disponível em: https://coinlaw.io/global-payment-network-statistics/. Acesso em: 24 fev. 2026. CAPITALONESHOPPING. Digital Wallet Statistics (2026): Users, Growth Rate & Trends. Disponível em: https://capitaloneshopping.com/research/digital-wallet-statistics. Acesso em: 24 fev. 2026. WISE. Mastercard: o que é e como funciona o cartão de crédito. Disponível em: https://wise.com/br/blog/mastercard-cartao-de-credito. Acesso em: 24 fev. 2026. BANCO CENTRAL DO BRASIL. Pix em números — estatísticas. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas. Acesso em: 24 fev. 2026. REVENUE MEMO. Payment processing industry statistics. Disponível em: https://www.revenuememo.com/p/payment-processing-industry-statistics. Acesso em: 24 fev. 2026. QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https://quartr.com/insights/company-research/visa-and-mastercard-the-global-payment-duopoly. Acesso em: 24 fev. 2026. PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results (LinkedIn). Disponível em: https://www.linkedin.com/pulse/analysis-comparison-visa-mastercards-latest-results-fiscal-pavic--dzsee. Acesso em: 24 fev. 2026.
 
 ### 1.1.2. Análise SWOT (sprint 2) 
 <!-- Seção 1.1.2 artefato 4 revisado por Dominique e Arthur -->
+<!-- revisão sprint 5 por Dominique-->
 
 <img src="./assets/imagenssecao1/swot.png">
 
-Forças
+**Forças**
 
 Tema educativo relevante: Esta é uma força pois o tema é real e impacta a qualidade de vida de diversas pessoas, aumentando assim o valor do jogo.
 Mecânica simples e acessível: É uma vantagem pois facilita o aprendizado para qualquer jogador.
@@ -112,7 +95,7 @@ Plataforma mobile acessível: Este é um ponto forte, pois o jogo tem um maior a
 Orientação de uma marca global consolidada e reconhecida: A orientação da Mastercard é positiva pois concede uma maior credibilidade ao jogo.
 Público-alvo bem definido: Com isso, o jogo pode alcançar seu público-alvo desejo de uma forma mais eficaz.
 
-Fraquezas
+**Fraquezas**
 
 Número baixo de níveis: É um problema pois reduz o tempo de jogo.
 Ciclo de jogo repetitivo: Este é um ponto fraco, pois reduz a motivação dos jogadores.
@@ -121,55 +104,47 @@ Conteúdo inicial reduzido: Ponto fraco pois reduz a variedade de experiências 
 Experiência limitada da equipe: Falha pois pode causar desafios técnicos no jogo.
 Limitações de recursos: É problemático pois podem dificultar melhorias e expansões do jogo.
 
-Oportunidades
+**Oportunidades**
 
 Crescimento da educação financeira: Esta é uma oportunidade, pois cria mais demanda pelo jogo, que é uma ferramenta educacional.
 Possibilidade de uso em escolas: Isso se torna positivo pois abre mais possibilidades para o jogo de uma forma educativa.
 Expansão futura do jogo: Vantagem pois o jogo pode ser expandido no futuro.
 Mercado mobile em expansão: Com um maior público, abre mais possibilidades para o jogo.
 
-Ameaças
+**Ameaças**
 
 Concorrência no mercado de jogos de plataforma mobile: Esta é uma ameaça, pois o jogo pode ser substituído por outro.
 Baixo interesse em jogos educativos: Ameaçador pois algumas pessoas podem preferir jogar por diversão.
 Baixo nível de engajamento dos jogadores ao longo do tempo: Se torna um problema pois os jogadores só jogam por um curto período de tempo e não voltariam mais a jogá-lo.
 
-A Mastercard possui diversas vantagens competitivas, como marca global consolidada, forte presença no Brasil e expertise tecnológica (NUBANK, 2024), relevantes para a análise e as escolhas do projeto Gaste Como Um Master (SWOOTEMPLATE, 2025). Contudo, no ambiente interno, apresenta limitações como a dependência de seus bancos parceiros e a ausência de um relacionamento direto com o consumidor final (ADOBE, 2025). No ambiente externo, por sua vez, o mercado apresenta oportunidades significativas como o baixo nível de educação financeira no país (BRASIL, 2024), o uso da gamificação e as iniciativas ESG. Por outro lado, ameaças incluem a ascensão das fintechs educacionais (BRASIL, 2024) a regulamentação e a popularização do PIX, que pode reduzir o uso de cartões (REUTERS, 2024).
-SWOTTEMPLATE. Mastercard competitors. Disponível em: https://swottemplate.com/blogs/competitors/mastercard-competitors. Acesso em: 23 fev. 2026.
-ADOBE. What is B2B2C ecommerce? Disponível em: https://business.adobe.com/blog/basics/what-is-b2b2c-ecommerce. Acesso em: 23 fev. 2026.
-NUBANK. Nubank and Mastercard exclusive study reveals path to advancing beyond access toward financial health. Disponível em: https://international.nubank.com.br/company/nubank-and-mastercard-exclusive-study-reveals-path-to-advancing-beyond-access-toward-financial-health/. Acesso em: 23 fev. 2026.
-BRASIL. Tecnologia e finanças digitais: uma revolução em movimento. Disponível em: https://www.gov.br/investidor/pt-br/penso-logo-invisto/tecnologia-e-financas-digitais-uma-revolucao-em-movimento. Acesso em: 23 fev. 2026.
-REUTERS. Brazil’s Pix payments are killing cash. Are credit cards next? Disponível em: https://www.reuters.com/business/finance/brazils-pix-payments-are-killing-cash-are-credit-cards-next-2024-04-02/. Acesso em: 23 fev. 2026.
+A Mastercard possui diversas vantagens competitivas, como marca global consolidada, forte presença no Brasil e expertise tecnológica (NUBANK, 2024), relevantes para a análise e as escolhas do projeto Gaste Como Um Master (SWOOTEMPLATE, 2025). No ambiente interno, destaca-se como limitação a dependência de bancos parceiros e a ausência de um relacionamento direto com o consumidor final (ADOBE, 2025). No ambiente externo, por sua vez, o mercado apresenta oportunidades significativas como o baixo nível de educação financeira no país (BRASIL, 2024), o uso da gamificação e as iniciativas ESG. Por outro lado, ameaças incluem a crescente atuação de fintechs educacionais, mudanças regulatórias e a popularização do Pix, que pode reduzir o uso de cartões (REUTERS, 2024).
 
+SWOTTEMPLATE. Mastercard competitors. Disponível em: https://swottemplate.com/blogs/competitors/mastercard-competitors. Acesso em: 23 fev. 2026. ADOBE. What is B2B2C ecommerce? Disponível em: https://business.adobe.com/blog/basics/what-is-b2b2c-ecommerce. Acesso em: 23 fev. 2026. NUBANK. Nubank and Mastercard exclusive study reveals path to advancing beyond access toward financial health. Disponível em: https://international.nubank.com.br/company/nubank-and-mastercard-exclusive-study-reveals-path-to-advancing-beyond-access-toward-financial-health/. Acesso em: 23 fev. 2026. BRASIL. Tecnologia e finanças digitais: uma revolução em movimento. Disponível em: https://www.gov.br/investidor/pt-br/penso-logo-invisto/tecnologia-e-financas-digitais-uma-revolucao-em-movimento. Acesso em: 23 fev. 2026. REUTERS. Brazil’s Pix payments are killing cash. Are credit cards next? Disponível em: https://www.reuters.com/business/finance/brazils-pix-payments-are-killing-cash-are-credit-cards-next-2024-04-02/. Acesso em: 23 fev. 2026.
 
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2) 
 <!-- Seção 1.1.3 artefato 4 revisado por Dominique -->
+<!-- revisão sprint 5 por Dominique-->
 
-Missão:
+**Missão:**
 
 Promover educação financeira de forma prática e acessível por meio de uma experiência digital gamificada, incentivando os jogadores a aprender a organizar seus gastos, tomar decisões conscientes e melhorar sua saúde financeira enquanto se divertem.
 
-Visão:
+**Visão:**
 
 Tornar-se uma ferramenta digital de referência no ensino de educação financeira para jovens e iniciantes, utilizando a gamificação como meio de promover aprendizado significativo e mudança de comportamento financeiro.
 
-Valores:
+**Valores:**
 
-- Inclusão e acessibilidade
-O jogo é desenvolvido para ser acessível a diferentes públicos, garantindo que qualquer pessoa possa aprender e participar da experiência.
+-Inclusão e acessibilidade
 
-- Educação financeira prática
-O aprendizado acontece por meio da prática, incentivando o jogador a tomar decisões financeiras e entender suas consequências.
+-Educação financeira prática
 
-- Consciência e responsabilidade financeira
-O jogo estimula escolhas conscientes sobre gastos, planejamento e priorização de recursos.
+-Consciência financeira
 
-- Pensamento estratégico
-Os jogadores são incentivados a analisar situações, planejar ações e tomar decisões financeiras de forma estratégica.
+-Pensamento estratégico
 
-- Melhoria contínua da experiência
-O projeto busca evoluir constantemente, aprimorando a jogabilidade e a experiência do usuário com base em testes e feedback.
+-Melhoria contínua
 
 NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 23 fev. 2026.
 
@@ -495,7 +470,8 @@ TOTVS. O que é KPI: entenda o conceito e como aplicar. Disponível em: https://
 O público-alvo de Gaste Como Um Master é formado principalmente por jovens entre 18 e 25 anos e microempreendedores que estão dando os primeiros passos na organização da própria vida financeira. São pessoas que começaram a receber sua própria renda, usar cartão de crédito, parcelar compras e tomar decisões financeiras por conta própria, muitas vezes aprendendo na prática, e errando no processo. Esse público já vive conectado, está acostumado com jogos mobile e prefere experiências dinâmicas, interativas e com retorno imediato sobre suas escolhas. Ao mesmo tempo, enfrenta desafios reais, como impulsividade no consumo, dificuldade em planejar gastos e pouco entendimento sobre como os juros realmente funcionam.
 Para tornar a experiência mais próxima da realidade, o jogo apresenta diferentes tipos de personagens, cada um com sua própria bagagem financeira, perfil de consumo e contexto de vida, como o jovem endividado, o consumidor impulsivo, o empreendedor iniciante ou o cliente mais conservador. Essa diversidade permite que os usuários se identifiquem com as situações apresentadas, observem como cada personagem age diante de desafios financeiros e reflitam sobre as consequências dessas escolhas. Dessa forma, o jogo se torna não apenas uma simulação, mas um espaço seguro de aprendizado, incentivando decisões mais conscientes e responsáveis no uso do crédito e na gestão do dinheiro.
 
-# <a name="c2"></a>2. Visão Geral do Jogo (sprint 2) <!-- Seção 2 revisada por Luca após feedback da sprint 2 -->    
+<a id="c2"></a>
+# 2. Visão Geral do Jogo (sprint 2) <!-- Seção 2 revisada por Luca após feedback da sprint 2 -->    
 <!-- Seção 2 artefato 3 revisado por Dominique -->
 
 <!-- Revisão artefato 3 -Arthur -->
@@ -519,8 +495,9 @@ O jogo foi projetado para um único jogador, que assume o papel de um consultor 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 Unimos elementos de diferentes jogos como inspiração para o desenvolvimento de Gaste como um Master. A principal referência foi Papers, Please, especialmente pelo estilo de análise e tomada de decisão. Também nos inspiramos em Quarantine Zone pela dinâmica de atendimento em fila e avaliação de personagens. Além disso, a série Papa's Freezeria serviu como referência para a interação com pedidos de clientes em um ambiente de trabalho. Essas inspirações ajudaram a definir o estilo e a proposta geral do jogo.
 
-# <a name="c3"></a>3. Game Design (sprints 2 e 3)
-
+<a id="c3"></a>
+# 3. Game Design (sprints 2 e 3)
+<!-- Revisão do artefato 3 e atualização da seção, Arthur -->
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
 O enredo do jogo é centrado na trajetória de um consultor, um jovem que representa o jogador que trabalha em um banco como especialista em tomada de decisões. Embora ainda esteja no início de sua carreira e não seja o profissional mais experiente da equipe, ele demonstra grande dedicação em ajudar seus clientes a resolverem seus problemas financeiros. Sua rotina é marcada por atendimentos constantes, nos quais diferentes pessoas procuram orientação para lidar com desafios como dívidas, investimentos, financiamentos, planejamento de aposentadoria e riscos relacionados ao mercado financeiro.
@@ -578,7 +555,7 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Decisão correta:** NÃO parcelar — tinha saldo suficiente para pagar à vista
 
 <p align="center">
-<img src="./assets/imagenssecao3/personagemCego.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroMarcos.png" width="40%">
+<img src="./assets\npcs\marcosNpc.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroMarcos.png" width="40%">
 </p>
 
 
@@ -610,7 +587,7 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Decisão correta:** SIM — usar o cartão pré-pago para não perder o controle do orçamento
 
 <p align="center">
-<img src="./assets/imagenssecao3/personagemJessica.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJessica.png" width="40%">
+<img src="./assets\npcs\jessicaNpc.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroJessica.png" width="40%">
 </p>
 
 **Diálogo de entrada:**
@@ -643,7 +620,7 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Decisão correta:** NÃO comprar — o valor do tênis ultrapassa o saldo disponível e não é uma necessidade
 
 <p align="center">
-<img src="./assets/imagenssecao3/personagemMexicano.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroRoberto.png" width="40%">
+<img src="./assets\npcs/robertoNpc.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroRoberto.png" width="40%">
 </p>
 
 **Diálogo de entrada:**
@@ -674,7 +651,7 @@ Prompt: "Uma ilustração de pixel art de alta qualidade, no estilo 16-bit (como
 **Decisão correta:** SIM adiar — parcelar comprometeria o orçamento por vários meses sem necessidade imediata
 
 <p align="center">
-<img src="./assets/imagenssecao3/personagemDeficiente.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroCarlos.png" width="40%">
+<img src="./assets\npcs/carlosNpc.png" width="25%"> <img src="./assets/imagenssecao3/fichas/quadroCarlos.png" width="40%">
 </p>
 
 **Diálogo de entrada:**
@@ -824,7 +801,9 @@ A segunda locação é a tela de Fim do Dia, que representa a casa do personagem
 Durante o expediente, o jogo apresenta uma Tela de Feedback responsável por informar ao jogador os erros e acertos do dia, reforçando o aprendizado a partir das decisões tomadas.
 
 <!-- 🖼️ INSERIR IMAGEM: tela-feedback.png — tela mostrando feedback de erros e acertos -->
-<img src="./assets/imagenssecao3/3.3.1/telaFeedback.png" width="80%">
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.1/telaFeedback.png" width="80%">
+</p>
 
 Referências: Tela criada com ChatGpt (modelo DALL-E da OpenAI) a partir de prompt para geração de personagem em pixel art estilo retrô 16-bits.
 Prompt dado ao chatGpt: Tela de resumo do dia em pixel art, interface de jogo 2D em um escritório. Fundo com mesa, computador, estante, relógio e plantas. À esquerda, o personagem principal do nosso jogo. No centro, dois painéis: um caderno verde com 'Resultado do Caso' mostrando acerto e escolha correta, e uma prancheta vermelha com 'Resumo Geral' exibindo valores financeiros. No topo, título 'Resumo do Tutorial'. Na parte inferior, o botão vermelho escrito 'CONTINUAR'. Estilo pixel art detalhado, cores vibrantes, proporção 16:9.
@@ -833,7 +812,9 @@ Prompt dado ao chatGpt: Tela de resumo do dia em pixel art, interface de jogo 2D
 
 O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do personagem, com uma atmosfera mais tranquila e intimista em comparação ao escritório. Esse espaço reforça a transição entre o ritmo de trabalho e o momento de reflexão, oferecendo um local onde o jogador pode revisar resultados e se preparar para a próxima fase.
 
-<img src="./assets/imagenssecao3/3.3.1/telaFimDoDia.png" width="80%">
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.1/telaFimDoDia.png" width="80%">
+</p>
 
 **Objetos interativos e função de cada um:**
 - **Monitor** → abre o planejamento financeiro com os gastos do dia.
@@ -842,18 +823,33 @@ O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do pe
 - **Guarda-roupa** → acessa minigames (no momento, o minigame de carrinhos).
 
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-calendario.png — zoom do calendário com marcador de dia -->
-<img src="./assets/imagenssecao3/3.3.1/cliqueCalendario.png" width="80%">
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.1/cliqueCalendario.png" width="80%">
+</p>
 
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-monitor.png — painel de planejamento financeiro aberto -->
-<img src="./assets/imagenssecao3/3.3.1/cliqueMonitor.png" width="80%">
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.1/cliqueMonitor.png" width="80%">
+</p>
 
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-livro.png — tela ao clicar no livro -->
-<img src="./assets/imagenssecao3/3.3.1/cliqueLivro.png" width="80%">
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.1/cliqueLivro.png" width="80%">
+</p>
 
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-guarda-roupa.png — tela ao clicar no guarda-roupa (minigame de carrinhos) -->
 
 **Função narrativa da tela:**
 Esta tela atua como transição entre dias, permitindo reflexão sobre desempenho e consequências das escolhas antes de iniciar o próximo atendimento.
+
+**Referências e processo de criação (fundo da Tela de Fim do Dia):**
+
+Referências: arte da série de games *Papa's Freezeria* e jogos de 7 erros.
+
+Criado por: Gemini (Nano Banana).
+
+Prompt utilizado:
+“fundo de quarto aconchegante em pixel art, estilo jogo indie retrô, parede azul com textura suave, prateleiras de madeira na parede, lâmpada pendente emitindo luz quente, janela redonda mostrando céu noturno com lua crescente e estrelas, pequeno calendário na parede marcando 10 de março, iluminação suave e acolhedora, atmosfera tranquila noturna, cenário vazio sem móveis principais, pixel art detalhado estilo 16-bit, cenário de jogo 2D visto de frente, estética de videogame retrô, background para jogo”.
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 <!--Revisado por Bento-->
@@ -884,7 +880,37 @@ O tempo do jogo é relativo a cada pessoa. Assim que o jogador finalizar todos o
 
 ### 3.3.4. Concept Art (sprint 2)  <!-- Revisado por Luiz Gustavo-->
 
+
 [Link de acesso para Concept Art](https://drive.google.com/file/d/1xXAa-S_cixaoNk7KpCmvlZYygJ52QH2y/view?usp=sharing)
+
+**Páginas da Concept Art (PG1–PG5):**
+
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.4/pg1.png" width="50%">
+  <br><sub>Página 1</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.4/pg2.png" width="50%">
+  <br><sub>Página 2</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.4/pg3.png" width="50%">
+  <br><sub>Página 3</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.4/pg4.png" width="50%">
+  <br><sub>Página 4</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.4/pg5.png" width="50%">
+  <br><sub>Página 5</sub>
+</p>
+
+
 <!--<img src="./assets/imagenssecao3/tela-dados-exemplo.png">
 
 Concept da tela de dados bancários do cliente e sua proposta de compra.
@@ -898,21 +924,15 @@ Concept da tela principal de jogo, em que o jogador se localiza atrás de sua me
 Concept da tela de dados tanto do cliente quanto da proposta debatida.
 ### 3.3.5. Trilha sonora (sprint 4)
 
-*Descreva a trilha sonora do jogo, indicando quais músicas serão utilizadas no mundo e nas fases. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
-
-*Exemplo de tabela*
-\# | titulo | ocorrência | autoria
---- | --- | --- | ---
-1 | tema de abertura | tela de início | própria
-2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
-3 | ... 
+A trilha sonora e os efeitos sonoros do jogo foram escolhidos para reforçar a ambientação retrô e fornecer feedbacks claros ao jogador (cliques de UI, ações do cartão/maquininha, diálogos e transições de cena). As referências e fontes dos áudios coletados estão listadas na seção 3.3.6.
 
 ### 3.3.6. Coleta de arquivos sonoros para o jogo (sprint 4)
-*Em um jogo, os sons tem um papel enorme em prender o jogador, dar contexto e aumetar sua imersão no game. Sabendo disso, houve uma coleta de sons variados para serem inseridos no jogo.
-## 🎧 Sistema de Áudio
+Em um jogo, os sons têm um papel enorme em prender o jogador, dar contexto e aumentar sua imersão no game. Sabendo disso, houve uma coleta de sons variados para serem inseridos no jogo.
 
-| Tipo de Som       | Descrição                                      | Função no Jogo                         | Referência
-|------------------|-----------------------------------------------|---------------------------------------| -----------------------------------------------|
+#### 🎧 Sistema de Áudio
+
+| Tipo de Som | Descrição | Função no Jogo | Referência |
+|---|---|---|---|
 | Trilha sonora     | Música ambiente de elevador                  | Criar imersão e ambientação           | Thepostfk. Refreshing Elevator music. Disponível em: https://www.youtube.com/watch?v=9v9-Nw4nAZg. Acesso em 27 mar. 2026.
 | Clique de botão   | Som curto estilo teclado                     | Feedback ao interagir com menus       | Creatorassets. Click sound effect. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em 25 mar. 2026
 | Bip maquininha    | Som de bip                                   | Dar feedback ao aproximar o cartão da máquina | Soundbag619. Shop scanner beep sound effect. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em 27 mar. 2026
@@ -1208,13 +1228,10 @@ As mecânicas foram projetadas para:
 
 
 
-## 3.8. Implementação Matemática de Animação/Movimento (sprint 4) <!-- Reito por Arthur, Revisado por Luiz->
-
-<!--*Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.* -->
+## 3.8. Implementação Matemática de Animação/Movimento (sprint 4) <!-- Feito por Arthur, revisado por Luiz -->
 
 No minigame **Gaste Como Um Master**, o jogador utiliza um estilingue para lançar produtos em direção a um carrinho de compras. A animação desse lançamento é calculada inteiramente por cinemática bidimensional, sem o uso de motores de física da biblioteca Phaser. A função responsável por essa animação é a `iniciarAnimacaoCinematica`, implementada no arquivo `MinigameCarrinho.js`.
 
-<!-- 🖼️ IMAGEM SUGERIDA: print da tela do minigame mostrando o estilingue e o carrinho -->
 ![Tela do Minigame-Carrinho](./assets/imagenssecao3/imagensseção3.8/minigameInterface.png)
 *Figura 1 — Tela do minigame: estilingue à esquerda e carrinho à direita.*
 
@@ -1250,8 +1267,7 @@ A posição em função do tempo é dada por:
 
 $$X(t) = x_i + v_x \cdot t$$
 
-<!-- 🖼️ IMAGEM SUGERIDA: diagrama ou print mostrando a trajetória horizontal do produto -->
-![Trajetória horizontal do produto]  (documents/assets/imagenssecao3/imagensseção3.8/minigameInterface.png)
+![Trajetória horizontal do produto](./assets/imagenssecao3/imagensseção3.8/minigameInterface.png)
 *Figura 2 — Deslocamento horizontal uniforme do produto durante o lançamento.*
 
 #### Eixo Y — Movimento Uniformemente Variado (MUV)
@@ -1308,7 +1324,6 @@ console.log(`[MUV Y] t=${t.toFixed(3)}s | ay=${ay.toFixed(2)} px/s² | vy=${vy.t
 
 No eixo X (MU), o valor de `vx` permanece constante em todos os frames, enquanto `x` cresce linearmente. No eixo Y (MUV), `vy` começa em 0 e cresce proporcionalmente a `t`, e `y` segue uma curva quadrática — confirmando o comportamento esperado do MUV com velocidade inicial nula.
 
-<!-- 🖼️ IMAGEM SUGERIDA: print do console do navegador mostrando os logs [MU X] e [MUV Y] -->
 ![Logs do console durante o lançamento](./assets/imagenssecao3/imagensseção3.8/console.log.png)
 
 *Figura 3 — Saída do console durante um lançamento, exibindo os valores de posição e velocidade a cada frame.*
@@ -1321,37 +1336,7 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 ### 3.9. Referências e Processo de Criação dos Elementos Visuais (adicionado na sprint 3)
 
-1. Tela de Fim de Dia
-
-- Referências:
-    - Arte da série de games: Papa's Freezeria
-    - Jogos de 7 erros
-
-- Ferramentas utilizadas:
-    - Geração de imagem generativa — ChatGPT
-    - Edição gráfica — Photoshop (efeito de hover)
-
-- Processo de criação do cenário (prompt):
-
-    - “fundo de quarto aconchegante em pixel art, estilo jogo indie retrô, parede azul com textura suave, prateleiras de madeira na parede, lâmpada pendente emitindo luz quente, janela redonda mostrando céu noturno com lua crescente e estrelas, pequeno calendário na parede marcando 10 de março, iluminação suave e acolhedora, atmosfera tranquila noturna, cenário vazio sem móveis principais, pixel art detalhado estilo 16-bit, cenário de jogo 2D visto de frente, estética de videogame retrô, background para jogo”
-
-- Elementos criados com IA generativa:
-    - Tela de fundo
-    - Armário aberto e fechado
-    - Livro aberto e fechado
-    - Monitor desligado e ligado
-    - Calendário
-
-- Processo de criação de elementos separados (assets):
-
-    - “objetos de quarto em pixel art estilo jogo indie, assets de jogo em pixel art, mesa de madeira, monitor de computador, livro fechado, gaveteiro, armário de madeira, prateleiras de madeira, lâmpada pendente, janela com lua e estrelas, calendário de parede, cada objeto isolado, fundo transparente ou fundo simples, estilo pixel art 16-bit, arte limpa para assets de jogo, vista frontal, estilo retrô de videogame”
-
-- Edição adicional:
-    - Para o efeito de hover, foi utilizado Photoshop para adicionar uma outline amarela.
-
----
-
-2. Cutscene
+1. Cutscene
 
 - Ferramentas utilizadas:
     - Geração de imagem generativa — ChatGPT
@@ -1362,25 +1347,24 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 ---
 
-3. Personagens
+2. Personagens
 
 - Referências:
     - Artes produzidas por ChatGPT e Gemini (temporárias, serão substituídas na próxima sprint).
 
 ---
 
-4. Celular (Interface In-game)
+3. Celular (Interface In-game)
 
-- Ferramentas utilizadas:
-    - Geração de imagem generativa — ChatGPT
+Criado por: Gemini (Nano Banana)
 
-- Prompt utilizado:
+Prompt utilizado:
 
-    - “Chat, eu quero que você crie a imagem de um celular para o meu jogo Gaste como um Master, mostrando a tela como se fosse um guia financeiro interno do jogo. O design deve parecer parte da interface do game, fundo escuro e botões bem destacados com os títulos ‘Crédito’, ‘Débito’, ‘Pré-pago’ e ‘Juros’. Quero que o celular seja centralizado, com estilo 2D.”
+“Uma imagem de pixel art no estilo retro de 8 bits ou 16 bits de um smartphone, parecida com image_0.png, com o visor exibindo um "Menu de Conta de Cartão de Crédito". O topo da tela mostra o horário "12:30", a barra de sinal e um logotipo de bandeira de cartão (laranja/amarelo) no canto superior direito, tudo em pixel art. Abaixo, há quatro botões de opção, cada um com um ícone e texto correspondente: O primeiro botão é verde e tem um ícone de um cartão de crédito amarelo e o texto "Crédito". O segundo botão é azul claro e tem um ícone de um cartão de crédito amarelo com uma marca de seleção verde e o texto "Débito". O terceiro botão é laranja e tem um ícone de um cartão de crédito verde com um símbolo de Wi-Fi e o texto "Pré-pago". O quarto botão é vermelho e tem um ícone de um monte de moedas de ouro com uma seta vermelha apontando para cima e o texto "Juros". O fundo do visor é um degradê de azul pixelado. O smartphone em si tem um corpo preto pixelado com um botão central na parte inferior. A estética geral é limpa, colorida e evocativa de jogos de console clássicos.”
 
 ---
 
-5. Barra de Progressão
+4. Barra de Progressão
 
 - Ferramentas utilizadas:
     - Geração de imagem generativa — ChatGPT
@@ -1405,7 +1389,7 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 ---
 
-6. Elementos de HUD
+5. Elementos de HUD
 
 - Ferramentas utilizadas:
     - Geração de imagem generativa — ChatGPT
@@ -1422,7 +1406,7 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 ---
 
-7. Tela de Feedback
+6. Tela de Feedback
 
 - Ferramentas utilizadas:
     - Geração de imagem generativa — ChatGPT
@@ -1445,7 +1429,8 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 5. Ampliação das imagens da cutscene no Photoshop.
 
 
-# <a name="c4"></a>4. Desenvolvimento do Jogo
+<a id="c4"></a>
+# 4. Desenvolvimento do Jogo
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
 
@@ -1463,7 +1448,7 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 <img src="./assets/imagenssecao4/tela-inicial.png">
 *Imagem da tela inicial do jogo, com botões interativos em que o botão "jogar" leva para a seguinte tela:*
-<img src="assets/tela-desenvolvimento.png">
+<img src="./assets/organizar/tela-desenvolvimento.png">
 *Tela de desenvolvimento com botão "voltar ao menu" interativo que volta para a tela da imagem anterior*
 
 Desenvolvimento da Primeira Versão do Jogo
@@ -1806,7 +1791,7 @@ As fases deste dia focam nas mecânicas básicas de educação financeira:
 
 ### Fase 1 – Marcos
 
-<img src="./assets/imagenssecao3/personagemCego.png" width="25%">
+<img src="./assets\npcs\marcosNpc.png" width="25%">
 
 - **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
 - **Conceito financeiro (no sistema):** parcelamento vs. pagamento à vista e custo de juros (`NpcData.js` → `configDecisao.id: caso-marcos`)
@@ -1815,7 +1800,7 @@ As fases deste dia focam nas mecânicas básicas de educação financeira:
 
 ### Fase 2 – Jéssica
 
-<img src="./assets/imagenssecao3/personagemJessica.png" width="25%">
+<img src="./assets\npcs\jessicaNpc.png" width="25%">
 
 - **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
 - **Conceito financeiro (no sistema):** cartão pré-pago como ferramenta de controle de orçamento/limite (`NpcData.js` → `configDecisao.id: caso-jessica`)
@@ -1824,7 +1809,7 @@ As fases deste dia focam nas mecânicas básicas de educação financeira:
 
 ### Fase 3 – Roberto
 
-<img src="./assets/imagenssecao3/personagemMexicano.png" width="25%">
+<img src="./assets\npcs/robertoNpc.png" width="25%">
 
 - **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
 - **Conceito financeiro (no sistema):** priorização de gastos/consumo consciente (necessidade vs. desejo) (`NpcData.js` → `configDecisao.id: caso-roberto`)
@@ -1841,7 +1826,7 @@ As fases introduzem conceitos mais avançados:
 
 ### Fase 1 – Carlos
 
-<img src="./assets/imagenssecao3/personagemDeficiente.png" width="25%">
+<img src="./assets\npcs/carlosNpc.png" width="25%">
 
 - **Cena:** `MecPrinc.js` (carregada via `NpcData.js`)
 - **Conceito financeiro (no sistema):** planejamento financeiro e adiamento de consumo/evitar comprometimento do orçamento (`NpcData.js` → `configDecisao.id: caso-carlos`)
@@ -1935,8 +1920,8 @@ Tela de dicas
 <!--- revisado por bento -->
 O arquivo FimDoDia.js representa a cena de encerramento de um dia no jogo. Ele funciona como uma tela interativa em que o jogador sai do fluxo principal de atendimento e entra em um ambiente de “quarto” ou “casa”, onde pode clicar em objetos diferentes para executar ações antes de avançar para o próximo dia. Em vez de ser só uma tela estática, essa cena serve como um pequeno hub de transição entre dias, porque reúne atividades extras, consulta de informações e o avanço do calendário.
 
-<img src="./assets/imagenssecao4/codigo-livro.png"> <br>
-Conecta a tela de fim do dia com a tela de dicas, permitindo que o objeto livro acesse a cena de dicas
+ <img src="./assets/imagenssecao4/codigo-livro.png"> <br>
+ Conecta a tela de fim do dia com a tela de dicas, permitindo que o objeto livro acesse a cena de dicas
 
 <img src="./assets/imagenssecao4/codigo-voltar.png"> <br>
 Faz com que, ao acessar a tela de dicas a partir do livro, o botão de voltar faça o jogador retornar para a tela de fim do dia. Caso a tela seja acessada pelo botão "dicas" na tela inicial, o botão "voltar" retorna para a tela inicial.
@@ -1992,11 +1977,14 @@ Os utilitários em `utils/` garantem a integridade lógica do sistema:
 
 ## 4.5. Revisão do MVP (sprint 5)
 
+Esta seção consolida a revisão do MVP realizada na sprint 5. No momento, o conteúdo detalhado da revisão (itens revisados, ajustes aplicados e pendências) ainda está em consolidação e será atualizado após a validação final do grupo.
 
 
-# <a name="c5"></a>5. Testes
 
-# 5.1 Casos de Teste (Sprints 2 a 4)
+<a id="c5"></a>
+# 5. Testes
+
+## 5.1. Casos de Teste (Sprints 2 a 4)
 
 Casos de teste são descrições organizadas de situações usadas para verificar se um sistema está funcionando corretamente. Eles definem uma condição inicial, uma ação a ser realizada e o resultado esperado, garantindo que cada funcionalidade cumpra o planejado e ajudando a identificar possíveis erros antes da versão final do jogo.
 
@@ -2015,9 +2003,9 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 
 ### 5.2.1 Registros de testes
 
-*Descreva nesta seção as sessões de teste/entrevista com diferentes jogadores. Registre cada teste conforme o template a seguir.*
+Os registros abaixo consolidam os principais resultados obtidos em testes de jogabilidade.
 
-Nome | João Jonas (use nomes fictícios)
+Nome | João Jonas (nome fictício)
 --- | ---
 Já possuía experiência prévia com games? | sim, é um jogador casual
 Conseguiu iniciar o jogo? | sim
@@ -2030,26 +2018,50 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 ### 5.2.2 Melhorias
 
-*Descreva nesta seção um plano de melhorias sobre o jogo, com base nos resultados dos testes de jogabilidade*
+Com base nos testes realizados, as melhorias priorizadas são:
 
-# <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
+- Ajustar a responsividade dos controles do personagem (reduzir sensação de atraso entre input e resposta).
+- Revisar configurações de input (teclas/controles) e timing de animações para melhorar a sensação de controle.
+- Continuar o refinamento de UX/UI (clareza de botões, feedbacks e legibilidade) a partir de novos playtests.
 
-*Escreva de que formas a solução do jogo atingiu os objetivos descritos na seção 1 deste documento. Indique pontos fortes e pontos a melhorar de maneira geral.*
+<a id="c6"></a>
+# 6. Conclusões e trabalhos futuros (sprint 5)
 
-*Relacione os pontos de melhorias evidenciados nos testes com plano de ações para serem implementadas no jogo. O grupo não precisa implementá-las, pode deixar registrado aqui o plano para futuros desenvolvimentos.*
+O jogo **Gaste como um Master** atende aos objetivos do projeto ao transformar conceitos de educação financeira em decisões práticas dentro de uma simulação gamificada, permitindo que o jogador observe consequências de escolhas (aprovar/recusar crédito) e receba feedback educativo ao longo da progressão.
 
-*Relacione também quaisquer ideias que o grupo tenha para melhorias futuras*
+Pontos fortes observados:
 
-# <a name="c7"></a>7. Referências (sprint 5)
+- Experiência acessível e com curva de dificuldade progressiva.
+- Feedbacks que ajudam o jogador a entender o porquê das decisões.
+- Estética e ambientação coesas com a proposta de simulação.
 
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
+Pontos a melhorar e próximos passos:
 
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
+- Melhorar a responsividade dos controles (principal ponto levantado em playtests).
+- Realizar novos playtests com perfis variados e consolidar um backlog de melhorias priorizado.
+- Refinar balanceamento, polimento de UI e performance, conforme os resultados de testes.
 
-INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-SOBRENOME, Nome. Título do site. Disponível em: link do site. Acesso em: Dia Mês Ano
+<a id="c7"></a>
+# 7. Referências (sprint 5)
 
-# <a name="c8"></a>Anexos
+As referências a seguir estão em formato ABNT (com “Disponível em” e “Acesso em”). Outras fontes também podem estar citadas ao longo das seções, junto aos respectivos artefatos.
 
-*Inclua aqui quaisquer complementos para seu projeto, como diagramas, imagens, tabelas etc. Organize em sub-tópicos utilizando headings menores (use ## ou ### para isso)*
+DISTRITO. Maiores fintechs do mercado brasileiro. Disponível em: https://www.distrito.me/blog/maiores-fintechs-do-mercado-brasileiro. Acesso em: 23 fev. 2026. <br>
+IE UNIVERSITY. Top fintech companies. Disponível em: https://www.ie.edu/uncover-ie/top-fintech-companies-master-in-financial-technology/. Acesso em: 23 fev. 2026. <br>
+ADOBE. What is B2B2C ecommerce? Disponível em: https://business.adobe.com/blog/basics/what-is-b2b2c-ecommerce. Acesso em: 23 fev. 2026. <br>
+DOCK. Tendências 2026 no setor financeiro. Disponível em: https://dock.tech/fluid/blog/financeiro/tendencias-2026/. Acesso em: 23 fev. 2026. <br>
+QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https://quartr.com/insights/edge/visa-and-mastercard-the-global-payment-duopoly. Acesso em: 27 mar. 2026. <br>
+BANCO CENTRAL DO BRASIL. Instituição de pagamento. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/instituicaopagamento. Acesso em: 24 fev. 2026. <br>
+BANCO CENTRAL DO BRASIL. Pix em números — estatísticas. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas. Acesso em: 24 fev. 2026. <br>
+REUTERS. Brazil’s Pix payments are killing cash. Are credit cards next? Disponível em: https://www.reuters.com/business/finance/brazils-pix-payments-are-killing-cash-are-credit-cards-next-2024-04-02/. Acesso em: 23 fev. 2026. <br>
+NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 23 fev. 2026. <br>
+CONFEDERAÇÃO NACIONAL DO COMÉRCIO (CNC). Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC). Disponível em: https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor. Acesso em: 27 mar. 2026. <br>
+SERASA. Indicadores de inadimplência no Brasil. Disponível em: https://www.serasa.com.br/imprensa/. Acesso em: 27 mar. 2026. <br>
+NIELSEN, Jakob. 10 usability heuristics for user interface design. Nielsen Norman Group, 1994 (atualizado). Disponível em: https://www.nngroup.com/articles/ten-usability-heuristics/. Acesso em: 25 mar. 2026. <br>
+W3C. Web Content Accessibility Guidelines (WCAG) 2.1. World Wide Web Consortium, 2018. Disponível em: https://www.w3.org/TR/WCAG21/. Acesso em: 25 mar. 2026. <br>
+INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023
+
+<a id="c8"></a>
+# Anexos
+
+Sem anexos adicionais no momento.
