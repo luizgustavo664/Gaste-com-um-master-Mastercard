@@ -3,39 +3,6 @@
 // Assim, cada novo cliente pode ser cadastrado aqui sem duplicar logica.
 const NpcData = {
     // NPC padrao do tutorial (usado no tutorial de botoes/zoom).
-    katia: {
-        // Chave da imagem usada para representar o cliente na cena.
-        spriteCliente: 'katianpc',
-
-        // Escalas especificas para a Katia (tutorial)
-        escalaNPC: 4.0,
-        escalaQuadro: 0.35,
-
-        // Chave da imagem exibida no quadro de dados do cliente.
-        imagemDados: 'KatiaDados',
-
-        // Mantem o mesmo formato dos demais NPCs para que a SimularCli
-        // consiga carregar este caso sem precisar de tratamentos especiais.
-        intro: [
-            'Pressione espaco para iniciar a conversa'
-        ],
-        falasNPC: [
-            'Ola! Vamos revisar um atendimento de exemplo.',
-            'Analise os dados do cliente e depois escolha aprovar (verde) ou rejeitar (vermelho).'
-        ],
-        configDecisao: {
-            id: 'tutorial-katia',
-            titulo: 'Caso Katia',
-            // No tutorial, qualquer opcao segue o fluxo; escolhemos uma por padrao.
-            opcaoCorreta: 'green',
-            feedbackAcerto: [
-                'Boa! No tutorial, o importante e entender o fluxo.'
-            ],
-            feedbackErro: [
-                'Tudo bem! No tutorial, o importante e entender o fluxo.'
-            ]
-        }
-    },
     dante: {
         // Chave da imagem usada para representar o cliente na cena.
         spriteCliente: 'katianpc',

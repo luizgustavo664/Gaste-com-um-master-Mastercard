@@ -68,7 +68,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             depth: 7
         });
 
-        this.celular = new Celular(this, width * 0.39, height - 250);
+        this.celular = new Celular(this, width * 0.39, height - 250).setAlpha(0);
     }
 
     iniciarDialogo() {
@@ -97,9 +97,17 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             'Compare as informacoes e veja se nao ha inconsistencias.',
             'Se estiver tudo certo, pressione o botao verde para aprovar.',
             'Se encontrar algum problema, pressione o botao vermelho para rejeitar.',
-            'Selecione qualquer um dos botoes para continuar, nao se preocupe, isso e so um tutorial!'
+            'Selecione qualquer um dos botoes para continuar, nao se preocupe, isso e so um tutorial!',
+            'Se tiver qualquer duvida, pode usar o celular para entender como funcionam os difentes tipos de cartões.'
         ], () => {
             this.showButtons();
+            this.tweens.add({
+                targets: this.celular,
+                alpha: 1,
+                scale: 1.1,
+                duration: 500,
+                ease: 'Back.Out',
+            });
         });
     }
 
