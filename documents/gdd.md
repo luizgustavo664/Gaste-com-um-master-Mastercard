@@ -3,9 +3,9 @@
 
 # GDD - Game Design Document - Módulo 1 - Inteli
 
-**_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
-
 ## Nome do Grupo
+
+G03 — Gaste como um Master
 
 #### Nomes dos integrantes do grupo
 
@@ -47,7 +47,8 @@ Rafael Morgado Ferreira
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprints 1 a 4) <!-- Seção 1 revisada por Luca após feedback da sprint 2 -->
+<a id="c1"></a>
+# 1. Introdução (sprints 1 a 4) <!-- Seção 1 revisada por Luca após feedback da sprint 2 -->
 
 ## 1.1. Plano Estratégico do Projeto
 
@@ -495,7 +496,8 @@ TOTVS. O que é KPI: entenda o conceito e como aplicar. Disponível em: https://
 O público-alvo de Gaste Como Um Master é formado principalmente por jovens entre 18 e 25 anos e microempreendedores que estão dando os primeiros passos na organização da própria vida financeira. São pessoas que começaram a receber sua própria renda, usar cartão de crédito, parcelar compras e tomar decisões financeiras por conta própria, muitas vezes aprendendo na prática, e errando no processo. Esse público já vive conectado, está acostumado com jogos mobile e prefere experiências dinâmicas, interativas e com retorno imediato sobre suas escolhas. Ao mesmo tempo, enfrenta desafios reais, como impulsividade no consumo, dificuldade em planejar gastos e pouco entendimento sobre como os juros realmente funcionam.
 Para tornar a experiência mais próxima da realidade, o jogo apresenta diferentes tipos de personagens, cada um com sua própria bagagem financeira, perfil de consumo e contexto de vida, como o jovem endividado, o consumidor impulsivo, o empreendedor iniciante ou o cliente mais conservador. Essa diversidade permite que os usuários se identifiquem com as situações apresentadas, observem como cada personagem age diante de desafios financeiros e reflitam sobre as consequências dessas escolhas. Dessa forma, o jogo se torna não apenas uma simulação, mas um espaço seguro de aprendizado, incentivando decisões mais conscientes e responsáveis no uso do crédito e na gestão do dinheiro.
 
-# <a name="c2"></a>2. Visão Geral do Jogo (sprint 2) <!-- Seção 2 revisada por Luca após feedback da sprint 2 -->    
+<a id="c2"></a>
+# 2. Visão Geral do Jogo (sprint 2) <!-- Seção 2 revisada por Luca após feedback da sprint 2 -->    
 <!-- Seção 2 artefato 3 revisado por Dominique -->
 
 <!-- Revisão artefato 3 -Arthur -->
@@ -519,7 +521,8 @@ O jogo foi projetado para um único jogador, que assume o papel de um consultor 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 Unimos elementos de diferentes jogos como inspiração para o desenvolvimento de Gaste como um Master. A principal referência foi Papers, Please, especialmente pelo estilo de análise e tomada de decisão. Também nos inspiramos em Quarantine Zone pela dinâmica de atendimento em fila e avaliação de personagens. Além disso, a série Papa's Freezeria serviu como referência para a interação com pedidos de clientes em um ambiente de trabalho. Essas inspirações ajudaram a definir o estilo e a proposta geral do jogo.
 
-# <a name="c3"></a>3. Game Design (sprints 2 e 3)
+<a id="c3"></a>
+# 3. Game Design (sprints 2 e 3)
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
@@ -895,21 +898,15 @@ Concept da tela principal de jogo, em que o jogador se localiza atrás de sua me
 Concept da tela de dados tanto do cliente quanto da proposta debatida.
 ### 3.3.5. Trilha sonora (sprint 4)
 
-*Descreva a trilha sonora do jogo, indicando quais músicas serão utilizadas no mundo e nas fases. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
-
-*Exemplo de tabela*
-\# | titulo | ocorrência | autoria
---- | --- | --- | ---
-1 | tema de abertura | tela de início | própria
-2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
-3 | ... 
+A trilha sonora e os efeitos sonoros do jogo foram escolhidos para reforçar a ambientação retrô e fornecer feedbacks claros ao jogador (cliques de UI, ações do cartão/maquininha, diálogos e transições de cena). As referências e fontes dos áudios coletados estão listadas na seção 3.3.6.
 
 ### 3.3.6. Coleta de arquivos sonoros para o jogo (sprint 4)
-*Em um jogo, os sons tem um papel enorme em prender o jogador, dar contexto e aumetar sua imersão no game. Sabendo disso, houve uma coleta de sons variados para serem inseridos no jogo.
-## 🎧 Sistema de Áudio
+Em um jogo, os sons têm um papel enorme em prender o jogador, dar contexto e aumentar sua imersão no game. Sabendo disso, houve uma coleta de sons variados para serem inseridos no jogo.
 
-| Tipo de Som       | Descrição                                      | Função no Jogo                         | Referência
-|------------------|-----------------------------------------------|---------------------------------------| -----------------------------------------------|
+#### 🎧 Sistema de Áudio
+
+| Tipo de Som | Descrição | Função no Jogo | Referência |
+|---|---|---|---|
 | Trilha sonora     | Música ambiente de elevador                  | Criar imersão e ambientação           | Thepostfk. Refreshing Elevator music. Disponível em: https://www.youtube.com/watch?v=9v9-Nw4nAZg. Acesso em 27 mar. 2026.
 | Clique de botão   | Som curto estilo teclado                     | Feedback ao interagir com menus       | Creatorassets. Click sound effect. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em 25 mar. 2026
 | Bip maquininha    | Som de bip                                   | Dar feedback ao aproximar o cartão da máquina | Soundbag619. Shop scanner beep sound effect. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em 27 mar. 2026
@@ -1205,13 +1202,10 @@ As mecânicas foram projetadas para:
 
 
 
-## 3.8. Implementação Matemática de Animação/Movimento (sprint 4) <!-- Reito por Arthur, Revisado por Luiz->
-
-<!--*Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.* -->
+## 3.8. Implementação Matemática de Animação/Movimento (sprint 4) <!-- Feito por Arthur, revisado por Luiz -->
 
 No minigame **Gaste Como Um Master**, o jogador utiliza um estilingue para lançar produtos em direção a um carrinho de compras. A animação desse lançamento é calculada inteiramente por cinemática bidimensional, sem o uso de motores de física da biblioteca Phaser. A função responsável por essa animação é a `iniciarAnimacaoCinematica`, implementada no arquivo `MinigameCarrinho.js`.
 
-<!-- 🖼️ IMAGEM SUGERIDA: print da tela do minigame mostrando o estilingue e o carrinho -->
 ![Tela do Minigame-Carrinho](./assets/imagenssecao3/imagensseção3.8/minigameInterface.png)
 *Figura 1 — Tela do minigame: estilingue à esquerda e carrinho à direita.*
 
@@ -1247,8 +1241,7 @@ A posição em função do tempo é dada por:
 
 $$X(t) = x_i + v_x \cdot t$$
 
-<!-- 🖼️ IMAGEM SUGERIDA: diagrama ou print mostrando a trajetória horizontal do produto -->
-![Trajetória horizontal do produto]  (documents/assets/imagenssecao3/imagensseção3.8/minigameInterface.png)
+![Trajetória horizontal do produto](./assets/imagenssecao3/imagensseção3.8/minigameInterface.png)
 *Figura 2 — Deslocamento horizontal uniforme do produto durante o lançamento.*
 
 #### Eixo Y — Movimento Uniformemente Variado (MUV)
@@ -1305,7 +1298,6 @@ console.log(`[MUV Y] t=${t.toFixed(3)}s | ay=${ay.toFixed(2)} px/s² | vy=${vy.t
 
 No eixo X (MU), o valor de `vx` permanece constante em todos os frames, enquanto `x` cresce linearmente. No eixo Y (MUV), `vy` começa em 0 e cresce proporcionalmente a `t`, e `y` segue uma curva quadrática — confirmando o comportamento esperado do MUV com velocidade inicial nula.
 
-<!-- 🖼️ IMAGEM SUGERIDA: print do console do navegador mostrando os logs [MU X] e [MUV Y] -->
 ![Logs do console durante o lançamento](./assets/imagenssecao3/imagensseção3.8/console.log.png)
 
 *Figura 3 — Saída do console durante um lançamento, exibindo os valores de posição e velocidade a cada frame.*
@@ -1442,7 +1434,8 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 5. Ampliação das imagens da cutscene no Photoshop.
 
 
-# <a name="c4"></a>4. Desenvolvimento do Jogo
+<a id="c4"></a>
+# 4. Desenvolvimento do Jogo
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
 
@@ -1460,7 +1453,7 @@ HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecân
 
 <img src="./assets/imagenssecao4/tela-inicial.png">
 *Imagem da tela inicial do jogo, com botões interativos em que o botão "jogar" leva para a seguinte tela:*
-<img src="assets/tela-desenvolvimento.png">
+<img src="./assets/organizar/tela-desenvolvimento.png">
 *Tela de desenvolvimento com botão "voltar ao menu" interativo que volta para a tela da imagem anterior*
 
 Desenvolvimento da Primeira Versão do Jogo
@@ -1989,11 +1982,14 @@ Os utilitários em `utils/` garantem a integridade lógica do sistema:
 
 ## 4.5. Revisão do MVP (sprint 5)
 
+Esta seção consolida a revisão do MVP realizada na sprint 5. No momento, o conteúdo detalhado da revisão (itens revisados, ajustes aplicados e pendências) ainda está em consolidação e será atualizado após a validação final do grupo.
 
 
-# <a name="c5"></a>5. Testes
 
-# 5.1 Casos de Teste (Sprints 2 a 4)
+<a id="c5"></a>
+# 5. Testes
+
+## 5.1. Casos de Teste (Sprints 2 a 4)
 
 Casos de teste são descrições organizadas de situações usadas para verificar se um sistema está funcionando corretamente. Eles definem uma condição inicial, uma ação a ser realizada e o resultado esperado, garantindo que cada funcionalidade cumpra o planejado e ajudando a identificar possíveis erros antes da versão final do jogo.
 
@@ -2012,9 +2008,9 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 
 ### 5.2.1 Registros de testes
 
-*Descreva nesta seção as sessões de teste/entrevista com diferentes jogadores. Registre cada teste conforme o template a seguir.*
+Os registros abaixo consolidam os principais resultados obtidos em testes de jogabilidade.
 
-Nome | João Jonas (use nomes fictícios)
+Nome | João Jonas (nome fictício)
 --- | ---
 Já possuía experiência prévia com games? | sim, é um jogador casual
 Conseguiu iniciar o jogo? | sim
@@ -2027,26 +2023,50 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 ### 5.2.2 Melhorias
 
-*Descreva nesta seção um plano de melhorias sobre o jogo, com base nos resultados dos testes de jogabilidade*
+Com base nos testes realizados, as melhorias priorizadas são:
 
-# <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
+- Ajustar a responsividade dos controles do personagem (reduzir sensação de atraso entre input e resposta).
+- Revisar configurações de input (teclas/controles) e timing de animações para melhorar a sensação de controle.
+- Continuar o refinamento de UX/UI (clareza de botões, feedbacks e legibilidade) a partir de novos playtests.
 
-*Escreva de que formas a solução do jogo atingiu os objetivos descritos na seção 1 deste documento. Indique pontos fortes e pontos a melhorar de maneira geral.*
+<a id="c6"></a>
+# 6. Conclusões e trabalhos futuros (sprint 5)
 
-*Relacione os pontos de melhorias evidenciados nos testes com plano de ações para serem implementadas no jogo. O grupo não precisa implementá-las, pode deixar registrado aqui o plano para futuros desenvolvimentos.*
+O jogo **Gaste como um Master** atende aos objetivos do projeto ao transformar conceitos de educação financeira em decisões práticas dentro de uma simulação gamificada, permitindo que o jogador observe consequências de escolhas (aprovar/recusar crédito) e receba feedback educativo ao longo da progressão.
 
-*Relacione também quaisquer ideias que o grupo tenha para melhorias futuras*
+Pontos fortes observados:
 
-# <a name="c7"></a>7. Referências (sprint 5)
+- Experiência acessível e com curva de dificuldade progressiva.
+- Feedbacks que ajudam o jogador a entender o porquê das decisões.
+- Estética e ambientação coesas com a proposta de simulação.
 
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
+Pontos a melhorar e próximos passos:
 
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
+- Melhorar a responsividade dos controles (principal ponto levantado em playtests).
+- Realizar novos playtests com perfis variados e consolidar um backlog de melhorias priorizado.
+- Refinar balanceamento, polimento de UI e performance, conforme os resultados de testes.
 
-INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-SOBRENOME, Nome. Título do site. Disponível em: link do site. Acesso em: Dia Mês Ano
+<a id="c7"></a>
+# 7. Referências (sprint 5)
 
-# <a name="c8"></a>Anexos
+As referências a seguir estão em formato ABNT (com “Disponível em” e “Acesso em”). Outras fontes também podem estar citadas ao longo das seções, junto aos respectivos artefatos.
 
-*Inclua aqui quaisquer complementos para seu projeto, como diagramas, imagens, tabelas etc. Organize em sub-tópicos utilizando headings menores (use ## ou ### para isso)*
+DISTRITO. Maiores fintechs do mercado brasileiro. Disponível em: https://www.distrito.me/blog/maiores-fintechs-do-mercado-brasileiro. Acesso em: 23 fev. 2026. <br>
+IE UNIVERSITY. Top fintech companies. Disponível em: https://www.ie.edu/uncover-ie/top-fintech-companies-master-in-financial-technology/. Acesso em: 23 fev. 2026. <br>
+ADOBE. What is B2B2C ecommerce? Disponível em: https://business.adobe.com/blog/basics/what-is-b2b2c-ecommerce. Acesso em: 23 fev. 2026. <br>
+DOCK. Tendências 2026 no setor financeiro. Disponível em: https://dock.tech/fluid/blog/financeiro/tendencias-2026/. Acesso em: 23 fev. 2026. <br>
+QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https://quartr.com/insights/edge/visa-and-mastercard-the-global-payment-duopoly. Acesso em: 27 mar. 2026. <br>
+BANCO CENTRAL DO BRASIL. Instituição de pagamento. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/instituicaopagamento. Acesso em: 24 fev. 2026. <br>
+BANCO CENTRAL DO BRASIL. Pix em números — estatísticas. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas. Acesso em: 24 fev. 2026. <br>
+REUTERS. Brazil’s Pix payments are killing cash. Are credit cards next? Disponível em: https://www.reuters.com/business/finance/brazils-pix-payments-are-killing-cash-are-credit-cards-next-2024-04-02/. Acesso em: 23 fev. 2026. <br>
+NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 23 fev. 2026. <br>
+CONFEDERAÇÃO NACIONAL DO COMÉRCIO (CNC). Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC). Disponível em: https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor. Acesso em: 27 mar. 2026. <br>
+SERASA. Indicadores de inadimplência no Brasil. Disponível em: https://www.serasa.com.br/imprensa/. Acesso em: 27 mar. 2026. <br>
+NIELSEN, Jakob. 10 usability heuristics for user interface design. Nielsen Norman Group, 1994 (atualizado). Disponível em: https://www.nngroup.com/articles/ten-usability-heuristics/. Acesso em: 25 mar. 2026. <br>
+W3C. Web Content Accessibility Guidelines (WCAG) 2.1. World Wide Web Consortium, 2018. Disponível em: https://www.w3.org/TR/WCAG21/. Acesso em: 25 mar. 2026. <br>
+INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023
+
+<a id="c8"></a>
+# Anexos
+
+Sem anexos adicionais no momento.
