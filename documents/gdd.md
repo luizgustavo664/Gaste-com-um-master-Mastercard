@@ -523,7 +523,7 @@ Unimos elementos de diferentes jogos como inspiração para o desenvolvimento de
 
 <a id="c3"></a>
 # 3. Game Design (sprints 2 e 3)
-
+<!-- Revisão do artefato 3 e atualização da seção, Arthur -->
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
 O enredo do jogo é centrado na trajetória de um consultor, um jovem que representa o jogador que trabalha em um banco como especialista em tomada de decisões. Embora ainda esteja no início de sua carreira e não seja o profissional mais experiente da equipe, ele demonstra grande dedicação em ajudar seus clientes a resolverem seus problemas financeiros. Sua rotina é marcada por atendimentos constantes, nos quais diferentes pessoas procuram orientação para lidar com desafios como dívidas, investimentos, financiamentos, planejamento de aposentadoria e riscos relacionados ao mercado financeiro.
@@ -909,27 +909,27 @@ O tempo do jogo é relativo a cada pessoa. Assim que o jogador finalizar todos o
 **Páginas da Concept Art (PG1–PG5):**
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.4/pg1.png" width="85%">
+  <img src="./assets/imagenssecao3/3.3.4/pg1.png" width="50%">
   <br><sub>Página 1</sub>
 </p>
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.4/pg2.png" width="85%">
+  <img src="./assets/imagenssecao3/3.3.4/pg2.png" width="50%">
   <br><sub>Página 2</sub>
 </p>
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.4/pg3.png" width="85%">
+  <img src="./assets/imagenssecao3/3.3.4/pg3.png" width="50%">
   <br><sub>Página 3</sub>
 </p>
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.4/pg4.png" width="85%">
+  <img src="./assets/imagenssecao3/3.3.4/pg4.png" width="50%">
   <br><sub>Página 4</sub>
 </p>
 
 <p align="center">
-  <img src="./assets/imagenssecao3/3.3.4/pg5.png" width="85%">
+  <img src="./assets/imagenssecao3/3.3.4/pg5.png" width="50%">
   <br><sub>Página 5</sub>
 </p>
 
