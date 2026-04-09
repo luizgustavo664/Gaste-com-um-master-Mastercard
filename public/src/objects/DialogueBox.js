@@ -72,6 +72,7 @@ export default class DialogueBox {
         if (this.current >= this.messages.length) {
 
             // executa callback final
+            // Evita executar o callback final mais de uma vez.
             if (!this.finished && this.onComplete) this.onComplete();
 
             this.finished = true;
@@ -140,6 +141,7 @@ export default class DialogueBox {
         if (this.timer) {
 
             // para o efeito de digitação
+            // Se ainda esta digitando, o clique apenas revela o texto inteiro.
             if (this.timer) this.timer.remove();
 
             // mostra o texto completo imediatamente
@@ -150,6 +152,7 @@ export default class DialogueBox {
         } else {
 
             // avança para a próxima mensagem
+            // Depois disso, o proximo clique realmente troca de mensagem.
             this.current++;
             this.nextMessage();
         }

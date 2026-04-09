@@ -33,6 +33,11 @@ export default class Intro02 extends Phaser.Scene {
             this.cameras.main.once("camerafadeoutcomplete", () => {
                 // Pega o Alex (primeiro da fila) e inicia a simulação
                 const proximo = GameState.getProximoNpc();
+                if (!proximo) {
+                    console.warn('Nenhum NPC disponivel para iniciar o Dia 2.');
+                    this.scene.start('TelaFeedback');
+                    return;
+                }
                 this.scene.start("SimularCli", { npc: proximo });
             });
         });

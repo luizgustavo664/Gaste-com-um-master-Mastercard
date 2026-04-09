@@ -631,6 +631,8 @@ export default class Celular extends Phaser.GameObjects.Container {
 
     // Coordena todo o fluxo do clique em um aplicativo.
     handleAppClick(appName, callbackName) {
+        // O componente cuida da animacao e do painel de texto antes de
+        // avisar a cena por callback, mantendo a responsabilidade separada.
         this.playButtonFeedback(appName);
         this.hideInfoPopup();
         this.movePhoneForInfo(appName);

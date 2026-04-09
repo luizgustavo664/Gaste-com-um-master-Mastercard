@@ -39,7 +39,7 @@ export default class TelaGameOver extends Phaser.Scene {
     criarConteudo() {
         const { width, height } = this.scale;
 
-        const titulo = this.add.image(width / 2, height * 0.30, 'telaGameOverTitulo')
+        const titulo = this.add.image(width / 2, height * 0.20, 'telaGameOverTitulo')
             .setScale(1.5);
 
         const subtitulo = this.add.image(width / 2, height * 0.50, 'telaGameOverSubtitulo')
@@ -66,17 +66,17 @@ export default class TelaGameOver extends Phaser.Scene {
 
     criarBotaoVoltar() {
         const { width, height } = this.scale;
-        const escalaBase = 0.30;
+        const escalaBase = 0.50;
 
-        const botao = this.add.image(width / 2, height * 0.70, 'buttonBack')
+        const botao = this.add.image(width / 2, height * 0.83, 'buttonBack')
             .setScale(escalaBase)
             .setInteractive({ cursor: 'pointer' });
 
         botao.on('pointerover', () => {
             this.tweens.add({
                 targets: botao,
-                scaleX: escalaBase * 0.7,
-                scaleY: escalaBase * 0.7,
+                scaleX: escalaBase * 1.08,
+                scaleY: escalaBase * 1.08,
                 duration: 150
             });
         });
@@ -98,5 +98,4 @@ export default class TelaGameOver extends Phaser.Scene {
             });
         });
     }
-
 }

@@ -14,8 +14,10 @@ export default class TelaFeedback extends Phaser.Scene {
     }
 
     create() {
+        this.transitionLocked = false;
         this.resumo = GameState.getResumo();
         this.resultado = this.resumo.ultimoResultado || {};
+        this.percentualFinal = this.resumo.barraProgressoDia?.percentual ?? 0;
 
         this.criarFundo();
         this.criarCabecalho();
@@ -149,14 +151,13 @@ export default class TelaFeedback extends Phaser.Scene {
         });
 
         this.botao.on('pointerdown', () => {
+            if (this.transitionLocked) return;
+            this.transitionLocked = true;
+            this.botao.disableInteractive();
             this.cameras.main.fadeOut(400, 0, 0, 0);
             this.cameras.main.once('camerafadeoutcomplete', () => {
-                const barraFinal = GameState.getBarraProgressoDia();
-                const terminouDiaTres = this.resumo.dia === 3;
-
-                if (terminouDiaTres) {
-                    const cenaFinal = barraFinal.percentual > 0.5 ? 'TelaParabens' : 'TelaGameOver';
-                    this.scene.start(cenaFinal);
+                if (this.ehFimDaPartida()) {
+                    this.scene.start(this.percentualFinal > 0.5 ? 'TelaParabens' : 'TelaGameOver');
                     return;
                 }
 
@@ -164,6 +165,10 @@ export default class TelaFeedback extends Phaser.Scene {
                 this.scene.start('FimDoDia');
             });
         });
+    }
+
+    ehFimDaPartida() {
+        return this.resumo.dia >= 2;
     }
 
     formatarMoeda(valor) {

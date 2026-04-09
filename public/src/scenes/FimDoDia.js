@@ -17,6 +17,7 @@ export default class FimDoDia extends Phaser.Scene {
         this.zoomCalendarioAberto = false;
         this.marcadorProximoDia = null;
         this.hoverTweenProximoDia = null;
+        this.transitionLocked = false;
     }
 
     criarFundo() {
@@ -121,6 +122,8 @@ export default class FimDoDia extends Phaser.Scene {
     }
 
     abrirTelaDicas() {
+        if (this.transitionLocked) return;
+        this.transitionLocked = true;
         this.scene.start('TelaDicas', { returnSceneKey: 'FimDoDia' });
     }
 
@@ -188,6 +191,9 @@ export default class FimDoDia extends Phaser.Scene {
             });
 
             this.marcadorProximoDia.on('pointerdown', () => {
+                if (this.transitionLocked) return;
+                this.transitionLocked = true;
+                this.marcadorProximoDia.disableInteractive();
                 console.log("Iniciando transição. Dia atual no GameState:", GameState.dia);
                 this.zoomCalendarioAberto = false;
                 this.cameras.main.fadeOut(350, 0, 0, 0);
@@ -211,6 +217,8 @@ export default class FimDoDia extends Phaser.Scene {
     }
 
     iniciarMinigame() {
+        if (this.transitionLocked) return;
+        this.transitionLocked = true;
         this.cameras.main.fadeOut(350, 0, 0, 0);
         this.cameras.main.once('camerafadeoutcomplete', () => {
             this.scene.start('MinigameCarrinho');
