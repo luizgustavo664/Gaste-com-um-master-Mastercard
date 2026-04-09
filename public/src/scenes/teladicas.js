@@ -92,6 +92,9 @@ export default class TelaDicas extends Phaser.Scene {
 
         this.buttonBack.on('pointerdown', () => {
             this.restaurarEscala(this.buttonBack);
+            if (this.cache.audio.exists('somBotoes')) {
+                this.sound.play('somBotoes');
+            }
             this.scene.start(this.returnSceneKey);
         });
 
@@ -125,6 +128,9 @@ export default class TelaDicas extends Phaser.Scene {
         });
 
         botao.on('pointerdown', () => {
+            if (this.cache.audio.exists('somBotoes')) {
+                this.sound.play('somBotoes');
+            }
             this.selecionarDica(previewKey);
         });
 

@@ -151,6 +151,9 @@ export default class TelaFeedback extends Phaser.Scene {
     });
 
     this.botao.on('pointerdown', () => {
+        if (this.cache.audio.exists('somBotoes')) {
+            this.sound.play('somBotoes');
+        }
         this.cameras.main.fadeOut(400, 0, 0, 0);
         this.cameras.main.once('camerafadeoutcomplete', () => {
             GameState.proximoDia();
