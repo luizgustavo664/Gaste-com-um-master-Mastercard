@@ -1,4 +1,4 @@
-# Inteli - Instituto de Tecnologia e Liderança
+﻿# Inteli - Instituto de Tecnologia e Liderança
 
 <p align="center">
 <a href= "https://www.inteli.edu.br/"><img src="documents/other/assetsreadme/inteliLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
@@ -14,7 +14,7 @@
 
 <div align="center"><svg width="90%" height="3"><rect width="100%" height="3" fill="#FFD700"/></svg></div>
 <p align="center">
-<a href= "https://www.inteli.edu.br/"><img src="documents/other/assetsreadme/mastercardLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
+<a href= "https://www.mastercard.com/"><img src="documents/other/assetsreadme/mastercardLogo.png" alt="Mastercard" border="0" width=20% height=20%></a>
 
 <br>
 
@@ -56,11 +56,13 @@
 
 ## 📜 Descrição
 
-O presente projeto consiste em um jogo desenvolvido por estudantes do primeiro ano dos cursos de graduação do [Inteli - Instituto de Tecnologia e Liderança](https://www.inteli.edu.br/), em parceria com a empresa **Mastercard**.
+O presente projeto consiste em um jogo desenvolvido por estudantes do primeiro ano dos cursos de graduação do [Inteli - Instituto de Tecnologia e Liderança](https://www.inteli.edu.br/), em parceria com a empresa **[Mastercard](https://www.mastercard.com/)**.
 
 **Gaste como um Master** é um jogo educativo de simulação financeira com estética retrô em pixel art. O jogador assume o papel de um **consultor financeiro**, atendendo diferentes clientes ao longo de vários dias de trabalho. O objetivo é equilibrar a satisfação dos clientes, o risco de endividamento e a sustentabilidade financeira, ensinando conceitos como uso consciente de crédito, impacto de juros, planejamento financeiro e controle de gastos.
 
 A experiência é inspirada em jogos como *Papers, Please* e *Quarantine Zone*, com mecânicas de análise de informação e tomada de decisão em estilo *point and click*. A estética segue o visual de pixel art 16-bit, com interface clara, personagens diversos e feedbacks educativos após cada decisão.
+
+Em conclusão, o jogo permite ao jogador praticar a tomada de decisões estratégicas, o controle de gastos e o planejamento financeiro de forma interativa e educativa, simulando situações reais da vida cotidiana.
 
 <div align="center">
   <img src="documents/other/assetsreadme/telaInicial.png" width="80%" alt="Tela inicial do jogo Gaste como um Master"/>
@@ -73,12 +75,16 @@ A experiência é inspirada em jogos como *Papers, Please* e *Quarantine Zone*, 
 
 Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
-- **assets**: arquivos relacionados a elementos não-estruturados deste repositório, como imagens, ícones e áudios.
-
-- **document**: todos os documentos do projeto, incluindo o Game Design Document (GDD) e materiais complementares.
-
-- **src**: todo o código fonte criado para o desenvolvimento do jogo, organizado por sprints e separado em cenas, classes auxiliares e assets.
-
+- **documents/**: todos os documentos do projeto
+  - **gdd.md**: Game Design Document (GDD) com detalhes do design e desenvolvimento.
+  - **assets/**: imagens e materiais utilizados no GDD.
+  - **other/**: configurações do VS Code e assets do README.
+- **public/**: arquivos públicos acessíveis via web
+  - **assets/**: áudios, imagens e outros recursos do jogo.
+  - **src/**: todo o código fonte criado para o desenvolvimento do jogo, organizado por sprints e separado em cenas, classes auxiliares e assets.
+- **.gitignore**: arquivo que especifica quais arquivos e pastas devem ser ignorados pelo Git.
+- **.gitlab-ci.yml**: arquivo de configuração para CI/CD no GitLab.
+- **index.html**: arquivo principal do jogo, ponto de entrada para execução.
 - **README.md**: arquivo que serve como guia e explicação geral sobre o projeto (o mesmo que você está lendo agora).
 
 ### Estrutura interna de `src/`
@@ -97,9 +103,10 @@ src/
 
 1. Instale o Visual Studio Code (VS Code): <a href="https://code.visualstudio.com/Download">Download</a>
 2. Instale a extensão <b>Live Server</b> (Ritwick Dey): <a href="https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer">Marketplace</a>
-3. Abra a pasta <code>g03/</code> no VS Code.
-4. Abra o arquivo <code>g03/index.html</code> e clique em <b>Go Live</b> (ou botão direito → <b>Open with Live Server</b>).
-5. O navegador vai abrir o jogo em um endereço local (ex.: <code>http://127.0.0.1:5500/</code>).
+3. Clone o repositório: <code>git clone https://git.inteli.edu.br/graduacao/2026-1a/t24/g03.git</code>
+4. Abra a pasta <code>g03/</code> no VS Code.
+5. Abra o arquivo <code>g03/index.html</code> e clique em <b>Go Live</b> (ou botão direito → <b>Open with Live Server</b>).
+6. O navegador vai abrir o jogo em um endereço local (ex.: <code>http://127.0.0.1:5500/</code>).
 
 
 ### Jogar online (GitLab Pages)
@@ -162,16 +169,4 @@ Observação: o jogo foi testado principalmente no Google Chrome; em outros nave
 
 ## 📋 Licença/License
 
-Este projeto está licenciado sob <b>Creative Commons Attribution 4.0 International (CC BY 4.0)</b>:
-<a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
-
-<b>Atribuição (attribution):</b>
-
-- <b>Projeto:</b> Gaste como um Master (Grupo G03)
-- <b>Instituição:</b> Inteli - Instituto de Tecnologia e Liderança
-- <b>Autores:</b>
-  <a href="https://www.linkedin.com/in/arthur-loyola/">Arthur Loyola</a>, <a href="https://www.linkedin.com/in/bentorodrigues/">Bento Tenório</a>,
-  <a href="https://www.linkedin.com/in/dominique-lacerda-miller-8039703b7/">Dominique Miller</a>, <a href="https://www.linkedin.com/in/luiz-gustavo-campos-cazelatto/">Luiz Cazelatto</a>,
-  <a href="https://www.linkedin.com/in/luca-ferraresi-540a65249">Luca Ferraresi</a>, <a href="https://www.linkedin.com/in/mateus-fischel-124131266/">Mateus Fischel</a>,
-  <a href="https://www.linkedin.com/in/rafael-rivieri-472a263bb">Rafael Rivieri</a>, <a href="https://www.linkedin.com/in/rafael-morgado-ferreira-811a1b3bb/">Rafael Morgado Ferreira</a>
-- <b>Template:</b> baseado no <a href="https://github.com/Intelihub/Template_M1">Template_M1 (InteliHub)</a>
+<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/malafisor-arthurloyola/SpendLikeAMaster">Gaste como um Master</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.inteli.edu.br/">G03</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/arthur-loyola/">Arthur Loyola</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/bentorodrigues/">Bento Tenório</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/dominique-lacerda-miller-8039703b7/">Dominique Miller</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/luiz-gustavo-campos-cazelatto/">Luiz Cazelatto</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/luca-ferraresi-540a65249">Luca Ferraresi</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/mateus-fischel-124131266/">Mateus Fischel</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/rafael-rivieri-472a263bb">Rafael Rivieri</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/rafael-morgado-ferreira-811a1b3bb/">Rafael Morgado Ferreira</a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
