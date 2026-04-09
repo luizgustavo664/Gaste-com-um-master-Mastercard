@@ -1,4 +1,4 @@
-﻿# Inteli - Instituto de Tecnologia e Liderança
+# Inteli - Instituto de Tecnologia e Liderança
 
 <p align="center">
 <a href= "https://www.inteli.edu.br/"><img src="documents/other/assetsreadme/inteliLogo.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=20% height=20%></a>
@@ -73,7 +73,7 @@ A experiência é inspirada em jogos como *Papers, Please* e *Quarantine Zone*, 
 
 Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
-- **assets**: arquivos relacionados a elementos não-estruturados deste repositório, como imagens e ícones.
+- **assets**: arquivos relacionados a elementos não-estruturados deste repositório, como imagens, ícones e áudios.
 
 - **document**: todos os documentos do projeto, incluindo o Game Design Document (GDD) e materiais complementares.
 
