@@ -57,9 +57,9 @@ export default class FeedbackRuim extends Phaser.Scene {
     iniciarDialogo() {
         const resultado = GameState.getUltimoResultado();
         const mensagens = resultado?.feedback?.length ? resultado.feedback : [
-            'Olha voce nao fez uma boa escolha.',
-            'Na proxima vez, tente analisar melhor os dados do cliente para tomar a melhor decisao possivel.',
-            'Amanha e seu primeiro dia de trabalho, entao aproveite para descansar e se preparar.'
+            'Olha você não fez uma boa escolha.',
+            'Na próxima vez, tente analisar melhor os dados do cliente para tomar a melhor decisão possível.',
+            'Amanhã é seu primeiro dia de trabalho, então aproveite para descansar e se preparar.'
         ];
 
         this.blipEmo = new DialogueBox(this, 500, 150, 600, {

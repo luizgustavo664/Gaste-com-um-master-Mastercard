@@ -61,9 +61,9 @@ export default class FeedbackBom extends Phaser.Scene {
     iniciarDialogo() {
         const resultado = GameState.getUltimoResultado();
         const mensagens = resultado?.feedback?.length ? resultado.feedback : [
-            "Muito bem! Voce tomou a decisao correta.",
+            "Muito bem! Você tomou a decisão correta.",
             "Continue analisando os dados do cliente antes de aprovar ou recusar um pedido.",
-            "Amanha e seu primeiro dia de trabalho, entao aproveite para descansar e se preparar."
+            "Amanhã é seu primeiro dia de trabalho, então aproveite para descansar e se preparar."
         ];
 
         // Configura o diÃ¡logo e, ao terminar, faz fade-out e avanÃ§a para a prÃ³xima cena.

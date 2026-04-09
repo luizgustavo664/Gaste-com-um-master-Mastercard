@@ -17,16 +17,16 @@ const NpcData = {
         // Falas exibidas antes do atendimento propriamente comecar.
         intro: [
             'Agora vamos fazer um teste.',
-            'Eu vou simular um cliente para voce analisar.',
+            'Eu vou simular um cliente para você analisar.',
             'Imagine que estou no lugar dele.'
         ],
 
         // Falas principais do cliente durante a simulacao.
         falasNPC: [
-            'Ola meu nome e Dante',
+            'Olá, meu nome é Dante',
             'Cara... a minha banda finalmente conseguiu uma gig legal...',
-            'So que eu nao sei se devo gastar com isso agora',
-            'Me de sua opiniao, por favor.'
+            'Só que eu não sei se devo gastar com isso agora',
+            'Me dê sua opinião, por favor.'
         ],
 
         // Configuracao da decisao usada pela cena e pelo GameState.
@@ -35,8 +35,8 @@ const NpcData = {
             titulo: 'Caso Dante',
             opcaoCorreta: 'red',
             feedbackAcerto: [
-                'Boa decisao. Nem todo gasto deve virar prioridade so porque parece empolgante.',
-                'Voce ajudou Dante a pensar no impacto financeiro antes de agir.'
+                'Boa decisão. Nem todo gasto deve virar prioridade só porque parece empolgante.',
+                'Você ajudou Dante a pensar no impacto financeiro antes de agir.'
             ],
             feedbackErro: [
                 'Essa escolha pode incentivar um gasto fora de hora.',
@@ -101,10 +101,10 @@ const NpcData = {
           "pressione espaço para iniciar a conversa"
         ],
         falasNPC: [
-            'Oi, meu nome e Marcos.',
-            'Meu fogao quebrou e encontrei um novo por R$ 500,00.',
+            'Oi, meu nome é Marcos.',
+            'Meu fogão quebrou e encontrei um novo por R$ 500,00.',
             'Tenho o dinheiro para pagar a vista, mas pensei em parcelar.',
-            'Voce acha que eu devo parcelar essa compra?'
+            'Você acha que eu devo parcelar essa compra?'
         ],
         configDecisao: {
             id: 'caso-marcos',
@@ -134,7 +134,7 @@ const NpcData = {
           "pressione espaço para iniciar a conversa"
         ],  
         falasNPC: [
-            'Oi, meu nome e Jéssica.',
+            'Oi, meu nome é Jéssica.',
             'Eu preciso comprar material escolar para eles, vai dar cerca de R$ 300,00.',
             'Esse valor é exatamente o que eu tenho disponível esse mês..',
             'Eu estou tentando não me desorganizar… porque qualquer erro pode me apertar depois.',
