@@ -903,7 +903,37 @@ O tempo do jogo é relativo a cada pessoa. Assim que o jogador finalizar todos o
 
 ### 3.3.4. Concept Art (sprint 2)  <!-- Revisado por Luiz Gustavo-->
 
+
 [Link de acesso para Concept Art](https://drive.google.com/file/d/1xXAa-S_cixaoNk7KpCmvlZYygJ52QH2y/view?usp=sharing)
+
+**Páginas da Concept Art (PG1–PG5):**
+
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.4/pg1.png" width="85%">
+  <br><sub>Página 1</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.4/pg2.png" width="85%">
+  <br><sub>Página 2</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.4/pg3.png" width="85%">
+  <br><sub>Página 3</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.4/pg4.png" width="85%">
+  <br><sub>Página 4</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.4/pg5.png" width="85%">
+  <br><sub>Página 5</sub>
+</p>
+
+
 <!--<img src="./assets/imagenssecao3/tela-dados-exemplo.png">
 
 Concept da tela de dados bancários do cliente e sua proposta de compra.
