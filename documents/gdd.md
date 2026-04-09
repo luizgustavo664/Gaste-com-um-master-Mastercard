@@ -827,13 +827,17 @@ A segunda locação é a tela de Fim do Dia, que representa a casa do personagem
 Durante o expediente, o jogo apresenta uma Tela de Feedback responsável por informar ao jogador os erros e acertos do dia, reforçando o aprendizado a partir das decisões tomadas.
 
 <!-- 🖼️ INSERIR IMAGEM: tela-feedback.png — tela mostrando feedback de erros e acertos -->
-<img src="./assets/imagenssecao3/3.3.1/telaFeedback.png" width="80%">
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.1/telaFeedback.png" width="80%">
+</p>
 
 #### 3.3.1.2. Tela de Fim do Dia
 
 O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do personagem, com uma atmosfera mais tranquila e intimista em comparação ao escritório. Esse espaço reforça a transição entre o ritmo de trabalho e o momento de reflexão, oferecendo um local onde o jogador pode revisar resultados e se preparar para a próxima fase.
 
-<img src="./assets/imagenssecao3/3.3.1/telaFimDoDia.png" width="80%">
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.1/telaFimDoDia.png" width="80%">
+</p>
 
 **Objetos interativos e função de cada um:**
 - **Monitor** → abre o planejamento financeiro com os gastos do dia.
@@ -842,31 +846,33 @@ O ambiente visual da Tela de Fim do Dia é representado como o quarto/casa do pe
 - **Guarda-roupa** → acessa minigames (no momento, o minigame de carrinhos).
 
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-calendario.png — zoom do calendário com marcador de dia -->
-<img src="./assets/imagenssecao3/3.3.1/cliqueCalendario.png" width="80%">
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.1/cliqueCalendario.png" width="80%">
+</p>
 
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-monitor.png — painel de planejamento financeiro aberto -->
-<img src="./assets/imagenssecao3/3.3.1/cliqueMonitor.png" width="80%">
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.1/cliqueMonitor.png" width="80%">
+</p>
 
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-livro.png — tela ao clicar no livro -->
-<img src="./assets/imagenssecao3/3.3.1/cliqueLivro.png" width="80%">
+<p align="center">
+  <img src="./assets/imagenssecao3/3.3.1/cliqueLivro.png" width="80%">
+</p>
 
 <!-- 🖼️ INSERIR IMAGEM: tela-fim-do-dia-guarda-roupa.png — tela ao clicar no guarda-roupa (minigame de carrinhos) -->
 
 **Função narrativa da tela:**
 Esta tela atua como transição entre dias, permitindo reflexão sobre desempenho e consequências das escolhas antes de iniciar o próximo atendimento.
 
-**Referências e processo de criação (assets da Tela de Fim do Dia):**
+**Referências e processo de criação (fundo da Tela de Fim do Dia):**
 
-- Referências:
-    - Arte da série de games: Papa's Freezeria
-    - Jogos de 7 erros
+Referências: arte da série de games *Papa's Freezeria* e jogos de 7 erros.
 
-- Ferramentas utilizadas:
-    - Geração de imagem generativa — Gemini (nano banana)
+Criado por: Gemini (Nano Banana).
 
-- Processo de criação do cenário (prompt) — fundo da tela:
-
-    - “fundo de quarto aconchegante em pixel art, estilo jogo indie retrô, parede azul com textura suave, prateleiras de madeira na parede, lâmpada pendente emitindo luz quente, janela redonda mostrando céu noturno com lua crescente e estrelas, pequeno calendário na parede marcando 10 de março, iluminação suave e acolhedora, atmosfera tranquila noturna, cenário vazio sem móveis principais, pixel art detalhado estilo 16-bit, cenário de jogo 2D visto de frente, estética de videogame retrô, background para jogo”
+Prompt utilizado:
+“fundo de quarto aconchegante em pixel art, estilo jogo indie retrô, parede azul com textura suave, prateleiras de madeira na parede, lâmpada pendente emitindo luz quente, janela redonda mostrando céu noturno com lua crescente e estrelas, pequeno calendário na parede marcando 10 de março, iluminação suave e acolhedora, atmosfera tranquila noturna, cenário vazio sem móveis principais, pixel art detalhado estilo 16-bit, cenário de jogo 2D visto de frente, estética de videogame retrô, background para jogo”.
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 <!--Revisado por Bento-->
