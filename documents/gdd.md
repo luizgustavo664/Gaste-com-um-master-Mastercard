@@ -2079,74 +2079,69 @@ A introdução de sistemas adicionais, como indicadores mais visíveis de risco 
 
 As referências a seguir estão em formato ABNT (com “Disponível em” e “Acesso em”). Outras fontes também podem estar citadas ao longo das seções, junto aos respectivos artefatos.
 
-ADOBE. What is B2B2C ecommerce? Disponível em: https://business.adobe.com/blog/basics/what-is-b2b2c-ecommerce
-. Acesso em: 23 fev. 2026.
+ADOBE. What is B2B2C ecommerce? Disponível em: https://business.adobe.com/blog/basics/what-is-b2b2c-ecommerce. Acesso em: 23 fev. 2026.
 
-BANCO CENTRAL DO BRASIL. Instituição de pagamento. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/instituicaopagamento
-. Acesso em: 24 fev. 2026.
+BANCO CENTRAL DO BRASIL. Instituição de pagamento. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/instituicaopagamento. Acesso em: 24 fev. 2026.
 
-BANCO CENTRAL DO BRASIL. Pix em números — estatísticas. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas
-. Acesso em: 24 fev. 2026.
+BANCO CENTRAL DO BRASIL. Pix em números — estatísticas. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas. Acesso em: 24 fev. 2026.
 
-BRASIL. Tecnologia e finanças digitais: uma revolução em movimento. Disponível em: https://www.gov.br/investidor/pt-br/penso-logo-invisto/tecnologia-e-financas-digitais-uma-revolucao-em-movimento
-. Acesso em: 23 fev. 2026.
+BRASIL. Tecnologia e finanças digitais: uma revolução em movimento. Disponível em: https://www.gov.br/investidor/pt-br/penso-logo-invisto/tecnologia-e-financas-digitais-uma-revolucao-em-movimento. Acesso em: 23 fev. 2026.
 
-CAPITALONESHOPPING. Digital Wallet Statistics (2026): Users, Growth Rate & Trends. Disponível em: https://capitaloneshopping.com/research/digital-wallet-statistics
-. Acesso em: 24 fev. 2026.
+CAPITALONESHOPPING. Digital Wallet Statistics (2026): Users, Growth Rate & Trends. Disponível em: https://capitaloneshopping.com/research/digital-wallet-statistics. Acesso em: 24 fev. 2026.
 
-COINLAW. Global payment network statistics. Disponível em: https://coinlaw.io/global-payment-network-statistics
-. Acesso em: 24 fev. 2026.
+COINLAW. Global payment network statistics. Disponível em: https://coinlaw.io/global-payment-network-statistics. Acesso em: 24 fev. 2026.
 
-CONFEDERAÇÃO NACIONAL DO COMÉRCIO (CNC). Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC). Disponível em: https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor
-. Acesso em: 27 mar. 2026.
+CONFEDERAÇÃO NACIONAL DO COMÉRCIO (CNC). Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC). Disponível em: https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor. Acesso em: 27 mar. 2026.
 
-DISTRITO. Maiores fintechs do mercado brasileiro. Disponível em: https://www.distrito.me/blog/maiores-fintechs-do-mercado-brasileiro
-. Acesso em: 23 fev. 2026.
+DISTRITO. Maiores fintechs do mercado brasileiro. Disponível em: https://www.distrito.me/blog/maiores-fintechs-do-mercado-brasileiro. Acesso em: 23 fev. 2026.
 
-DOCK. Tendências 2026 no setor financeiro. Disponível em: https://dock.tech/fluid/blog/financeiro/tendencias-2026/
-. Acesso em: 23 fev. 2026.
+DOCK. Tendências 2026 no setor financeiro. Disponível em: https://dock.tech/fluid/blog/financeiro/tendencias-2026/. Acesso em: 23 fev. 2026.
 
-IE UNIVERSITY. Top fintech companies. Disponível em: https://www.ie.edu/uncover-ie/top-fintech-companies-master-in-financial-technology/
-. Acesso em: 23 fev. 2026.
+IE UNIVERSITY. Top fintech companies. Disponível em: https://www.ie.edu/uncover-ie/top-fintech-companies-master-in-financial-technology/. Acesso em: 23 fev. 2026.
 
-INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed
-. Acesso em: 1 out. 2023.
+INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023.
 
-MATTOS FILHO. Banco Central: normas de segurança. Disponível em: https://www.mattosfilho.com.br/unico/banco-central-normas-seguranca/
-. Acesso em: 24 fev. 2026.
+MATTOS FILHO. Banco Central: normas de segurança. Disponível em: https://www.mattosfilho.com.br/unico/banco-central-normas-seguranca/. Acesso em: 24 fev. 2026.
 
-NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs
-. Acesso em: 23 fev. 2026.
+NATIONS UNIES – BRASIL. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 23 fev. 2026.
 
-NIELSEN, Jakob. 10 usability heuristics for user interface design. Nielsen Norman Group, 1994 (atualizado). Disponível em: https://www.nngroup.com/articles/ten-usability-heuristics/
-. Acesso em: 25 mar. 2026.
+NIELSEN, Jakob. 10 usability heuristics for user interface design. Nielsen Norman Group, 1994 (atualizado). Disponível em: https://www.nngroup.com/articles/ten-usability-heuristics/. Acesso em: 25 mar. 2026.
 
-NUBANK. Nubank and Mastercard exclusive study reveals path to advancing beyond access toward financial health. Disponível em: https://international.nubank.com.br/company/nubank-and-mastercard-exclusive-study-reveals-path-to-advancing-beyond-access-toward-financial-health/
-. Acesso em: 23 fev. 2026.
+NUBANK. Nubank and Mastercard exclusive study reveals path to advancing beyond access toward financial health. Disponível em: https://international.nubank.com.br/company/nubank-and-mastercard-exclusive-study-reveals-path-to-advancing-beyond-access-toward-financial-health/. Acesso em: 23 fev. 2026.
 
-PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results. Disponível em: https://www.linkedin.com/pulse/analysis-comparison-visa-mastercards-latest-results-fiscal-pavic--dzsee
-. Acesso em: 24 fev. 2026.
+PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results. Disponível em: https://www.linkedin.com/pulse/analysis-comparison-visa-mastercards-latest-results-fiscal-pavic--dzsee. Acesso em: 24 fev. 2026.
 
-QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https://quartr.com/insights/edge/visa-and-mastercard-the-global-payment-duopoly
-. Acesso em: 27 mar. 2026.
+QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https://quartr.com/insights/edge/visa-and-mastercard-the-global-payment-duopoly. Acesso em: 27 mar. 2026.
 
-REUTERS. Brazil’s Pix payments are killing cash. Are credit cards next? Disponível em: https://www.reuters.com/business/finance/brazils-pix-payments-are-killing-cash-are-credit-cards-next-2024-04-02/
-. Acesso em: 23 fev. 2026.
+REUTERS. Brazil’s Pix payments are killing cash. Are credit cards next? Disponível em: https://www.reuters.com/business/finance/brazils-pix-payments-are-killing-cash-are-credit-cards-next-2024-04-02/. Acesso em: 23 fev. 2026.
 
-REVENUE MEMO. Payment processing industry statistics. Disponível em: https://www.revenuememo.com/p/payment-processing-industry-statistics
-. Acesso em: 24 fev. 2026.
+REVENUE MEMO. Payment processing industry statistics. Disponível em: https://www.revenuememo.com/p/payment-processing-industry-statistics. Acesso em: 24 fev. 2026.
 
-SERASA. Indicadores de inadimplência no Brasil. Disponível em: https://www.serasa.com.br/imprensa/
-. Acesso em: 27 mar. 2026.
+SERASA. Indicadores de inadimplência no Brasil. Disponível em: https://www.serasa.com.br/imprensa/. Acesso em: 27 mar. 2026.
 
-SWOTTEMPLATE. Mastercard competitors. Disponível em: https://swottemplate.com/blogs/competitors/mastercard-competitors
-. Acesso em: 23 fev. 2026.
+SWOTTEMPLATE. Mastercard competitors. Disponível em: https://swottemplate.com/blogs/competitors/mastercard-competitors. Acesso em: 23 fev. 2026.
 
-W3C. Web Content Accessibility Guidelines (WCAG) 2.1. World Wide Web Consortium, 2018. Disponível em: https://www.w3.org/TR/WCAG21/
-. Acesso em: 25 mar. 2026.
+W3C. Web Content Accessibility Guidelines (WCAG) 2.1. World Wide Web Consortium, 2018. Disponível em: https://www.w3.org/TR/WCAG21/. Acesso em: 25 mar. 2026.
 
-WISE. Mastercard: o que é e como funciona o cartão de crédito. Disponível em: https://wise.com/br/blog/mastercard-cartao-de-credito
-. Acesso em: 24 fev. 2026.
+WISE. Mastercard: o que é e como funciona o cartão de crédito. Disponível em: https://wise.com/br/blog/mastercard-cartao-de-credito. Acesso em: 24 fev. 2026.
+
+BATAREYA. Pixel Art Retro Portraits – Human Pack (50 Portraits). Disponível em: https://batareya.itch.io/pixel-art-retro-portraits-human-pack-50-portraits. Acesso em: 10 mar. 2026.
+
+BOOM SOUNDS. Stamp sound effect. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em: 25 mar. 2026.
+
+CREATORASSETS. Click sound effect. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em: 25 mar. 2026.
+
+CREATORASSETS. Paper sound effect. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em: 25 mar. 2026.
+
+HALLIDAY, D.; RESNICK, R.; WALKER, J. Fundamentos de Física, Vol. 1 — Mecânica. 10. ed. Rio de Janeiro: LTC, 2016.
+
+PIXEL PUG GAMES. Toriel Dialogue sound effect. Disponível em: https://www.youtube.com/watch?v=sZ7fOC8QaAw. Acesso em: 27 mar. 2026.
+
+PIXABAY. Sound effects. Disponível em: https://pixabay.com/pt/sound-effects/. Acesso em: 27 mar. 2026.
+
+SOUNDBAG619. Shop scanner beep sound effect. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em: 27 mar. 2026.
+
+THEPOSTFK. Refreshing Elevator music. Disponível em: https://www.youtube.com/watch?v=9v9-Nw4nAZg. Acesso em: 27 mar. 2026.
 
 <a id="c8"></a>
 # Anexos
