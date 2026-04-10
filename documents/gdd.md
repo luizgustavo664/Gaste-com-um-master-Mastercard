@@ -939,7 +939,7 @@ No eixo X (MU), o valor de `vx` permanece constante em todos os frames, enquanto
 
 ---
 
-## 3.8.5. Fonte
+### 3.8.5. Fonte
 
 HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecânica*. 10. ed. Rio de Janeiro: LTC, 2016. Capítulos 2 (Cinemática em uma dimensão) e 4 (Movimento em duas e três dimensões).
 
@@ -1472,6 +1472,10 @@ Tela do fim do dia com o objeto livro interativo
 
 ## 4.5. Revisão do MVP (sprint 5)
 
+## Sons novos implementados no jogo
+
+<img src="./assets/imagenssecao4/sons-novos.png"> <br>
+Alguns efeitos sonoros novos foram implementados no jogo para dar uma sensação maior de imersão durante a gameplay. Esses sons foram os sons dos botões, o som do cartão que é reproduzido toda vez que o objeto cartão surge, o som de papel que é reproduzido toda vez que o jogador interage com os botões do celular e com a tela de dados e o som do celular para tocar toda vez que o objeto celular surgir.
 
 
 # <a name="c5"></a>5. Testes
