@@ -2014,7 +2014,7 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 
 *O registro de teste é o processo documentado de identificar, relatar e rastrear falhas, erros (bugs), problemas de desempenho ou sugestões de melhoria encontrados durante o desenvolvimento de um jogo.*
 
-#### 5.2.1.1 Registro de testes internos
+#### 5.2.1.1 Registro de testes internos (Teste de guerrilha)
 
 *Durante o Playtest, o grupo anotou algumas observações das ações dos jogadores, seu desenvolvimento durante o jogo e algumas sugestões deles e montou um relatório de cada jogador.*
 
@@ -2240,7 +2240,7 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 |   O que poderia melhorar no jogo?   | Sair logo no primeiro dia, questão visual do sim e não do feedback, tem que retirar, os players acham que é um botão, questão de mais user experience para o armário e minigames, melhorar botão de voltar no minigame. Questão de acerto nos primeiros dialogos. |
 
 ---
-## 5.2.1.2  Registros de testes externos
+## 5.2.1.2  Registros de testes externos (Testes com público-alvo)
 
 *O grupo realizou alguns testes externos com pessoas de diferentes faixas etárias, para que fosse obtido um resultado mais abrangente.*
 
@@ -2621,10 +2621,104 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 | Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Não. |
 
 ---
+### 5.2.1.3 Análise das respostas e principais conclusões
+### 5.2.1.3 Análise das respostas e principais conclusões
+
+- A análise dos testes de jogabilidade, tanto internos quanto externos, permitiu identificar padrões consistentes no comportamento dos jogadores, evidenciando pontos fortes e limitações relacionadas à usabilidade, clareza das mecânicas e experiência geral.
+
+- De forma geral, observou-se uma recepção positiva em relação à proposta do jogo e às suas mecânicas principais:
+  - Dinâmica de análise e tomada de decisão bem avaliada
+  - Interação com o cartão considerada intuitiva
+  - Uso do celular como ferramenta de apoio valorizado pelos jogadores
+  - Minigames e situações do cotidiano contribuíram para o engajamento e caráter educativo
+
+- Foram identificadas dificuldades recorrentes relacionadas à compreensão das instruções e progressão no jogo:
+  - Jogadores não perceberam imediatamente como avançar nos diálogos
+  - Falta de clareza sobre ações necessárias em determinadas etapas
+  - Interrupções no fluxo de jogo devido à incerteza sobre o que fazer
+
+- A etapa de fim do dia se destacou como principal ponto de dificuldade:
+  - Dúvidas sobre o funcionamento da tela
+  - Dificuldade em interpretar os elementos disponíveis
+  - Incerteza sobre como avançar para o próximo dia
+  - Indícios de problemas na organização visual e clareza das interações
+
+- Foram observadas limitações no entendimento das decisões tomadas:
+  - Jogadores conseguiam executar ações, mas nem sempre compreendiam os motivos de acerto ou erro
+  - Impacto direto na assimilação dos conceitos financeiros propostos
+
+- A interface apresentou pontos de atenção relacionados à usabilidade:
+  - Dificuldades na leitura de textos (legibilidade)
+  - Problemas na identificação de áreas interativas
+  - Navegação pouco clara entre diferentes telas
+
+- Observou-se diferença significativa entre perfis de jogadores:
+  - Jogadores experientes se adaptaram mais rapidamente às mecânicas
+  - Jogadores com pouca ou nenhuma experiência apresentaram maior dificuldade na compreensão e progressão
+
+- Foram identificados problemas técnicos pontuais:
+  - Falhas de funcionamento
+  - Comportamentos inesperados em determinadas interações
+  - Impacto na fluidez da experiência em alguns casos
+
+- De modo geral, conclui-se que:
+  - O jogo possui uma proposta clara e mecânicas engajantes
+  - Ainda apresenta limitações na clareza das interações
+  - Há dificuldades na compreensão de etapas específicas
+  - A experiência de navegação pode ser aprimorada
+
 
 ### 5.2.2 Melhorias
 
-*Descreva nesta seção um plano de melhorias sobre o jogo, com base nos resultados dos testes de jogabilidade*
+- Com base nos testes de jogabilidade, a equipe realizou ajustes e definiu melhorias futuras com foco em usabilidade, clareza das interações e experiência do jogador.
+
+- Ajustes já implementados:
+  - Reformulação da tela de fim do dia:
+    - Melhor organização visual
+    - Maior clareza dos elementos interativos
+    - Melhor compreensão das ações disponíveis
+  - Correção da mecânica do calendário:
+    - Eliminação de bugs relacionados à progressão de dias
+    - Maior estabilidade no fluxo do jogo
+  - Revisão do design dos personagens:
+    - Redução do uso excessivo de elementos gerados por IA
+    - Maior consistência e identidade visual
+
+- Melhorias planejadas:
+
+  - Aumento da intuitividade do jogo:
+    - Criação de uma etapa específica para explicar a tela de fim do dia
+    - Introdução de instruções mais claras ao longo da experiência (ex: progressão de diálogos e navegação)
+
+  - Aprimoramento do feedback ao jogador:
+    - Explicações mais claras sobre acertos e erros
+    - Maior conexão entre decisões e conceitos financeiros
+
+  - Expansão de conteúdo:
+    - Inclusão de novos minigames na etapa de fim do dia
+    - Aumento da variedade de interações
+
+  - Revisão da interface do usuário (UI):
+    - Melhorias de legibilidade de textos
+    - Ajustes na organização visual
+    - Correções de responsividade e alinhamento de elementos
+
+  - Reformulação visual:
+    - Atualização de cutscenes
+    - Melhoria da tela de resultado do dia
+    - Maior consistência estética geral
+
+  - Novas funcionalidades:
+    - Implementação de finais alternativos, baseados no desempenho do jogador
+    - Criação de um sistema de conquistas para reforçar engajamento e progressão
+
+  - Melhorias sonoras:
+    - Revisão da trilha sonora para reduzir repetição
+    - Ajuste de volume e qualidade dos efeitos sonoros
+
+  - Sistema de recompensa:
+    - Implementação de um cupom do programa Mastercard Surpreenda ao final do jogo
+    - Incentivo à conclusão da experiência e conexão com o mundo real
 
 # <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
 
