@@ -68,7 +68,9 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             depth: 7
         });
 
-        this.celular = new Celular(this, width * 0.39, height - 250).setAlpha(0);
+        this.celular = new Celular(this, width * 0.39, height - 250, {
+            playSpawnSoundOnCreate: false
+        }).setAlpha(0);
     }
 
     iniciarDialogo() {
@@ -100,6 +102,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             'Selecione qualquer um dos botoes para continuar, nao se preocupe, isso e so um tutorial!',
             'Se tiver qualquer duvida, pode usar o celular para entender como funcionam os difentes tipos de cartões.'
         ], () => {
+            this.celular.playSpawnSound();
             this.showButtons();
             this.tweens.add({
                 targets: this.celular,

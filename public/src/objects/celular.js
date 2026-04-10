@@ -171,6 +171,7 @@ export default class Celular extends Phaser.GameObjects.Container {
 
         this.scene = scene;
         this.callbacks = callbacks;
+        this.playSpawnSoundOnCreate = callbacks.playSpawnSoundOnCreate !== false;
         this.initializeState();
 
         this.initializePositions(x, y);
@@ -185,7 +186,9 @@ export default class Celular extends Phaser.GameObjects.Container {
         scene.add.existing(this);
         this.setDepth(6);
         this.setScrollFactor(0);
-        this.playSpawnSound();
+        if (this.playSpawnSoundOnCreate) {
+            this.playSpawnSound();
+        }
     }
 
     // Inicializa o estado interno usado pelo componente.
