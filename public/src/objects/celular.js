@@ -172,6 +172,8 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.scene = scene;
         this.callbacks = callbacks;
         this.playSpawnSoundOnCreate = callbacks.playSpawnSoundOnCreate !== false;
+        this.zoomSource = 'phone';
+        this.scene.events.on('requestZoomOpen', this.handleSceneRequestZoomOpen, this);
         this.initializeState();
 
         this.initializePositions(x, y);
@@ -377,8 +379,17 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.zoomIn();
     }
 
+    handleSceneRequestZoomOpen({ source } = {}) {
+        if (source === this.zoomSource) return;
+        if (this.isZoomed) {
+            this.zoomOut();
+        }
+    }
+
     // Abre o celular, ativa o overlay e prepara os apps para interacao.
     zoomIn() {
+        this.scene.events.emit('requestZoomOpen', { source: this.zoomSource });
+
         if (this.isZoomed) return;
 
         this.isZoomed = true;
@@ -396,7 +407,10 @@ export default class Celular extends Phaser.GameObjects.Container {
             angle: 0,
             duration: 240,
             ease: 'Cubic.easeOut',
-            onComplete: () => this.setButtonsEnabled(true)
+            onComplete: () => {
+                this.setButtonsEnabled(true);
+                this.scene.events.emit('zoomOpened', { source: this.zoomSource });
+            }
         });
     }
 
@@ -420,6 +434,7 @@ export default class Celular extends Phaser.GameObjects.Container {
                 this.setDepth(6);
                 this.destroyOverlay();
                 this.phone.setScale(PHONE_CONFIG.baseScale);
+                this.scene.events.emit('zoomClosed', { source: this.zoomSource });
             }
         });
     }

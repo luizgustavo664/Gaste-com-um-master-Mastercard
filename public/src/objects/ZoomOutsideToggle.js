@@ -5,6 +5,9 @@ export default class ZoomableImageComponent {
         // referência da cena Phaser
         this.scene = scene
 
+        // origem do zoom, para evitar fechar a própria instância
+        this.zoomSource = options.source || 'document'
+
         // imagem que terá o efeito de zoom
         this.image = image
 
@@ -40,6 +43,7 @@ export default class ZoomableImageComponent {
         // ao clicar na imagem alterna entre zoom in e zoom out
         image.on('pointerdown', () => this.handleImageClick())
 
+        this.scene.events.on('requestZoomOpen', this.handleSceneRequestZoomOpen, this)
     }
 
     handleImageClick() {
@@ -53,12 +57,21 @@ export default class ZoomableImageComponent {
 
     }
 
+    handleSceneRequestZoomOpen({ source } = {}) {
+        if (source === this.zoomSource) return
+        if (this.isZoomed) {
+            this.zoomOut()
+        }
+    }
+
     playZoomSound() {
         if (!this.scene.cache.audio.exists('somPapel')) return
         this.scene.sound.play('somPapel')
     }
 
     zoomIn() {
+
+        this.scene.events.emit('requestZoomOpen', { source: this.zoomSource })
 
         // evita executar se já estiver ampliado
         if (this.isZoomed) return
@@ -118,7 +131,7 @@ export default class ZoomableImageComponent {
 
         // dispara evento avisando que o zoom foi aberto
         // A cena pode ouvir esse evento para continuar o fluxo apos o zoom.
-        this.scene.events.emit('zoomOpened')
+        this.scene.events.emit('zoomOpened', { source: this.zoomSource })
 
     }
 
@@ -156,7 +169,7 @@ export default class ZoomableImageComponent {
                 this.isZoomed = false
 
                 // dispara evento avisando que o zoom foi fechado
-                this.scene.events.emit('zoomClosed')
+                this.scene.events.emit('zoomClosed', { source: this.zoomSource })
 
             }
         })

@@ -35,10 +35,12 @@ const NpcData = {
             titulo: 'Caso Dante',
             opcaoCorreta: 'red',
             feedbackAcerto: [
-                'Boa decisão. Nem todo gasto deve virar prioridade só porque parece empolgante.',
+                'Boa decisão. Como pode ver a barra de progresso subiu, assim como toda vez que tomar a decisão certa.',
+                'Nem todo gasto deve virar prioridade só porque parece empolgante.',
                 'Você ajudou Dante a pensar no impacto financeiro antes de agir.'
             ],
             feedbackErro: [
+                'Poxa, que pena, como pode ver a barra de progresso se manteve igual, quando você toma uma decisão errada ela não sobe, ou até mesmo cai.',
                 'Essa escolha pode incentivar um gasto fora de hora.',
                 'Dante precisava avaliar melhor o momento financeiro antes de assumir essa despesa.'
             ]
