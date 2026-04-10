@@ -2010,30 +2010,710 @@ Casos de teste são descrições organizadas de situações usadas para verifica
 | 31 | Tela no Resumo do dia | Clicar em botão “continuar” | Tela de Game Over deve aparecer com o botão "voltar” que leva para o início do jogo |
 
 
-## 5.2. Testes de jogabilidade (playtests) (sprint 5)
+#### 5.2.1.1 Registro de testes internos (Teste de guerrilha)
 
-### 5.2.1 Registros de testes
+*Durante o Playtest, o grupo anotou algumas observações das ações dos jogadores, seu desenvolvimento durante o jogo e algumas sugestões deles e montou um relatório de cada jogador.*
 
-Os registros abaixo consolidam os principais resultados obtidos em testes de jogabilidade.
+### 👤 Testador 1
 
-Nome | João Jonas (nome fictício)
---- | ---
-Já possuía experiência prévia com games? | sim, é um jogador casual
-Conseguiu iniciar o jogo? | sim
-Entendeu as regras e mecânicas do jogo? | entendeu as regras, mas sobre as mecânicas, apenas as essenciais, não explorou os comandos complexos
-Conseguiu progredir no jogo? | sim, sem dificuldades  
-Apresentou dificuldades? | Não, conseguiu jogar com facilidade e afirmou ser fácil
-Que nota deu ao jogo? | 9.0
-O que gostou no jogo? | Gostou  de como o jogo vai ficando mais difícil ao longo do tempo sem deixar de ser divertido
-O que poderia melhorar no jogo? | A responsividade do personagem aos controles, disse que havia um pouco de atraso desde o momento do comando até a resposta do personagem
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 22 anos |
+| Qual sua ocupação no Inteli? | Estudante. |
+| Já possui alguma experiência prévia com jogos? | Sim. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Jogador conseguiu progredir, porém com um pouco de dificuldade - Acertou todas as fases. |
+|   Apresentou dificuldades?   | Na parte do fim do dia apenas. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Não foi intuitivo.  |
+| Foi intuitivo o uso do cartão? | Sim. |
+| Foi intuitivo o uso do celular? | Bem intuitivo. |
+| Foi intuitivo o uso do zoom? | Nem um pouco - tivemos que ajudar no tutorial. |
+| O jogador usou a tela de dicas? | Sim. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim, bem intuitivo, acertou a primeira. |
+| Foi intuitivo o planejamento financeiro? | Demorou um pouco para entender. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Sim. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Não, jogador apresentou dificuldades. |
+| O jogador acessa o celular outras vezes? | Sim - bem útil.  |
+| O jogador identifica os pontos críticos nos dados? | Não. |
+|   Que nota você da ao jogo?  | 8 |
+|   O que gostou no jogo?   | Ideia boa e simples de executar. |
+| Você acha que faltou algum som no jogo? | Esta ótimo, não faltou nada.  |
+|   O que poderia melhorar no jogo?   | Na parte da Jéssica, ela fala "para eles" porem não ficou claro que foi para os filhos. Mesmo dinheiro recebido no final do dia, sem recompensa. Calendário com a cor roxa, jogador não entende o que significa. Faltou indicativo para pessoas leigas. Tutorial mais completo.    |
+
+---
+
+### 👤 Testador 2
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 20 anos |
+| Qual sua ocupação no Inteli? | Sistemas de Informação. |
+| Já possui alguma experiência prévia com jogos? | Já jogou bastante. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Conseguiu, com uma certa dificuldade. |
+|   Apresentou dificuldades?   | Um pouco na tela de dicas e na tela do fim do dia também. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim, o jogador apertou espaço todas as vezes para trocar de diálogos. |
+| Foi intuitivo o uso do cartão? | Sim, no Tutorial, o jogador entendeu a mecânica do cartão.  |
+| Foi intuitivo o uso do celular? | Sim, o jogador usou o celular, porém demorou um pouco para enteder que precisa clicar nos tópicos para funcionar, mas no final conseguiu sozinho. |
+| Foi intuitivo o uso do zoom? | Sim, o jogador conseguiu acessar a mecânica de zoom por conta própria. |
+| O jogador usou a tela de dicas? | Sim, antes de iniciar o jogo, o jogador foi ver a tela de dicas. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim. |
+| Foi intuitivo o planejamento financeiro? | Mais ou menos, o jogagor ficou meio perdido quando chegou até a tela do fim do dia, incluindo todas as telas. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Não, o usuário nem acessou essa tela do minigame. Tivemos que explicar pra ele como acessar e como jogar também. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Não, o jogador precisou de ajuda para ir para o próxima dia. |
+| O jogador acessa o celular outras vezes? | Sim, o jogador acessou o celular multiplas vezes para tomar sua decisão. |
+| O jogador identifica os pontos críticos nos dados? | Sim, ele usou os dados para responder as perguntas. |
+|   Que nota você da ao jogo?  | 9 |
+|   O que gostou no jogo?   | Em geral como um todo, gostou bastante da música e das instruções. |
+| Você acha que faltou algum som no jogo? | Não, ele gosotu bastante dos sons, e elogiou bem essa parte. |
+|   O que poderia melhorar no jogo?   | Tamanho das letras (as vezes borradas), e legendas para guiar melhor na parte da tela do fim do dia. |
+
+---
+
+### 👤 Testador 3
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 18 anos. |
+| Qual sua ocupação no Inteli? | Estudante. |
+| Já possui alguma experiência prévia com jogos? | Sim. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Teve um pouco de dificuldade no começo, pareceu meio confusa. |
+|   Apresentou dificuldades?   | Não, acertou todas as questões.  |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim, perfeitamente. |
+| Foi intuitivo o uso do cartão? | Foi bem intuitivo. |
+| Foi intuitivo o uso do celular? | Sim. |
+| Foi intuitivo o uso do zoom? | Foi bem intuitivo. |
+| O jogador usou a tela de dicas? | Não usou a tela de dicas - apenas.  |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim, usa os dados e o zoom varias vezes. |
+| Foi intuitivo o planejamento financeiro? | Sim. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Sim, parece que gostou. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Sim, de inicio não entendeu que o primeiro dia era o tutorial, tivemos que explicar. |
+| O jogador acessa o celular outras vezes? | Sim. |
+| O jogador identifica os pontos críticos nos dados? | Apenas no planejamento financeiro. |
+|   Que nota você da ao jogo?  | 9 |
+|   O que gostou no jogo?   | Achou bem interativo. |
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Não entendeu muito a questão do armário, tive que explicar para ela que seria um menu de minigames, algum feedback no final do dia. |
+
+---
+
+### 👤 Testador 4
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 18 anos. |
+| Qual sua ocupação no Inteli? | Engenharia de Computação. |
+| Já possui alguma experiência prévia com jogos? | Sim. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Sim, avançou nos dias por conta própria. |
+|   Apresentou dificuldades?   | Um pouco mais na tela do fim do dia. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim, o jogador apertou o espaço para avançar nos diálogos.  |
+| Foi intuitivo o uso do cartão? | Sim, bem intuitivo. |
+| Foi intuitivo o uso do celular? | Não muito, o jogador não usou o celular para guia. |
+| Foi intuitivo o uso do zoom? | Sim, o jogador entendeu a mecânica do zoom bem no inicio. |
+| O jogador usou a tela de dicas? | Acessou a tela de dicas logo antes de começar o jogo. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim. |
+| Foi intuitivo o planejamento financeiro? | Sim. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Não acessou o Minigame, apenas após nós falarmos. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Sim, o jogador utilizou o calendário para ir ao próximo dia. |
+| O jogador acessa o celular outras vezes? | Não. |
+| O jogador identifica os pontos críticos nos dados? | Sim. |
+|   Que nota você da ao jogo?  | 8 |
+|   O que gostou no jogo?   | Gostou do visual. |
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Melhorar os interativos para deixar mais intuitivos, tipo o minigame. |
+
+---
+
+### 👤 Testador 5
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 18 |
+| Qual sua ocupação no Inteli? | Engenharia de Software. |
+| Já possui alguma experiência prévia com jogos? | Bastante, todos os jogos. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Sim. |
+|   Apresentou dificuldades?   | Não. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim. |
+| Foi intuitivo o uso do cartão? | Sim. |
+| Foi intuitivo o uso do celular? | Sim. |
+| Foi intuitivo o uso do zoom? | Sim. |
+| O jogador usou a tela de dicas? | Sim. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim. |
+| Foi intuitivo o planejamento financeiro? | Não. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Não. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Sim. |
+| O jogador acessa o celular outras vezes? | Sim, ele consultou bastante, mas faltou sanar a opção de parcelamento e compreender erros tipo a do papers please mesmo. |
+| O jogador identifica os pontos críticos nos dados? | Sim, porém falta algumas informações para ele ser guiado durante o jogo. Pré pago e outros diálogos parecem estar mal elaborados. |
+|   Que nota você da ao jogo?  | 9 |
+|   O que gostou no jogo?   | Mecânica de passar o cartão e aparecer os dados, celular como guia foi legal. Barulho cutscene. |
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Questão do espaço passar o diálogo, mas com celular na frente. |
+
+---
+
+### 👤 Testador 6
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 19 |
+| Qual sua ocupação no Inteli? | Engenharia da Computação. |
+| Já possui alguma experiência prévia com jogos? | bastante - fps e simulacao. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Apresentou alguns erros durante a gameplay. |
+|   Apresentou dificuldades?   | Não muita. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim, bem intuitivo. |
+| Foi intuitivo o uso do cartão? | Sim. |
+| Foi intuitivo o uso do celular? | Sim, clicou em todos os conceitos. |
+| Foi intuitivo o uso do zoom? | Mais ou menos, demorou pra entender que precisa clicar para poder tomar a decisão. |
+| O jogador usou a tela de dicas? | Sim, na tela inicial. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Mais ou menos, demorou pra entender que precisa do zoom para tomar a decisão. |
+| Foi intuitivo o planejamento financeiro? | Travou. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Sim. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Sim. |
+| O jogador acessa o celular outras vezes? | Não. |
+| O jogador identifica os pontos críticos nos dados? | Cometeu alguns erros, mas entendeu o conceito. |
+|   Que nota você da ao jogo?  | 8 |
+|   O que gostou no jogo?   | Mecânica principal de análise e aprovação ou reprovação. |
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Salvar em local host para voltar de onde bugou, minigame muito fácil. |
+
+---
+
+### 👤 Testador 7
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 18 |
+| Qual sua ocupação no Inteli? | Estudante de Sistemas de Informação. |
+| Já possui alguma experiência prévia com jogos? | Não. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Sim. |
+|   Apresentou dificuldades?   | Tela de fim do dia - não sabia o que fazer. Clicou no calendário e voltou para o dia 1. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim. |
+| Foi intuitivo o uso do cartão? | Foi. |
+| Foi intuitivo o uso do celular? | Mais ou menos. Ela clicou no celular, mas não entendeu que era um espaço de dicas. |
+| Foi intuitivo o uso do zoom? | Foi. |
+| O jogador usou a tela de dicas? | Não. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Foi. |
+| Foi intuitivo o planejamento financeiro? | Ela não entendeu.  |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Não entendeu como chegar lá - deveríamos sinalizar para mostrar. |
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Foi. |
+| O jogador acessa o celular outras vezes? | Não. |
+| O jogador identifica os pontos críticos nos dados? | Não. |
+|   Que nota você da ao jogo?  | 9 |
+|   O que gostou no jogo?   | O minigame e arrastar o cartão.|
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Alguma sinalização no fim do dia. Falando o que cada elemento representa. |
+---
+
+### 👤 Testador 8
+
+| Questão | Resposta |
+|--------|----------|
+| Qual a sua idade? | 51 |
+| Qual sua ocupação no Inteli? | Professora de computação. |
+| Já possui alguma experiência prévia com jogos? | Jogos mais antigos estilo tetris. |
+| Conseguiu iniciar o jogo? | Sim. |
+|   Conseguiu progredir no jogo?   | Entendeu a mecânica de espaco para pular os diálogos. |
+|   Apresentou dificuldades?   | No primeiro teste, não foi intuitivo o arraste do cartão. |
+| O jogador entendeu que tem que apertar espaço para avançar nos diálogos? | Sim, foi um processo construído, mas totalmente intuitivo. |
+| Foi intuitivo o uso do cartão? | Sim, é um processo bem construído e, como é uma atividade que se repete bastante, os jogadores constroem memória muscular. |
+| Foi intuitivo o uso do celular? | Muitos jogadores estão clicando no dados e indo para o celular, e necessário arrumar a hitbox. |
+| Foi intuitivo o uso do zoom? | Sim. |
+| O jogador usou a tela de dicas? | Nao usou a livro. |
+| Foi intuitivo o jogador acessar os dados e fazer sua decisão? | Sim. |
+| Foi intuitivo o planejamento financeiro? | Mais ou menos, os players veem os dados mas não tem um sentimento de profundidade. |
+| Foi intuitivo o uso do mini game para desconto do planejamento financeiro? | Não.|
+| Foi intuitivo acessar o calendário para ir para o próximo dia? | Sim. |
+| O jogador acessa o celular outras vezes? | Não, ela explorou tudo de começo. |
+| O jogador identifica os pontos críticos nos dados? | Sim |
+|   Que nota você da ao jogo?  | 8 |
+|   O que gostou no jogo?   | Gostou das cenas, cenário legal, criativos com os desafios, ensinar sobre momentos de pagar a vista e parcelado. |
+| Você acha que faltou algum som no jogo? | Não. |
+|   O que poderia melhorar no jogo?   | Sair logo no primeiro dia, questão visual do sim e não do feedback, tem que retirar, os players acham que é um botão, questão de mais user experience para o armário e minigames, melhorar botão de voltar no minigame. Questão de acerto nos primeiros dialogos. |
+
+---
+## 5.2.1.2  Registros de testes externos (Testes com público-alvo)
+
+*O grupo realizou alguns testes externos com pessoas de diferentes faixas etárias, para que fosse obtido um resultado mais abrangente.*
+
+### 👤 Testador 1
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino. |
+| Em qual etapa educacional você se encontra? | Ensino Superior. |
+| Com qual frequência você joga videogames? | Jogo ao menos uma vez por semana. |
+| O jogo foi muito frustrante. | Discordou totalmente. |
+| O jogo foi muito confuso. | Discordou totalmente. |
+| O jogo foi muito irritante. | Discordou totalmente. |
+| O jogo foi muito entediante. | Discordou totalmente. |
+| O jogo é muito divertido. | Concordo parcialmente. |
+| O jogo foi muito intuitivo. | Concordo totalmente. |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente. |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo totalmente. |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente. |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo parcialmente. |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente. |
+| O que você mais gostou no jogo? | Ele te ensina com exemplos que acontecem na vida real. |
+| O que você menos gostou no jogo? | Falta de uma escrita "espaço para pular" no canto de todo card pulável, visto que fiquei preso em uma etapa e não tinha entendido que deveria pular para continuar. Parece que entrei em looping do dia 1 a partir do que seria o dia 3. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Só na parte que não sabia que deveria pular a fala. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Acredito que a explicação quando o jogador erra poderia ser mais clara, poderia explicar melhor por que ele está errado e por que o certo está certo. |
+
+---
+
+### 👤 Testador 2
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 50 + |
+| Qual o seu gênero? | Feminino |
+| Em qual etapa educacional você se encontra? | Pós-graduada. |
+| Com qual frequência você joga videogames? | Nunca jogo |
+| O jogo foi muito frustrante. | Não concordou nem discordou |
+| O jogo foi muito confuso. | Concordo parcialmente |
+| O jogo foi muito irritante. | Concordo parcialmente |
+| O jogo foi muito entediante. | Concordo parcialmente |
+| O jogo é muito divertido. | Não concordou nem discordou |
+| O jogo foi muito intuitivo. | Discordou totalmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Concordo parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Discordou parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou parcialmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Discordou parcialmente |
+| O que você mais gostou no jogo? | A ideia central sobre endividamento. |
+| O que você menos gostou no jogo? | A tela onde tem uma mesa com armário. Não entendi por que o armário leva para um supermercado. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Eu não consegui finalizar, não entendi minha pontuação. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Precisa ser mais intuitivo, sem dúvidas na jornada do jogo. |
+
+---
+
+### 👤 Testador 3
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 26 - 50 |
+| Qual o seu gênero? | Feminino |
+| Em qual etapa educacional você se encontra? | Já terminei. |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Discordou parcialmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Não concordou nem discordou |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Não concordou nem discordou |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Não concordou nem discordou |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo parcialmente |
+| O que você mais gostou no jogo? | Do minijogo. |
+| O que você menos gostou no jogo? | Muitos diálogos. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Instruções talvez mais evidentes. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Parabéns, o jogo ficou incrível! |
+
+---
+
+### 👤 Testador 4
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Não concordou nem discordou |
+| O jogo foi muito confuso. | Discordou totalmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Não concordou nem discordou |
+| O jogo foi muito intuitivo. | Concordo parcialmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo totalmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou totalmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | A parte de análise. |
+| O que você menos gostou no jogo? | A parte de ir para casa. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Sim, o jogo tem bastante problema rodando. Travou algumas vezes, demorou para iniciar e tive que parar no meio porque parou de rodar. Fora isso, a parte de análise financeira é bem legal. |
+
+---
+
+### 👤 Testador 5
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo ao menos uma vez por mês |
+| O jogo foi muito frustrante. | Discordou parcialmente |
+| O jogo foi muito confuso. | Não concordou nem discordou |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou parcialmente |
+| O jogo é muito divertido. | Não concordou nem discordou |
+| O jogo foi muito intuitivo. | Discordou parcialmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Não concordou nem discordou |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Não concordou nem discordou |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Não concordou nem discordou |
+| O que você mais gostou no jogo? | O objetivo principal. |
+| O que você menos gostou no jogo? | Confusão em algumas telas. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | A do monitor. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | O jogo está bom. |
+
+---
+
+### 👤 Testador 6
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Feminino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Nunca jogo |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Discordou totalmente |
+| O jogo foi muito intuitivo. | Discordou parcialmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou totalmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Não concordou nem discordou |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Design. |
+| O que você menos gostou no jogo? | Nada.  |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Parabéns pelo trabalho desenvolvido.  |
+
+---
+
+### 👤 Testador 7
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 15 - 17 |
+| Qual o seu gênero? | Feminino |
+| Em qual etapa educacional você se encontra? | Ensino Médio |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou totalmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou parcialmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Design e a ideia de pôr o jogo do carrinho. |
+| O que você menos gostou no jogo? | Em determinado momento, senti falta de instruções no jogo (expliquei nas próximas perguntas). |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Sim, ao finalizar o tutorial, fiquei confusa em como começar um novo dia. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Achei o jogo legal e bem detalhado, mas depois que a parte do tutorial acaba, seria interessante colocar uma instrução para o jogador saber que, para iniciar um novo dia, precisa clicar no calendário e no botão verde dentro dele. |
+
+---
+
+### 👤 Testador 8
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou parcialmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Não concordou nem discordou |
+| O jogo é muito divertido. | Não concordou nem discordou |
+| O jogo foi muito intuitivo. | Concordo parcialmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Discordou parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo parcialmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | O design do jogo. |
+| O que você menos gostou no jogo? | No celular, fica cortado. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Não. |
+
+---
+
+### 👤 Testador 9
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 15 - 17 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou parcialmente |
+| O jogo foi muito confuso. | Discordou totalmente |
+| O jogo foi muito irritante. | Não concordou nem discordou |
+| O jogo foi muito entediante. | Não concordou nem discordou |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Concordo totalmente |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Não concordou nem discordou |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo totalmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Arremessar comida no carrinho de compras. |
+| O que você menos gostou no jogo? | Arte. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não, e talvez isso seja um problema. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Alguns efeitos sonoros são desnecessariamente altos; a presença de uma única trilha sonora é extremamente enjoativa; erro de continuidade com a transição do quarto (noite) para o mercado (manhã) (e por que um armário é a transição?); softlock ao usar o monitor e tentar fechar a tela antes de a animação terminar; o uso excessivo do Gemini deixa o jogo muito esquisito. |
+
+---
+
+### 👤 Testador 10
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Nunca jogo |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo totalmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Não concordou nem discordou |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou totalmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | O ganho de salário baseado no acerto ou não da decisão. |
+| O que você menos gostou no jogo? | Nada. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Saber os momentos de clicar na tecla de espaço para avançar o jogo e as falas. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Achei o jogo legal, muito top! 🚀 |
+
+---
+
+### 👤 Testador 11
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Médio |
+| Com qual frequência você joga videogames? | Jogo ao menos uma vez por semana |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou totalmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Acredito que a temática dele. Me interesso pela área de Consultoria. |
+| O que você menos gostou no jogo? | Gostei bastante do jogo. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Apenas parabenizar o grupo! |
+
+---
+
+### 👤 Testador 12
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 15 - 17 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou totalmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou parcialmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou totalmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou parcialmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Eu gostei dos elementos interagíveis do jogo. Deixou bem dinâmico. |
+| O que você menos gostou no jogo? | Gramática (falta de acentuação, pontuação, letras maiúsculas, etc.). |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não.  |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Ajustar a gramática, atualizar o tutorial com fotos recentes, tirar a lupa que não existe e arrumar o alinhamento de assets. |
+
+---
+
+### 👤 Testador 13
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 15 - 17 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo três vezes por semana ou mais |
+| O jogo foi muito frustrante. | Discordou parcialmente |
+| O jogo foi muito confuso. | Discordou totalmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Concordo parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Concordo totalmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Discordou parcialmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | Gostei muito das mecânicas do jogo, é uma maneira bastante eficiente de ensinar sobre educação financeira com o jogo parecendo Papers, Please. |
+| O que você menos gostou no jogo? | Não gostei do design do jogo, parece muito com IA, e além disso, algumas regras são confusas, e algumas telas não se encaixam com a arte do jogo. |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | Não. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Parabéns pelo projeto, foram feitas muitas dinâmicas diferentes em um curto período de tempo, porém as artes poderiam ser mais bem-feitas. |
+
+---
+
+### 👤 Testador 14
+
+| Questão | Resposta |
+|--------|----------|
+| Concordância | Declaro que entendi os objetivos, riscos e benefícios de minha participação na pesquisa, e que concordo em participar. |
+| Qual a sua faixa etária? | 18 - 25 |
+| Qual o seu gênero? | Masculino |
+| Em qual etapa educacional você se encontra? | Ensino Superior |
+| Com qual frequência você joga videogames? | Jogo ao menos uma vez por semana |
+| O jogo foi muito frustrante. | Discordou parcialmente |
+| O jogo foi muito confuso. | Discordou parcialmente |
+| O jogo foi muito irritante. | Discordou totalmente |
+| O jogo foi muito entediante. | Discordou totalmente |
+| O jogo é muito divertido. | Concordo parcialmente |
+| O jogo foi muito intuitivo. | Não concordou nem discordou |
+| Achou as regras (informações que determinam o que posso ou não fazer no jogo) confusas | Discordou parcialmente |
+| Achou o objetivo (aquilo que o jogo espera que eu cumpra, como objetivo final ou desafio) claro | Discordou parcialmente |
+| As mecânicas (uso de teclas e comandos para desempenhar ações no jogo) são muito confusas | Discordou parcialmente |
+| Entendi como utilizar as funções da tela do fim do dia facilmente | Concordo totalmente |
+| Entendi facilmente como funciona a tela de dados do cliente | Concordo totalmente |
+| O que você mais gostou no jogo? | A interação cliente-consultor. |
+| O que você menos gostou no jogo? | Nada |
+| Sentiu dificuldade em alguma parte do jogo? Se sim, qual? | As instruções. |
+| Gostaria de deixar mais algum comentário ou sugestão para o grupo? | Não. |
+
+---
+### 5.2.1.3 Análise das respostas e principais conclusões
+
+- A análise dos testes de jogabilidade, tanto internos quanto externos, permitiu identificar padrões consistentes no comportamento dos jogadores, evidenciando pontos fortes e limitações relacionadas à usabilidade, clareza das mecânicas e experiência geral.
+
+- De forma geral, observou-se uma recepção positiva em relação à proposta do jogo e às suas mecânicas principais:
+  - Dinâmica de análise e tomada de decisão bem avaliada
+  - Interação com o cartão considerada intuitiva
+  - Uso do celular como ferramenta de apoio valorizado pelos jogadores
+  - Minigames e situações do cotidiano contribuíram para o engajamento e caráter educativo
+
+- Foram identificadas dificuldades recorrentes relacionadas à compreensão das instruções e progressão no jogo:
+  - Jogadores não perceberam imediatamente como avançar nos diálogos
+  - Falta de clareza sobre ações necessárias em determinadas etapas
+  - Interrupções no fluxo de jogo devido à incerteza sobre o que fazer
+
+- A etapa de fim do dia se destacou como principal ponto de dificuldade:
+  - Dúvidas sobre o funcionamento da tela
+  - Dificuldade em interpretar os elementos disponíveis
+  - Incerteza sobre como avançar para o próximo dia
+  - Indícios de problemas na organização visual e clareza das interações
+
+- Foram observadas limitações no entendimento das decisões tomadas:
+  - Jogadores conseguiam executar ações, mas nem sempre compreendiam os motivos de acerto ou erro
+  - Impacto direto na assimilação dos conceitos financeiros propostos
+
+- A interface apresentou pontos de atenção relacionados à usabilidade:
+  - Dificuldades na leitura de textos (legibilidade)
+  - Problemas na identificação de áreas interativas
+  - Navegação pouco clara entre diferentes telas
+
+- Observou-se diferença significativa entre perfis de jogadores:
+  - Jogadores experientes se adaptaram mais rapidamente às mecânicas
+  - Jogadores com pouca ou nenhuma experiência apresentaram maior dificuldade na compreensão e progressão
+
+- Foram identificados problemas técnicos pontuais:
+  - Falhas de funcionamento
+  - Comportamentos inesperados em determinadas interações
+  - Impacto na fluidez da experiência em alguns casos
+
+- De modo geral, conclui-se que:
+  - O jogo possui uma proposta clara e mecânicas engajantes
+  - Ainda apresenta limitações na clareza das interações
+  - Há dificuldades na compreensão de etapas específicas
+  - A experiência de navegação pode ser aprimorada
+
 
 ### 5.2.2 Melhorias
 
-Com base nos testes realizados, as melhorias priorizadas são:
+- Com base nos testes de jogabilidade, a equipe realizou ajustes e definiu melhorias futuras com foco em usabilidade, clareza das interações e experiência do jogador.
 
-- Ajustar a responsividade dos controles do personagem (reduzir sensação de atraso entre input e resposta).
-- Revisar configurações de input (teclas/controles) e timing de animações para melhorar a sensação de controle.
-- Continuar o refinamento de UX/UI (clareza de botões, feedbacks e legibilidade) a partir de novos playtests.
+- Ajustes já implementados:
+  - Reformulação da tela de fim do dia:
+    - Melhor organização visual
+    - Maior clareza dos elementos interativos
+    - Melhor compreensão das ações disponíveis
+  - Correção da mecânica do calendário:
+    - Eliminação de bugs relacionados à progressão de dias
+    - Maior estabilidade no fluxo do jogo
+  - Revisão do design dos personagens:
+    - Redução do uso excessivo de elementos gerados por IA
+    - Maior consistência e identidade visual
+
+- Melhorias planejadas:
+
+  - Aumento da intuitividade do jogo:
+    - Criação de uma etapa específica para explicar a tela de fim do dia
+    - Introdução de instruções mais claras ao longo da experiência (ex: progressão de diálogos e navegação)
+
+  - Aprimoramento do feedback ao jogador:
+    - Explicações mais claras sobre acertos e erros
+    - Maior conexão entre decisões e conceitos financeiros
+
+  - Expansão de conteúdo:
+    - Inclusão de novos minigames na etapa de fim do dia
+    - Aumento da variedade de interações
+
+  - Revisão da interface do usuário (UI):
+    - Melhorias de legibilidade de textos
+    - Ajustes na organização visual
+    - Correções de responsividade e alinhamento de elementos
+
+  - Reformulação visual:
+    - Atualização de cutscenes
+    - Melhoria da tela de resultado do dia
+    - Maior consistência estética geral
+
+  - Novas funcionalidades:
+    - Implementação de finais alternativos, baseados no desempenho do jogador
+    - Criação de um sistema de conquistas para reforçar engajamento e progressão
+
+  - Melhorias sonoras:
+    - Revisão da trilha sonora para reduzir repetição
+    - Ajuste de volume e qualidade dos efeitos sonoros
+
+  - Sistema de recompensa:
+    - Implementação de um cupom do programa Mastercard Surpreenda ao final do jogo
+    - Incentivo à conclusão da experiência e conexão com o mundo real
 
 <a id="c6"></a>
 # 6. Conclusões e trabalhos futuros (sprint 5)
