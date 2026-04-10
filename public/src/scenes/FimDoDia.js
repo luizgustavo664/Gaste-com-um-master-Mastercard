@@ -278,9 +278,19 @@ export default class FimDoDia extends Phaser.Scene {
         const closeFinancePanel = () => {
             if (!financeState.open) return;
             financeState.open = false;
+            overlay.disableInteractive();
+            if (painel.disableInteractive) {
+                painel.disableInteractive();
+            }
+
             delayedCalls.forEach((call) => call.remove());
             financeState.keyboardHandler && this.input.keyboard.off('keydown-SPACE', financeState.keyboardHandler);
-            [overlay, painel, totalText, ...textItems.map((item) => item.txt)].forEach((obj) => obj?.destroy());
+            [overlay, painel, totalText, ...textItems.map((item) => item.txt)].forEach((obj) => {
+                if (obj) {
+                    this.tweens.killTweensOf(obj);
+                    obj.destroy();
+                }
+            });
         };
 
         // Mostra todos os valores de uma vez quando o jogador pressiona SPACE.

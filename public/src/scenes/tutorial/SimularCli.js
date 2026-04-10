@@ -225,7 +225,7 @@ export default class SimularCli extends Phaser.Scene {
         }
 
         const resultado = GameState.registrarEscolha(opcaoSelecionada);
-        const proximaCena = resultado?.acertou ? 'feedbackBom' : 'feedbackRuim';
+        const proximaCena = resultado?.acertou ? 'FeedbackBom' : 'feedbackRuim';
         const dataCena = { npc: this.npcKey };
 
         if (!this.barraProgresso) {
