@@ -1975,16 +1975,40 @@ As telas de parabéns e de game over finalizam o jogo e retornam o jogador ao me
 
 Casos de teste são descrições organizadas de situações usadas para verificar se um sistema está funcionando corretamente. Eles definem uma condição inicial, uma ação a ser realizada e o resultado esperado, garantindo que cada funcionalidade cumpra o planejado e ajudando a identificar possíveis erros antes da versão final do jogo.
 
-| # | Pré-condição | Descrição do teste | Pós-condição |
-|---|-------------|-------------------|--------------|
-| 1 | Jogo na tela inicial | Testar o botão de configurações | Jogo deve transicionar para a tela “em desenvolvimento” |
-| 2 | Jogo na tela “em desenvolvimento” | Clicar no botão “Voltar” | Jogo deve retornar para a tela inicial |
-| 3 | Jogo na tela inicial | Testar o botão “Jogar” | Jogo deve iniciar a cutscene |
-| 4 | Cutscene em execução | Testar botão de pular cutscene | Jogo deve avançar diretamente para a tela de tutorial, iniciando as explicações das mecânicas |
-| 5 | Tela de análise do cliente aberta | Arrastar o cartão até a maquininha | Deve abrir um pop-up com dados financeiros do cliente e opções de decisão |
-| 6 | Tela de análise do cliente aberta | Testar a mecânica de zoom | O sistema deve ampliar as informações financeiras do cliente |
-| 7 | Tela em modo de zoom | Clicar fora da área ampliada | O sistema deve retornar à visualização normal da tela |
-| 8 | Tela de decisão ativa | Testar botão de aprovação/reprovação | O sistema deve exibir feedback indicando se a decisão foi correta ou incorreta |
+| # | Pré-condição | Descrição do teste | Pós condição |
+|---|--------------|--------------------|--------------|
+| 1 | Posicionar o jogo na tela de abertura | Testar o botão de configurações | Jogo deve transicionar para a tela “em desenvolvimento” |
+| 2 | Jogo deve estar posicionado na tela de desenvolvimento | Clicar no botão “Voltar” da tela de desenvolvimento para ver se está funcional | Jogo deve voltar para a tela inicial |
+| 3 | Jogo posicionado na tela inicial | Testar botão “Dicas” para ver se é funcional | Deve ir para a tela das dicas do jogo |
+| 4 | Tela de “Dicas” deve estar posicionada | Testar cada botão diferente: “celular", “lupa”, “aprovar/reprovar”, “arraste”, “zoom” para ver se todos são funcionais | Tela de transacionar entre as diferentes mecânicas, mostrando as dicas de cada uma delas respectivamente |
+| 5 | Jogo deve estar posicionado na tela “Dicas” | Testar botão “Voltar” da tela “Dicas” | Tela deve voltar ao menu inicial |
+| 6 | Posicionar jogo na tela inicial novamente | Ver se botão “Jogar” está completamente funcional | Jogo deve iniciar a cutscene |
+| 7 | Cutscene deve estar em execução | Testar botão de pular cutscene | Jogo deve ir para uma tela preta, com explicações da mecânica da tecla “espaço para avançar nos diálogos” e logo em seguida iniciar o tutorial |
+| 8 | Posicionar na tela inicial do tutorial | Testar se a tecla “espaço” está pulando os diálogos do NPC | Jogo deve transacionar entre diálogos até chegar na tela de análise do cliente |
+| 9 | Deve estar na tela de analisar a proposta do cliente | Testar o arraste do cartão para a maquininha do cenário da tela | Aparecer uma tela pop-up com descrições financeiras do cliente e uma opção de aprovar ou reprovar o gasto |
+| 10 | Tela posicionada no tutorial com as informações do cliente e o celular do lado | Testar o celular para ver se e funcional | Celular deve dar um zoom aparecendo os quatro conceitos diferentes “Débito”, “Crédito", “Pré-pago” e “juros” |
+| 11 | Tela posicionada no zoom do celular | Testar cada uns dos botões: “Débito”, “Crédito", “Pré-pago” e “Juros” | Celular deve ir para o canto esquerdo na tela e no meio aparecer explicações de cada conceito respectivamente |
+| 12 | Tela posicionada no zoom do celular | Testar se quando clicar fora do celular é funcional | Jogo deve voltar para a tela de análise do NPC |
+| 13 | Tela posicionada com as informações do cliente e uma opção de aprovação ou não | Testar se o botão de aprovação está funcional | Caso seja a decisão correta ou incorreta, o NPC deve avisar através de diálogo e a barra de progresso deve subir (se for certo) ou não (se for errada). A tela deveria fazer uma transição para a tela “Resumo do Tutorial” |
+| 14 | Jogo posicionado na tela “Resumo do Tutorial” | Testar botão “Continuar” | Jogo assim deve seguir para a tela “Fim do Dia” |
+| 15 | Jogo na tela “Fim do dia” | Ver se o hover de cada item está funcional: “Monitor”, “Calendário”, "Livro” e “Armário” | Quando passar em cima, o hover de cada um desse itens deve ativar |
+| 16 | Jogo na tela “Fim do dia” | Testar o “Livro” para ver se está funcionando ao clicar | Jogo deve ir diretamente para a tela “Dicas” novamente |
+| 17 | Jogo deve estar posicionado na tela “Dicas” | Testar botão “Voltar” da tela “Dicas” | Tela deve voltar ao “Fim do Dia” |
+| 18 | Jogo na tela “Fim do dia” | Testar o “Armário” para ver se está funcionando ao clicar | Jogo deve assim abrir a tela do Minigame |
+| 19 | Tela deve estar dentro do Minigame | Clicar a tecla “espaço” para ver se está funcional | O jogo deve fazer a animação do Minigame e o produto deve acertar ou não o carrinho de compras dependendo do lance do usuário. Esse processo será repetido quatro vezes e assim um pop-up do desconto que o usuário ganha ao jogar deve aparecer com um botão com o ícone home |
+| 20 | Tela deve estar no Minigame com a tela de pop-up aberta | Clicar no ícone home azul e ver se está funcional | Jogo, assim, deve tracionar de volta para a tela “Fim do Dia” |
+| 21 | Jogo na tela “Fim do dia” | Testar o “Monitor” para ver se está funcionando ao clicar | Tela transicionar para o “Planejamento Financeiro” onde o usuário consegue ver seus gastos mensais |
+| 22 | Tela do “Planejamento Financeiro” aberta | Testar clicar fora dessa tela | Jogo deve voltar a tela “Fim do Dia” |
+| 23 | Jogo na tela “Fim do dia” | Testar o “Calendário” para ver se está funcionando ao clicar | Um zoom do calendário deveria acontecer |
+| 24 | Jogo no zoom do calendário | Clicar no ícone de uma bola verde e ver se e funcional | Tela transicionar para uma tela preta com instruções de que iniciara o primeiro dia do usuário, e logo em seguida, ir para o começo desse dia com o cliente |
+| 25 | Jogo na tela com o cliente “Marcos” | Testar se todos elementos estão funcionais (celular, zoom, arraste do cartão), e depois clicar em reprovação ou aprovação do problema | NPC deve fazer uma explicação do porque esta correto ou não e assim a tela deve tracionar para o próximo NPC: Jessica |
+| 26 | Jogo na tela com o cliente “Jéssica” | Testar se todos elementos estão funcionais (celular, zoom, arraste do cartão), e depois clicar em reprovação ou aprovação do problema | NPC deve fazer uma explicação do porque esta correto ou não e assim a tela deve tracionar para o próximo NPC |
+| 27 | Jogo na tela com o próximo NPC | Testar se todos elementos estão funcionais (celular, zoom, arraste do cartão), e depois clicar em reprovação ou aprovação do problema | NPC deve fazer uma explicação do porque esta correto ou não e assim a tela deve tracionar para a tela de resumo do dia e em seguida para o Fim do Dia |
+| 28 | Jogo na tela “Fim do dia” | Testar o “Calendário” para ver se está funcionando ao clicar | Um zoom do calendário deveria acontecer |
+| 29 | Jogo no zoom do calendário | Clicar no ícone de uma bola roxa e ver se e funcional | Tela transicionar para uma tela preta com instruções de que iniciara o segundo dia do usuário, e logo em seguida, ir para o começo desse dia com o cliente |
+| 30 | Jogo na tela com os clientes | Testar para ver se todos os NPCs estão funcionais | Ao final, tela deve ir para o Resumo do dia |
+| 31 | Tela no Resumo do dia | Clicar em botão “continuar” | Tela de Game Over deve aparecer com o botão "voltar” que leva para o início do jogo |
+
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
