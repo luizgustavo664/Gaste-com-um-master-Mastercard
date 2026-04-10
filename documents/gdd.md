@@ -1285,8 +1285,19 @@ No eixo X (MU), o valor de `vx` permanece constante em todos os frames, enquanto
 *Figura 3 — Saída do console durante um lançamento, exibindo os valores de posição e velocidade a cada frame.*
 
 ---
+### 3.8.5. Representação gráfica
+*Foi solicitado pelo professor responsável pelo Artefato que o grupo fizesse a representação gráfica de posição por tempo dos objetos dentro do minigame.*
+<img src="./assets/imagenssecao3/imagensseção3.8/grafico_x_tempo.png"> <br>
+Representação gráfica da posição por tempo dos objetos no eixo X
 
-### 3.8.5. Fonte
+<img src="./assets/imagenssecao3/imagensseção3.8/grafico_y_tempo.png"> <br>
+Representação gráfica da posição por tempo dos objetos no eixo Y
+Apesar da equação do movimento no eixo Y apresentar coeficiente positivo para o termo quadrático, a representação visual no jogo ocorre com o eixo Y invertido (crescendo para baixo), o que faz com que a trajetória aparente ser uma parábola voltada para baixo. Essa diferença ocorre devido à convenção gráfica utilizada no ambiente de desenvolvimento.
+
+
+
+
+### 3.8.6. Fonte
 
 HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecânica*. 10. ed. Rio de Janeiro: LTC, 2016. Capítulos 2 (Cinemática em uma dimensão) e 4 (Movimento em duas e três dimensões).
 
@@ -1968,36 +1979,16 @@ As telas de parabéns e de game over finalizam o jogo e retornam o jogador ao me
 <Img src="./assets/imagenssecao4/telaParabens2.png" width="50%">
 <Img src="./assets/imagenssecao4/telaParabens3.png" width="50%">
 
+#### Implementação de novos sons
+*Foram implementados novos sons no jogo para dar ao jogador mais sensação de imersão no universo proposto na gameplay*
+<img src="./assets/imagenssecao4/4.5/sons-novos.png"> <br>
+Preload dos novos sons para os botões, surgimento do elemento cartão, interação com os dados do cliente (som papel) e o som do celular que é reproduzido toda vez que o celular surge na tela.
+
+
 <a id="c5"></a>
-
-
-### 4.5.3. Correção de bugs
-
-Nesta sprint, foram corrigidos bugs deixados pela sprint passada.
-
-Um dos principais problemas ocorria ao clicar em um objeto com zoom e, simultaneamente, interagir com outro, causando falhas na visualização.
-
-Para solucionar isso, foi implementado um limitador em cada objeto com zoom. Agora, ao abrir um zoom, o usuário não pode interagir com outro até fechar o atual.
-
-### Objetos que possuem zoom
-
-<img src="./assets/imagenssecao4/bugs.png" width="50%">
-
-### Uma das soluções aplicadas
-
-<img src="./assets/imagenssecao4/exemplo.png" width="100%">
-
-A função responsável por impedir o zoom simultâneo é `handleSceneRequestZoomOpen`.
-
-- Em `celular.js`: `handleSceneRequestZoomOpen({ source } = {})`  
-- Em `ZoomOutsideToggle.js`: `handleSceneRequestZoomOpen({ source } = {})`
-
-Essa função é chamada quando algum zoom emite o evento `requestZoomOpen` na cena.  
-Se o evento vier de outra origem (`source !== this.zoomSource`) e o objeto já estiver ampliado, o zoom atual é fechado utilizando `zoomOut()`.
-
 # 5. Testes
 
-## 5.1. Casos de Teste (Sprints 2 a 4)
+## 5.1. Casos de Teste (Sprints 2 a 4) <!--revisado por luca-->
 
 Casos de teste são descrições organizadas de situações usadas para verificar se um sistema está funcionando corretamente. Eles definem uma condição inicial, uma ação a ser realizada e o resultado esperado, garantindo que cada funcionalidade cumpra o planejado e ajudando a identificar possíveis erros antes da versão final do jogo.
 
@@ -2742,7 +2733,7 @@ Casos de teste são descrições organizadas de situações usadas para verifica
     - Incentivo à conclusão da experiência e conexão com o mundo real
 
 <a id="c6"></a>
-# 6. Conclusões e trabalhos futuros (sprint 5) <!-- revisado por bento -->
+# 6. Conclusões e trabalhos futuros (sprint 5)
 
 O projeto **Gaste como um Master** demonstra atingir de forma consistente seu objetivo principal de promover educação financeira por meio da gamificação. A proposta se destaca ao inserir o jogador em situações simuladas inspiradas no cotidiano, exigindo análise de renda, gastos e uso de crédito. Esse formato contribui diretamente para o desenvolvimento do pensamento crítico e da tomada de decisão financeira, especialmente considerando o público-alvo com pouca experiência no tema. Além disso, o uso de feedback imediato após cada escolha reforça o aprendizado, pois permite ao jogador compreender as consequências de suas decisões dentro de um contexto prático. 
 
