@@ -717,7 +717,7 @@ O jogo possui duas principais locações que estruturam a experiência do jogado
 O escritório é o cenário onde ocorre a maior parte da jogabilidade. Nesse ambiente, o jogador permanece na mesa de trabalho do consultor enquanto diferentes clientes chegam para apresentar suas situações financeiras. A interação acontece por meio dos elementos presentes na interface do jogo, como fichas com informações financeiras dos NPCs, opções de diálogo e ferramentas de análise utilizadas para orientar as decisões.
 A segunda locação é a tela de Fim do Dia, que representa a casa do personagem após o expediente. Esse ambiente funciona como um espaço complementar ao escritório, no qual o jogador pode visualizar seu desempenho no trabalho e acessar elementos relacionados ao planejamento financeiro do consultor. Diferentes objetos presentes nesse cenário permitem acessar funcionalidades específicas do jogo, como o monitor, o calendário, o livro e o guarda-roupa.
 
-#### 3.3.1.1. Tela de Feedback (erros e acertos)
+#### 3.3.1.1. Tela de Feedback (erros e acertos) <!-- revisado por Bento-->
 
 Durante o expediente, o jogo apresenta uma Tela de Feedback responsável por informar ao jogador os erros e acertos do dia, reforçando o aprendizado a partir das decisões tomadas.
 
@@ -1943,7 +1943,7 @@ Os utilitários em `utils/` garantem a integridade lógica do sistema:
 <!-- revisado por Rafael R-->
 
 ## 4.5. Revisão do MVP (sprint 5)
-
+<!-- revisado por Bento-->
 ### 4.5.1. Restruturação do Projeto
 
 Durante o desenvolvimento, a estrutura inicial do projeto organizava o código-fonte (`src/`) por sprints, com pastas como `src/sprint03/`, `src/sprint04/`, etc. Essa abordagem, embora facilitasse o controle de versões durante o desenvolvimento, trouxe grandes dificuldades para o deploy via GitLab Pages. O principal problema era a incompatibilidade dos caminhos de assets e arquivos com o ambiente de produção web, onde os arquivos precisam estar acessíveis a partir da raiz do domínio.
@@ -1973,7 +1973,7 @@ As telas de parabéns e de game over finalizam o jogo e retornam o jogador ao me
 <Img src="./assets/imagenssecao4/telaGameover2.png" width="50%">
 <Img src="./assets/imagenssecao4/telaGameover3.png" width="50%">
 
-#### Tela de Parabéns
+#### Tela de Parabéns <!--revisado por bento-->
 
 <Img src="./assets/imagenssecao4/telaParabens1.png" width="50%">
 <Img src="./assets/imagenssecao4/telaParabens2.png" width="50%">
