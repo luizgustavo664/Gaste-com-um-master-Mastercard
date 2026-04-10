@@ -1312,11 +1312,11 @@ No eixo X (MU), o valor de `vx` permanece constante em todos os frames, enquanto
 
 ---
 ### 3.8.5. Representação gráfica de posição por tempo dos objetos
-*Foi solicitado pelo professor responsável pelo Artefato que o grupo fizesse a representação gráfica dos objetos do jogo seguindo a física e dados implementados no minigame*
+*Foi solicitado pelo professor responsável pelo Artefato que o grupo fizesse a representação gráfica dos objetos do jogo seguindo a física e dados implementados no minigame* <br>
 <img src="./assets/imagenssecao3/grafico_x_tempo.png"> <br>
-Representação gráfica de posição por tempo do objeto no eixo X 
+Representação gráfica de posição por tempo do objeto no eixo X <br> 
 <img src="./assets/imagenssecao3/grafico_y_tempo.png"> <br>
-Representação gráfica de posição por tempo do objeto no eixo Y 
+Representação gráfica de posição por tempo do objeto no eixo Y <br>
 Apesar da equação do movimento no eixo Y apresentar coeficiente positivo para o termo quadrático, a representação visual no jogo ocorre com o eixo Y invertido (crescendo para baixo), o que faz com que a trajetória aparente ser uma parábola voltada para baixo. Essa diferença ocorre devido à convenção gráfica utilizada no ambiente de desenvolvimento.
 
 ### 3.8.6. Fonte
