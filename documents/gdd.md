@@ -2716,7 +2716,7 @@ Casos de teste são descrições organizadas de situações usadas para verifica
     - Incentivo à conclusão da experiência e conexão com o mundo real
 
 <a id="c6"></a>
-# 6. Conclusões e trabalhos futuros (sprint 5)
+# 6. Conclusões e trabalhos futuros (sprint 5) <!-- revisado por bento -->
 
 O projeto **Gaste como um Master** demonstra atingir de forma consistente seu objetivo principal de promover educação financeira por meio da gamificação. A proposta se destaca ao inserir o jogador em situações simuladas inspiradas no cotidiano, exigindo análise de renda, gastos e uso de crédito. Esse formato contribui diretamente para o desenvolvimento do pensamento crítico e da tomada de decisão financeira, especialmente considerando o público-alvo com pouca experiência no tema. Além disso, o uso de feedback imediato após cada escolha reforça o aprendizado, pois permite ao jogador compreender as consequências de suas decisões dentro de um contexto prático. 
 
