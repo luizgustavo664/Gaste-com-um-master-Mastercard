@@ -3,6 +3,7 @@ import Draggable from '../../objects/Draggable.js';
 import { createBaseScene, createUserProgressBar } from '../../utils/sceneHelpers.js';
 import ZoomableImageComponent from '../../objects/ZoomOutsideToggle.js';
 import Celular from '../../objects/celular.js';
+import NpcData from '../../utils/NpcData.js';
 
 // Tutorial: ensina o jogador a arrastar o cartao ate a maquininha, abrir/fechar o zoom
 // dos dados do cliente e, por fim, escolher aprovar (verde) ou rejeitar (vermelho).
@@ -11,11 +12,25 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         super({ key: 'EmoBotoesTutorial' });
     }
 
+    init(data = {}) {
+        const npcKey = data.npc || data.npcId || 'dante';
+        this.npcKey = npcKey;
+
+        const npcPorChave = NpcData[npcKey];
+        const npcPorObjeto = data.npcDados;
+        this.npcDados = npcPorObjeto || npcPorChave || NpcData.katia || NpcData.dante;
+
+        // Defaults para manter compatibilidade com NPCs incompletos.
+        this.npcDados.spriteCliente = this.npcDados.spriteCliente || 'katianpc';
+        this.npcDados.imagemDados = this.npcDados.imagemDados || 'quadroDados';
+        this.npcDados.escalaNPC = this.npcDados.escalaNPC || 4.0;
+    }
+
     preload() {
         // Assets comuns carregados em Boot.js.
         // Esta cena só usa assets já disponíveis no cache.
-        if (!this.textures.exists('npcEmo')) {
-            this.load.image('npcEmo', 'assets/images/npcs/katiaNpc.png');
+        if (!this.textures.exists('katianpc')) {
+            this.load.image('katianpc', 'assets/images/npcs/katiaNpc.png');
         }
 
     }
@@ -28,18 +43,18 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         this.quadroAberto = false;
 
         this.criarCenario();
-        this.criarNPC();
         this.criarUI();
         this.iniciarDialogo();
 
     }
 
     criarCenario() {
-        createBaseScene(this, { spriteCliente: 'npcEmo', escalaNPC: 4.0 });
+        createBaseScene(this, {
+            spriteCliente: this.npcDados.spriteCliente,
+            escalaNPC: this.npcDados.escalaNPC
+        });
         this.maquininha = this.add.image(115, 790, 'maquininha').setScale(0.09);
     }
-
-    criarNPC() {}
 
     criarUI() {
         const { width, height } = this.scale;
@@ -53,7 +68,7 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
             depth: 7
         });
 
-        this.celular = new Celular(this, width * 0.39, height - 250);
+        this.celular = new Celular(this, width * 0.39, height - 250).setAlpha(0);
     }
 
     iniciarDialogo() {
@@ -78,13 +93,21 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
 
     explicarMecanica() {
         this.blipEmo.iniciar([
-            'Antes de aprovar qualquer coisa, confira se os dados estão corretos.',
-            'Compare as informações e veja se não há inconsistências.',
-            'Se estiver tudo certo, pressione o botão verde para aprovar.',
-            'Se encontrar algum problema, pressione o botão vermelho para rejeitar.',
-            'Selecione qualquer um dos botões para continuar, não se preocupe, isso é só um tutorial!'
+            'Antes de aprovar qualquer coisa, confira se os dados estao corretos.',
+            'Compare as informacoes e veja se nao ha inconsistencias.',
+            'Se estiver tudo certo, pressione o botao verde para aprovar.',
+            'Se encontrar algum problema, pressione o botao vermelho para rejeitar.',
+            'Selecione qualquer um dos botoes para continuar, nao se preocupe, isso e so um tutorial!',
+            'Se tiver qualquer duvida, pode usar o celular para entender como funcionam os difentes tipos de cartões.'
         ], () => {
             this.showButtons();
+            this.tweens.add({
+                targets: this.celular,
+                alpha: 1,
+                scale: 1.1,
+                duration: 500,
+                ease: 'Back.Out',
+            });
         });
     }
 
@@ -148,17 +171,11 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
         this.addButtonHover(this.buttonYesGreen);
 
         this.buttonNoRed.setInteractive().on('pointerdown', () => {
-            if (this.cache.audio.exists('somBotoes')) {
-                this.sound.play('somBotoes');
-            }
-            this.scene.start('SimularCli');
+            this.scene.start('SimularCli', { npc: this.npcKey });
         });
 
         this.buttonYesGreen.setInteractive().on('pointerdown', () => {
-            if (this.cache.audio.exists('somBotoes')) {
-                this.sound.play('somBotoes');
-            }
-            this.scene.start('SimularCli');
+            this.scene.start('SimularCli', { npc: this.npcKey });
         });
     }
 
@@ -185,14 +202,15 @@ export default class EmoBotoesTutorial extends Phaser.Scene {
     }
 
     mostrarQuadroDados() {
-        this.quadro = this.add.image(800, 650, 'KatiaDados')
-            .setScale(0.35)
+        const escala = this.npcDados.escalaQuadro || 0.35;
+        this.quadro = this.add.image(800, 650, this.npcDados.imagemDados)
+            .setScale(escala)
             .setAlpha(0);
 
         this.tweens.add({
             targets: this.quadro,
             alpha: 1,
-            scale: 0.35,
+            scale: escala,
             duration: 400,
             ease: 'Back.Out'
         });

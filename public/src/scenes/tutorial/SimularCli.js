@@ -43,7 +43,7 @@ export default class SimularCli extends Phaser.Scene {
         this.npcDados = npcPorObjeto || npcPorChave || NpcData.dante;
 
         // Garante compatibilidade com NPCs que ainda nao tenham configuracao visual propria.
-        this.npcDados.spriteCliente = this.npcDados.spriteCliente || 'npcEmo';
+        this.npcDados.spriteCliente = this.npcDados.spriteCliente || 'katianpc';
         this.npcDados.imagemDados = this.npcDados.imagemDados || 'quadroDados';
     }
 

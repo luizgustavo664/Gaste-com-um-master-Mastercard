@@ -18,7 +18,7 @@ export default class MecPrinc extends Phaser.Scene {
         // carrega assets usados apenas nesta cena
         // (outros assets são carregados em Boot.js)
         this.load.image('quadroDados', 'assets/images/ui/quadroDados.png');
-        // this.load.image('npcEmo', 'assets/images/npcs/katiaNpc.png');
+        // this.load.image('katianpc', 'assets/images/npcs/katiaNpc.png');
     }
 
     create() {
@@ -31,7 +31,7 @@ export default class MecPrinc extends Phaser.Scene {
 
     criarCenario() {
         // cria o cenário padrão usando função utilitária
-        createBaseScene(this, { spriteCliente: 'npcEmo', escalaNPC: 4.0 });
+        createBaseScene(this, { spriteCliente: 'katianpc', escalaNPC: 4.0 });
 
         // adiciona a imagem da maquininha na tela
         // posição (x, y) e escala reduzida

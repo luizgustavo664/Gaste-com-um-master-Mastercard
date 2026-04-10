@@ -14,7 +14,7 @@ export function createBaseScene(scene, options = {}) {
 
     // Permite personalizar o sprite do cliente por cena/NPC.
     // Se nada for passado, mantem o personagem padrao para compatibilidade.
-    const spriteCliente = options.spriteCliente || 'npcEmo';
+    const spriteCliente = options.spriteCliente || 'katianpc';
     // Se nenhuma escala for passada, usa 1.8 como fallback
     const escalaNPC = options.escalaNPC || 1.4;
 

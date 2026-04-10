@@ -13,19 +13,17 @@ export default class WelcomeDiaDois extends Phaser.Scene {
         GameState.adicionarFila(['alex', 'julia']);
 
         // Título do Dia
-        this.add.text(this.scale.width / 2, this.scale.height / 2 - 20, 'Dia 2', {
-            fontSize: '48px',
-            fontFamily: 'Arial Black',
+       this.add.text(this.scale.width / 2, this.scale.height / 2 - 20, 'Dia 2', {
+            fontSize: '32px',
             fill: '#fff'
-        }).setOrigin(0.5);
+        }).setOrigin(0.5); // centraliza o texto no ponto definido
 
         this.add.text(
             this.scale.width / 2,
-            this.scale.height / 2 + 40,
+            this.scale.height / 2 + 30,
             'Novos desafios e investimentos te esperam.',
             {
-                fontSize: '20px',
-                fontFamily: 'Arial',
+                fontSize: '18px',
                 fill: '#ccc'
             }
         ).setOrigin(0.5);
