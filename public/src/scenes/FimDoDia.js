@@ -149,7 +149,7 @@ export default class FimDoDia extends Phaser.Scene {
             const isDiaDois = proximoDia === 2;
 
             // Se for dia 1: verde (-0.145). Se for dia 2: roxo (-0.05)
-            const posX = calendarioZoom.x + (largura * (isDiaDois ? -0.05 : -0.145));
+            const posX = calendarioZoom.x + (largura * (isDiaDois ? -0.01 : -0.145));
             const posY = calendarioZoom.y - (altura * 0.34);
             const corBola = isDiaDois ? 0x9400d3 : 0x19ff00;
             const corHover = isDiaDois ? 0xba55d3 : 0x52ff3a;

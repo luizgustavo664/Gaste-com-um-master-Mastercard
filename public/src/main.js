@@ -19,7 +19,6 @@ import MenuInicial from './scenes/MenuInicial.js';
 import MecPrinc from './scenes/MecPrinc.js';
 import TelaDicas from './scenes/teladicas.js';
 import FimDoDia from './scenes/FimDoDia.js';
-import FimDoDia01 from './scenes/FimDoDia01.js';
 import MinigameCarrinho from './scenes/MinigameCarrinho.js';
 
 // cenas de tutorial e escolhas
@@ -43,7 +42,6 @@ gameConfig.scene = [
     TelaDicas,
     CutsceneInicial,
     FimDoDia,
-    FimDoDia01,
     WelcomeScene,
     MecPrinc,
     EmoBotoesTutorial,
