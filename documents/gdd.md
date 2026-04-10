@@ -2085,6 +2085,10 @@ BANCO CENTRAL DO BRASIL. Instituição de pagamento. Disponível em: https://www
 
 BANCO CENTRAL DO BRASIL. Pix em números — estatísticas. Disponível em: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas. Acesso em: 24 fev. 2026.
 
+BATAREYA. Pixel Art Retro Portraits – Human Pack (50 Portraits). Disponível em: https://batareya.itch.io/pixel-art-retro-portraits-human-pack-50-portraits. Acesso em: 10 mar. 2026.
+
+BOOM SOUNDS. Stamp sound effect. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em: 25 mar. 2026.
+
 BRASIL. Tecnologia e finanças digitais: uma revolução em movimento. Disponível em: https://www.gov.br/investidor/pt-br/penso-logo-invisto/tecnologia-e-financas-digitais-uma-revolucao-em-movimento. Acesso em: 23 fev. 2026.
 
 CAPITALONESHOPPING. Digital Wallet Statistics (2026): Users, Growth Rate & Trends. Disponível em: https://capitaloneshopping.com/research/digital-wallet-statistics. Acesso em: 24 fev. 2026.
@@ -2093,9 +2097,15 @@ COINLAW. Global payment network statistics. Disponível em: https://coinlaw.io/g
 
 CONFEDERAÇÃO NACIONAL DO COMÉRCIO (CNC). Pesquisa de Endividamento e Inadimplência do Consumidor (PEIC). Disponível em: https://portaldocomercio.org.br/?s=Pesquisa+de+Endividamento+e+Inadimpl%C3%AAncia+do+Consumidor. Acesso em: 27 mar. 2026.
 
+CREATORASSETS. Click sound effect. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em: 25 mar. 2026.
+
+CREATORASSETS. Paper sound effect. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em: 25 mar. 2026.
+
 DISTRITO. Maiores fintechs do mercado brasileiro. Disponível em: https://www.distrito.me/blog/maiores-fintechs-do-mercado-brasileiro. Acesso em: 23 fev. 2026.
 
 DOCK. Tendências 2026 no setor financeiro. Disponível em: https://dock.tech/fluid/blog/financeiro/tendencias-2026/. Acesso em: 23 fev. 2026.
+
+HALLIDAY, D.; RESNICK, R.; WALKER, J. Fundamentos de Física, Vol. 1 — Mecânica. 10. ed. Rio de Janeiro: LTC, 2016.
 
 IE UNIVERSITY. Top fintech companies. Disponível em: https://www.ie.edu/uncover-ie/top-fintech-companies-master-in-financial-technology/. Acesso em: 23 fev. 2026.
 
@@ -2111,6 +2121,10 @@ NUBANK. Nubank and Mastercard exclusive study reveals path to advancing beyond a
 
 PAVIC, Marko. Analysis & comparison: Visa & Mastercard’s latest results. Disponível em: https://www.linkedin.com/pulse/analysis-comparison-visa-mastercards-latest-results-fiscal-pavic--dzsee. Acesso em: 24 fev. 2026.
 
+PIXEL PUG GAMES. Toriel Dialogue sound effect. Disponível em: https://www.youtube.com/watch?v=sZ7fOC8QaAw. Acesso em: 27 mar. 2026.
+
+PIXABAY. Sound effects. Disponível em: https://pixabay.com/pt/sound-effects/. Acesso em: 27 mar. 2026.
+
 QUARTR. Visa and Mastercard: the global payment duopoly. Disponível em: https://quartr.com/insights/edge/visa-and-mastercard-the-global-payment-duopoly. Acesso em: 27 mar. 2026.
 
 REUTERS. Brazil’s Pix payments are killing cash. Are credit cards next? Disponível em: https://www.reuters.com/business/finance/brazils-pix-payments-are-killing-cash-are-credit-cards-next-2024-04-02/. Acesso em: 23 fev. 2026.
@@ -2119,29 +2133,15 @@ REVENUE MEMO. Payment processing industry statistics. Disponível em: https://ww
 
 SERASA. Indicadores de inadimplência no Brasil. Disponível em: https://www.serasa.com.br/imprensa/. Acesso em: 27 mar. 2026.
 
+SOUNDBAG619. Shop scanner beep sound effect. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em: 27 mar. 2026.
+
 SWOTTEMPLATE. Mastercard competitors. Disponível em: https://swottemplate.com/blogs/competitors/mastercard-competitors. Acesso em: 23 fev. 2026.
+
+THEPOSTFK. Refreshing Elevator music. Disponível em: https://www.youtube.com/watch?v=9v9-Nw4nAZg. Acesso em: 27 mar. 2026.
 
 W3C. Web Content Accessibility Guidelines (WCAG) 2.1. World Wide Web Consortium, 2018. Disponível em: https://www.w3.org/TR/WCAG21/. Acesso em: 25 mar. 2026.
 
 WISE. Mastercard: o que é e como funciona o cartão de crédito. Disponível em: https://wise.com/br/blog/mastercard-cartao-de-credito. Acesso em: 24 fev. 2026.
-
-BATAREYA. Pixel Art Retro Portraits – Human Pack (50 Portraits). Disponível em: https://batareya.itch.io/pixel-art-retro-portraits-human-pack-50-portraits. Acesso em: 10 mar. 2026.
-
-BOOM SOUNDS. Stamp sound effect. Disponível em: https://www.youtube.com/watch?v=zhWJjJitGD4. Acesso em: 25 mar. 2026.
-
-CREATORASSETS. Click sound effect. Disponível em: https://creatorassets.com/a/10-click-sound-effects. Acesso em: 25 mar. 2026.
-
-CREATORASSETS. Paper sound effect. Disponível em: https://creatorassets.com/a/paper-sound-effects. Acesso em: 25 mar. 2026.
-
-HALLIDAY, D.; RESNICK, R.; WALKER, J. Fundamentos de Física, Vol. 1 — Mecânica. 10. ed. Rio de Janeiro: LTC, 2016.
-
-PIXEL PUG GAMES. Toriel Dialogue sound effect. Disponível em: https://www.youtube.com/watch?v=sZ7fOC8QaAw. Acesso em: 27 mar. 2026.
-
-PIXABAY. Sound effects. Disponível em: https://pixabay.com/pt/sound-effects/. Acesso em: 27 mar. 2026.
-
-SOUNDBAG619. Shop scanner beep sound effect. Disponível em: https://www.youtube.com/shorts/Y5psTvYOnKI. Acesso em: 27 mar. 2026.
-
-THEPOSTFK. Refreshing Elevator music. Disponível em: https://www.youtube.com/watch?v=9v9-Nw4nAZg. Acesso em: 27 mar. 2026.
 
 <a id="c8"></a>
 # Anexos
