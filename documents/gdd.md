@@ -1311,8 +1311,15 @@ No eixo X (MU), o valor de `vx` permanece constante em todos os frames, enquanto
 *Figura 3 — Saída do console durante um lançamento, exibindo os valores de posição e velocidade a cada frame.*
 
 ---
+### 3.8.5. Representação gráfica de posição por tempo dos objetos
+*Foi solicitado pelo professor responsável pelo Artefato que o grupo fizesse a representação gráfica dos objetos do jogo seguindo a física e dados implementados no minigame*
+<img src="./assets/imagenssecao3/grafico_x_tempo.png"> <br>
+Representação gráfica de posição por tempo do objeto no eixo X 
+<img src="./assets/imagenssecao3/grafico_y_tempo.png"> <br>
+Representação gráfica de posição por tempo do objeto no eixo Y 
+Apesar da equação do movimento no eixo Y apresentar coeficiente positivo para o termo quadrático, a representação visual no jogo ocorre com o eixo Y invertido (crescendo para baixo), o que faz com que a trajetória aparente ser uma parábola voltada para baixo. Essa diferença ocorre devido à convenção gráfica utilizada no ambiente de desenvolvimento.
 
-### 3.8.5. Fonte
+### 3.8.6. Fonte
 
 HALLIDAY, D.; RESNICK, R.; WALKER, J. *Fundamentos de Física, Vol. 1 — Mecânica*. 10. ed. Rio de Janeiro: LTC, 2016. Capítulos 2 (Cinemática em uma dimensão) e 4 (Movimento em duas e três dimensões).
 
@@ -1989,6 +1996,10 @@ Os utilitários em `utils/` garantem a integridade lógica do sistema:
 
 ## 4.5. Revisão do MVP (sprint 5)
 
+## Sons novos implementados no jogo
+
+<img src="./assets/imagenssecao4/sons-novos.png"> <br>
+Alguns efeitos sonoros novos foram implementados no jogo para dar uma sensação maior de imersão durante a gameplay. Esses sons foram os sons dos botões, o som do cartão que é reproduzido toda vez que o objeto cartão surge, o som de papel que é reproduzido toda vez que o jogador interage com os botões do celular e com a tela de dados e o som do celular para tocar toda vez que o objeto celular surgir.
 
 
 # <a name="c5"></a>5. Testes
