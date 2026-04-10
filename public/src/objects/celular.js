@@ -1,5 +1,5 @@
 // Configuracoes visuais e de animacao usadas pelo componente do celular.
-const PHONE_CONFIG = {
+const phoneConfig = {
     baseScale: 0.55,
     hoverScale: 0.6,
     zoomScale: 2.25,
@@ -14,7 +14,7 @@ const PHONE_CONFIG = {
 };
 
 // Configura o tamanho do painel e das colunas de texto.
-const INFO_PANEL_CONFIG = {
+const infoPanelConfig = {
     width: 520,
     height: 470,
     firstColumnX: -220,
@@ -24,7 +24,7 @@ const INFO_PANEL_CONFIG = {
 };
 
 // Bloco legado mantido apenas por seguranca durante os ajustes de codificacao.
-const LEGACY_BOOK_TEXTS = {
+const textoLivroLegado = {
     credito: `• Crédito é dinheiro
 emprestado por bancos
 ou financeiras para
@@ -99,7 +99,7 @@ disponível.`
 };
 
 // Textos educativos usados atualmente pelos aplicativos.
-const APP_TEXTS = {
+const textosApp = {
     credito: `• Crédito é dinheiro
 emprestado por bancos
 ou financeiras para
@@ -169,6 +169,7 @@ export default class Celular extends Phaser.GameObjects.Container {
     constructor(scene, x, y, callbacks = {}) {
         super(scene, x, y);
 
+        // Configura estado inicial e eventos de zoom compartilhado da cena.
         this.scene = scene;
         this.callbacks = callbacks;
         this.playSpawnSoundOnCreate = callbacks.playSpawnSoundOnCreate !== false;
@@ -252,9 +253,9 @@ export default class Celular extends Phaser.GameObjects.Container {
         return { key, name, x, y, callbackName };
     }
 
-    // Cria a imagem principal do celular e registra os eventos de interacao.
+    // Cria a imagem principal do celular e registra os eventos de interação.
     createPhone() {
-        this.phone = this.scene.add.image(0, 0, 'celular').setScale(PHONE_CONFIG.baseScale);
+        this.phone = this.scene.add.image(0, 0, 'celular').setScale(phoneConfig.baseScale);
         this.phone.setInteractive({ useHandCursor: true });
         this.phone.on('pointerover', () => this.handlePhoneHover());
         this.phone.on('pointerout', () => this.handlePhoneOut());
@@ -262,12 +263,12 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.add(this.phone);
     }
 
-    // Cria os botoes dos aplicativos e guarda cada referencia por nome.
+    // Cria os botões dos aplicativos do celular e guarda referências para controle.
     createAppButtons() {
         this.buttonConfigs.forEach((config) => {
             const button = this.scene.add.image(config.x, config.y, config.key)
-                .setScale(PHONE_CONFIG.buttonScale)
-                .setAlpha(PHONE_CONFIG.buttonAlphaDisabled);
+                .setScale(phoneConfig.buttonScale)
+                .setAlpha(phoneConfig.buttonAlphaDisabled);
 
             button.on('pointerover', () => this.handleButtonHover(button));
             button.on('pointerout', () => this.handleButtonOut(button));
@@ -293,36 +294,36 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.infoContainer
             .setVisible(false)
             .setAlpha(0)
-            .setScale(PHONE_CONFIG.infoBaseScale)
+            .setScale(phoneConfig.infoBaseScale)
             .setDepth(9)
             .setScrollFactor(0);
 
         const panel = this.scene.add.rectangle(
             0,
             0,
-            INFO_PANEL_CONFIG.width,
-            INFO_PANEL_CONFIG.height,
+            infoPanelConfig.width,
+            infoPanelConfig.height,
             0xf6ecd0,
             0.96
         )
             .setStrokeStyle(4, 0x6a4320, 1);
-        this.infoText = this.scene.add.text(INFO_PANEL_CONFIG.firstColumnX, INFO_PANEL_CONFIG.textY, '', {
+        this.infoText = this.scene.add.text(infoPanelConfig.firstColumnX, infoPanelConfig.textY, '', {
             fontFamily: 'Arial',
             fontSize: '20px',
             fontStyle: 'bold',
             color: '#23150c',
             align: 'left',
-            wordWrap: { width: INFO_PANEL_CONFIG.columnWrapWidth, useAdvancedWrap: true },
+            wordWrap: { width: infoPanelConfig.columnWrapWidth, useAdvancedWrap: true },
             lineSpacing: 8
         }).setOrigin(0, 0);
 
-        this.infoTextRight = this.scene.add.text(INFO_PANEL_CONFIG.secondColumnX, INFO_PANEL_CONFIG.textY, '', {
+        this.infoTextRight = this.scene.add.text(infoPanelConfig.secondColumnX, infoPanelConfig.textY, '', {
             fontFamily: 'Arial',
             fontSize: '20px',
             fontStyle: 'bold',
             color: '#23150c',
             align: 'left',
-            wordWrap: { width: INFO_PANEL_CONFIG.columnWrapWidth, useAdvancedWrap: true },
+            wordWrap: { width: infoPanelConfig.columnWrapWidth, useAdvancedWrap: true },
             lineSpacing: 8
         }).setOrigin(0, 0);
 
@@ -333,10 +334,10 @@ export default class Celular extends Phaser.GameObjects.Container {
     handlePhoneHover() {
         if (this.isZoomed) return;
 
-        this.animateScale(this.phone, PHONE_CONFIG.hoverScale, 140);
+        this.animateScale(this.phone, phoneConfig.hoverScale, 140);
         this.animateAppGroup(
-            PHONE_CONFIG.buttonScale * PHONE_CONFIG.buttonHoverMultiplier,
-            PHONE_CONFIG.buttonHoverAlpha,
+            phoneConfig.buttonScale * phoneConfig.buttonHoverMultiplier,
+            phoneConfig.buttonHoverAlpha,
             140
         );
     }
@@ -345,10 +346,10 @@ export default class Celular extends Phaser.GameObjects.Container {
     handlePhoneOut() {
         if (this.isZoomed) return;
 
-        this.animateScale(this.phone, PHONE_CONFIG.baseScale, 140);
+        this.animateScale(this.phone, phoneConfig.baseScale, 140);
         this.animateAppGroup(
-            PHONE_CONFIG.buttonScale,
-            PHONE_CONFIG.buttonAlphaDisabled,
+            phoneConfig.buttonScale,
+            phoneConfig.buttonAlphaDisabled,
             140
         );
     }
@@ -359,14 +360,14 @@ export default class Celular extends Phaser.GameObjects.Container {
 
         this.animateScale(
             button,
-            PHONE_CONFIG.buttonScale * PHONE_CONFIG.buttonHoverMultiplier,
+            phoneConfig.buttonScale * phoneConfig.buttonHoverMultiplier,
             120
         );
     }
 
     // Restaura a escala padrao do botao quando o mouse sai dele.
     handleButtonOut(button) {
-        this.animateScale(button, PHONE_CONFIG.buttonScale, 120);
+        this.animateScale(button, phoneConfig.buttonScale, 120);
     }
 
     // Alterna entre o estado aberto e fechado do celular.
@@ -379,6 +380,7 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.zoomIn();
     }
 
+    // Fecha o celular se outro elemento de zoom da cena for aberto.
     handleSceneRequestZoomOpen({ source } = {}) {
         if (source === this.zoomSource) return;
         if (this.isZoomed) {
@@ -402,8 +404,8 @@ export default class Celular extends Phaser.GameObjects.Container {
             targets: this,
             x: this.zoomedPosition.x,
             y: this.zoomedPosition.y,
-            scaleX: PHONE_CONFIG.zoomScale,
-            scaleY: PHONE_CONFIG.zoomScale,
+            scaleX: phoneConfig.zoomScale,
+            scaleY: phoneConfig.zoomScale,
             angle: 0,
             duration: 240,
             ease: 'Cubic.easeOut',
@@ -433,13 +435,13 @@ export default class Celular extends Phaser.GameObjects.Container {
                 this.isZoomed = false;
                 this.setDepth(6);
                 this.destroyOverlay();
-                this.phone.setScale(PHONE_CONFIG.baseScale);
+                this.phone.setScale(phoneConfig.baseScale);
                 this.scene.events.emit('zoomClosed', { source: this.zoomSource });
             }
         });
     }
 
-    // Cria a camada escura que destaca o celular aberto.
+    // Cria a camada escura de fundo que encerra o zoom do celular ao clicar.
     createOverlay() {
         this.overlay = this.scene.add.rectangle(
             0,
@@ -473,7 +475,7 @@ export default class Celular extends Phaser.GameObjects.Container {
             }
 
             button.disableInteractive();
-            button.setAlpha(PHONE_CONFIG.buttonAlphaDisabled);
+            button.setAlpha(phoneConfig.buttonAlphaDisabled);
         });
     }
 
@@ -510,8 +512,8 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.scene.tweens.killTweensOf(button);
         this.scene.tweens.add({
             targets: button,
-            scaleX: button.scaleX * PHONE_CONFIG.buttonPressMultiplier,
-            scaleY: button.scaleY * PHONE_CONFIG.buttonPressMultiplier,
+            scaleX: button.scaleX * phoneConfig.buttonPressMultiplier,
+            scaleY: button.scaleY * phoneConfig.buttonPressMultiplier,
             duration: 80,
             yoyo: true,
             ease: 'Quad.easeOut'
@@ -527,7 +529,7 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.updateInfoColumns('');
 
         this.typingTimer = this.scene.time.addEvent({
-            delay: PHONE_CONFIG.typingSpeed,
+            delay: phoneConfig.typingSpeed,
             callback: this.typeNextCharacter,
             callbackScope: this,
             loop: true
@@ -586,14 +588,14 @@ export default class Celular extends Phaser.GameObjects.Container {
 
     // Exibe o painel com o texto do aplicativo escolhido.
     showInfoPopup(appName) {
-        const content = APP_TEXTS[appName];
+        const content = textosApp[appName];
         if (!content) return;
 
         this.infoContainer
             .setPosition(this.infoCenterPosition.x, this.infoCenterPosition.y)
             .setVisible(true)
             .setAlpha(0)
-            .setScale(PHONE_CONFIG.infoBaseScale);
+            .setScale(phoneConfig.infoBaseScale);
 
         this.startTypingText(content);
 
@@ -601,8 +603,8 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.scene.tweens.add({
             targets: this.infoContainer,
             alpha: 1,
-            scaleX: PHONE_CONFIG.infoOpenScale,
-            scaleY: PHONE_CONFIG.infoOpenScale,
+            scaleX: phoneConfig.infoOpenScale,
+            scaleY: phoneConfig.infoOpenScale,
             x: this.infoCenterPosition.x,
             duration: 280,
             ease: 'Back.Out'
@@ -620,7 +622,7 @@ export default class Celular extends Phaser.GameObjects.Container {
             this.infoContainer
                 .setVisible(false)
                 .setAlpha(0)
-                .setScale(PHONE_CONFIG.infoBaseScale);
+                .setScale(phoneConfig.infoBaseScale);
             this.updateInfoColumns('');
             return;
         }
@@ -628,8 +630,8 @@ export default class Celular extends Phaser.GameObjects.Container {
         this.scene.tweens.add({
             targets: this.infoContainer,
             alpha: 0,
-            scaleX: PHONE_CONFIG.infoBaseScale,
-            scaleY: PHONE_CONFIG.infoBaseScale,
+            scaleX: phoneConfig.infoBaseScale,
+            scaleY: phoneConfig.infoBaseScale,
             duration: 180,
             ease: 'Quad.easeIn',
             onComplete: () => {

@@ -12,7 +12,7 @@ const NpcData = {
         escalaQuadro: 0.35,
 
         // Chave da imagem exibida no quadro de dados do cliente.
-        imagemDados: 'KatiaDados',
+        imagemDados: 'quadroDados',
 
         // Falas exibidas antes do atendimento propriamente comecar.
         intro: [

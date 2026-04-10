@@ -1,6 +1,6 @@
 import GameState from '../utils/GameState.js';
 
-const STAGE_CONFIG = [
+const stageConfig = [
     { progress: 0, color: 0x2a1206 },
     { progress: 0.33, color: 0xff3b1f },
     { progress: 0.66, color: 0xffe44d },
@@ -20,7 +20,7 @@ export default class UserProgressBar {
         this.innerPadding = 6;
         this.currentStage = 0;
         this.currentProgress = 0;
-        this.currentColor = STAGE_CONFIG[0].color;
+        this.currentColor = stageConfig[0].color;
         this.activeTween = null;
         this.onAnimationComplete = null;
 
@@ -123,19 +123,19 @@ export default class UserProgressBar {
 
     setStage(stage, options = {}) {
         const nextStage = Phaser.Math.Clamp(Math.round(stage), 0, 3);
-        const stageConfig = STAGE_CONFIG[nextStage];
+        const currentStageConfig = stageConfig[nextStage];
 
         if (!options.animate) {
             this.stopActiveTween();
             this.currentStage = nextStage;
-            this.currentProgress = stageConfig.progress;
-            this.currentColor = stageConfig.color;
+            this.currentProgress = currentStageConfig.progress;
+            this.currentColor = currentStageConfig.color;
             this.drawFill(this.currentProgress, this.currentColor);
             this.flushAnimationQueue();
             return;
         }
 
-        this.animateTo(stageConfig, nextStage, options.duration ?? this.duration);
+        this.animateTo(currentStageConfig, nextStage, options.duration ?? this.duration);
     }
 
     animateTo(stageConfig, nextStage, duration) {

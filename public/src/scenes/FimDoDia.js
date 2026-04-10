@@ -7,12 +7,14 @@ export default class FimDoDia extends Phaser.Scene {
         super({ key: 'FimDoDia' });
     }
 
+    // Inicia a cena e posiciona os elementos interativos do quarto.
     create() {
         this.resetarEstadoInteracoes();
         this.criarFundo();
         this.criarObjetosInterativos();
     }
 
+    // Prepara variáveis de controle para evitar transições duplicadas e estados inválidos.
     resetarEstadoInteracoes() {
         this.zoomCalendarioAberto = false;
         this.marcadorProximoDia = null;
@@ -27,6 +29,7 @@ export default class FimDoDia extends Phaser.Scene {
             .setDisplaySize(width, height);
     }
 
+    // Cria os pontos clicáveis do cenário com imagem base e hover.
     criarObjetosInterativos() {
         this.criarObjetoHover({
             x: 145,
@@ -99,6 +102,7 @@ export default class FimDoDia extends Phaser.Scene {
         const larguraInterativa = Math.max(frameBase.width * scaleBase, frameHover.width * scaleHover);
         const alturaInterativa = Math.max(frameBase.height * scaleBase, frameHover.height * scaleHover);
 
+        // A área interativa considera o maior tamanho entre o sprite normal e o hover.
         const areaInterativa = this.add.zone(x, y, larguraInterativa, alturaInterativa)
             .setOrigin(0.5)
             .setDepth(depth + 2)
@@ -127,6 +131,7 @@ export default class FimDoDia extends Phaser.Scene {
         this.scene.start('TelaDicas', { returnSceneKey: 'FimDoDia' });
     }
 
+    // Mostra o calendário em modo zoom e permite escolher o próximo dia.
     abrirZoomCalendario() {
         if (this.zoomCalendarioAberto) return;
 
@@ -147,11 +152,11 @@ export default class FimDoDia extends Phaser.Scene {
             const largura = 532 * calendarioZoom.scaleX;
             const altura = 469 * calendarioZoom.scaleY;
 
-            // Identifica qual o próximo dia e define cor/posição
+            // Identifica qual o próximo dia e define cor/posição do marcador.
             const proximoDia = GameState.dia; 
             const isDiaDois = proximoDia === 2;
 
-            // Se for dia 1: verde (-0.145). Se for dia 2: roxo (-0.05)
+            // Se for dia 1: verde. Se for dia 2: roxo.
             const posX = calendarioZoom.x + (largura * (isDiaDois ? -0.01 : -0.145));
             const posY = calendarioZoom.y - (altura * 0.34);
             const corBola = isDiaDois ? 0x9400d3 : 0x19ff00;
@@ -216,6 +221,7 @@ export default class FimDoDia extends Phaser.Scene {
         zoomComponent.zoomIn();
     }
 
+    // Inicia a transição para o minigame, bloqueando cliques posteriores.
     iniciarMinigame() {
         if (this.transitionLocked) return;
         this.transitionLocked = true;
@@ -225,10 +231,11 @@ export default class FimDoDia extends Phaser.Scene {
         });
     }
 
+    // Abre o painel de planejamento financeiro com animação de valores.
     abrirPlanejamentoFinanceiro() {
         const { width, height } = this.scale;
 
-        // Overlay escuro de fundo
+        // Overlay escuro de fundo para destacar o painel.
         const overlay = this.add.rectangle(width / 2, height / 2, width, height, 0x000000, 0.7)
             .setDepth(2000).setInteractive();
 
@@ -267,6 +274,7 @@ export default class FimDoDia extends Phaser.Scene {
             totalGeral
         };
 
+        // Fecha o painel financeiro e limpa timers, eventos e objetos visuais.
         const closeFinancePanel = () => {
             if (!financeState.open) return;
             financeState.open = false;
@@ -275,6 +283,7 @@ export default class FimDoDia extends Phaser.Scene {
             [overlay, painel, totalText, ...textItems.map((item) => item.txt)].forEach((obj) => obj?.destroy());
         };
 
+        // Mostra todos os valores de uma vez quando o jogador pressiona SPACE.
         const revealAllFinanceData = () => {
             if (!financeState.open) return;
             delayedCalls.forEach((call) => call.remove());
@@ -330,14 +339,15 @@ export default class FimDoDia extends Phaser.Scene {
         overlay.on('pointerdown', closeFinancePanel);
     }
 
+    // Anima o texto do valor na tela de 0 até o valor desejado.
     animarValor(textObj, valorFinal, mudarParaVermelho = true) {
-        let obj = { val: 0 };
+        let animationState = { val: 0 };
         this.tweens.add({
-            targets: obj,
+            targets: animationState,
             val: valorFinal,
             duration: 500,
             onUpdate: () => {
-                textObj.setText(`R$ ${obj.val.toFixed(2).replace('.', ',')}`);
+                textObj.setText(`R$ ${animationState.val.toFixed(2).replace('.', ',')}`);
             },
             onComplete: () => {
                 if (mudarParaVermelho) textObj.setColor('#ff0000');

@@ -7,10 +7,10 @@ import gameConfig from './config/gameConfig.js';
 // e garante que os assets sejam buscados no lugar certo em produção.
 //
 // `import.meta.url` aqui aponta para ".../<subpath>/src/main.js", então ".." é a raiz publicada.
-const pagesBaseURL = new URL('../', import.meta.url).toString();
+const pagesBaseUrl = new URL('../', import.meta.url).toString();
 gameConfig.loader = {
     ...gameConfig.loader,
-    baseURL: pagesBaseURL
+    baseURL: pagesBaseUrl
 };
 
 // cenas principais

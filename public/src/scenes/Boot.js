@@ -2,7 +2,7 @@
 // Manter texturas, áudio e cursores comuns em um único lugar evita
 // recarregamentos e conflitos de chave em cenas posteriores.
 
-import { DEBUG, DEBUG_SCENE } from '../config/debugConfig.js';
+import { modoDebug, cenaDebug } from '../config/debugConfig.js';
 export default class Boot extends Phaser.Scene {
 
     constructor() {
@@ -151,17 +151,19 @@ export default class Boot extends Phaser.Scene {
         this.input.setDefaultCursor('url("' + this.load.baseURL + 'assets/images/ui/cursor.png"), pointer');
 
         const hasDebugScene = Boolean(
-            DEBUG_SCENE && this.scene?.manager?.keys && this.scene.manager.keys[DEBUG_SCENE]
+            cenaDebug &&
+            this.scene?.manager?.keys &&
+            this.scene.manager.keys[cenaDebug]
         );
 
-        if (DEBUG && DEBUG_SCENE && hasDebugScene) {
-            this.scene.start(DEBUG_SCENE); // vai direto pra fase
+        if (modoDebug && cenaDebug && hasDebugScene) {
+            this.scene.start(cenaDebug); // vai direto pra fase
             return;
         }
 
-        if (DEBUG && DEBUG_SCENE && !hasDebugScene) {
+        if (modoDebug && cenaDebug && !hasDebugScene) {
             // Ajuda a diagnosticar quando a key não bate com `super({ key: '...' })`.
-            console.warn(`[DEBUG] Cena "${DEBUG_SCENE}" não encontrada. Iniciando fluxo normal.`);
+            console.warn(`[DEBUG] Cena "${cenaDebug}" não encontrada. Iniciando fluxo normal.`);
         }
 
         this.scene.start('MenuInicial'); // fluxo normal do jogo

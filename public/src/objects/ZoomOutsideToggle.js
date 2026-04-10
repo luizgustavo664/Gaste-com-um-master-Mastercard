@@ -46,6 +46,14 @@ export default class ZoomableImageComponent {
         this.scene.events.on('requestZoomOpen', this.handleSceneRequestZoomOpen, this)
     }
 
+    // Fecha este zoom se outro zoom for solicitado na mesma cena.
+    handleSceneRequestZoomOpen({ source } = {}) {
+        if (source === this.zoomSource) return
+        if (this.isZoomed) {
+            this.zoomOut()
+        }
+    }
+
     handleImageClick() {
 
         // alterna entre ampliar e reduzir
@@ -55,13 +63,6 @@ export default class ZoomableImageComponent {
             this.zoomOut()
         }
 
-    }
-
-    handleSceneRequestZoomOpen({ source } = {}) {
-        if (source === this.zoomSource) return
-        if (this.isZoomed) {
-            this.zoomOut()
-        }
     }
 
     playZoomSound() {

@@ -1,11 +1,12 @@
-import GameState from '../utils/GameState.js';
+import GameState from '../utils/GameState.js'; // Gerencia estado global do jogo (dias, saldo, resultados)
 
 export default class TelaFeedback extends Phaser.Scene {
     constructor() {
-        super({ key: 'TelaFeedback' });
+        super({ key: 'TelaFeedback' }); // Define a chave da cena
     }
 
     preload() {
+        // Carrega todos os assets visuais da tela de feedback
         this.load.image('feedbackBg', 'assets/images/feedback/fundo.png');
         this.load.image('feedbackPersonagem', 'assets/images/feedback/personagem.png');
         this.load.image('feedbackPranchetaVerde', 'assets/images/feedback/pranchetaVerde.png');
@@ -14,11 +15,14 @@ export default class TelaFeedback extends Phaser.Scene {
     }
 
     create() {
-        this.transitionLocked = false;
-        this.resumo = GameState.getResumo();
-        this.resultado = this.resumo.ultimoResultado || {};
-        this.percentualFinal = this.resumo.barraProgressoDia?.percentual ?? 0;
+        this.transitionLocked = false; // Evita múltiplos cliques no botão
 
+        // Obtém dados do estado atual do jogo
+        this.resumo = GameState.getResumo();
+        this.resultado = this.resumo.ultimoResultado || {}; // Resultado do último caso
+        this.percentualFinal = this.resumo.barraProgressoDia?.percentual ?? 0; // Progresso do dia
+
+        // Criação das seções da tela
         this.criarFundo();
         this.criarCabecalho();
         this.criarPersonagem();
@@ -29,19 +33,24 @@ export default class TelaFeedback extends Phaser.Scene {
     criarFundo() {
         const { width, height } = this.scale;
 
+        // Fundo ocupa toda a tela
         this.add.image(width / 2, height / 2, 'feedbackBg')
             .setDisplaySize(width, height);
     }
 
     criarCabecalho() {
         const { width } = this.scale;
+
+        // Verifica se é tutorial ou dia normal
         const isTutorial = this.resumo.dia === 0;
 
+        // Define textos dinamicamente
         const titulo = isTutorial ? 'Resumo do Tutorial' : `Resumo do Dia ${this.resumo.dia}`;
         const subtitulo = isTutorial && this.resultado.acertou
             ? 'Voce concluiu o caso e registrou sua decisao.'
             : 'Voce concluiu o caso. Veja onde pode melhorar.';
 
+        // Título principal
         this.add.text(width / 2, 90, titulo, {
             fontFamily: 'Arial Black',
             fontSize: '42px',
@@ -50,6 +59,7 @@ export default class TelaFeedback extends Phaser.Scene {
             strokeThickness: 7
         }).setOrigin(0.5);
 
+        // Subtítulo
         this.add.text(width / 2, 138, subtitulo, {
             fontFamily: 'Arial',
             fontSize: '22px',
@@ -62,6 +72,7 @@ export default class TelaFeedback extends Phaser.Scene {
     criarPersonagem() {
         const { height } = this.scale;
 
+        // Personagem decorativo na lateral
         this.add.image(210, height / 2, 'feedbackPersonagem')
             .setScale(1.5)
             .setDepth(2);
@@ -69,6 +80,8 @@ export default class TelaFeedback extends Phaser.Scene {
 
     criarPranchetas() {
         const { width, height } = this.scale;
+
+        // Cálculos e formatações auxiliares
         const pedidosDia = this.resumo.acertosDia + this.resumo.errosDia;
         const escolhaCorreta = this.resultado.opcaoCorreta === 'green' ? 'Verde' : 'Vermelho';
         const escolhaJogador = this.resultado.opcaoSelecionada === 'green' ? 'Verde' : 'Vermelho';
@@ -76,14 +89,17 @@ export default class TelaFeedback extends Phaser.Scene {
         const perdaPorErro = this.formatarMoeda(this.resumo.perdaPorErro);
         const salarioBase = this.formatarMoeda(this.resumo.salarioBase);
 
+        // Prancheta verde (resultado do caso)
         this.add.image(width * 0.45, height * 0.49, 'feedbackPranchetaVerde')
             .setScale(0.58)
             .setDepth(1);
 
+        // Prancheta vermelha (resumo geral)
         this.add.image(width * 0.73, height * 0.47, 'feedbackPranchetaVermelha')
             .setScale(0.5)
             .setDepth(1);
 
+        // Título da prancheta de resultado
         this.add.text(width * 0.45, height * 0.3, 'Resultado do Caso', {
             fontFamily: 'Arial Black',
             fontSize: '26px',
@@ -91,6 +107,7 @@ export default class TelaFeedback extends Phaser.Scene {
             align: 'center'
         }).setOrigin(0.5).setDepth(2);
 
+        // Informações do resultado do caso
         this.add.text(width * 0.45, height * 0.42,
             `Status: ${this.resultado.acertou ? 'Acerto' : 'Erro'}\nEscolha: ${escolhaJogador}\nOpcao correta: ${escolhaCorreta}`,
             {
@@ -102,6 +119,7 @@ export default class TelaFeedback extends Phaser.Scene {
             }
         ).setOrigin(0.5).setDepth(2);
 
+        // Título do resumo geral
         this.add.text(width * 0.735, height * 0.275, 'Resumo Geral', {
             fontFamily: 'Arial Black',
             fontSize: '25px',
@@ -109,6 +127,7 @@ export default class TelaFeedback extends Phaser.Scene {
             align: 'center'
         }).setOrigin(0.5).setDepth(2);
 
+        // Informações gerais do dia/jogo
         this.add.text(width * 0.73, height * 0.475,
             `Salario base: ${salarioBase}\nGanho por acerto: +${ganhoPorAcerto}\nPerda por erro: -${perdaPorErro}\nPedidos hoje: ${pedidosDia}\nAcertos: ${this.resumo.acertos}\nErros: ${this.resumo.erros}\nSaldo atual: ${this.formatarMoeda(this.resumo.saldo)}`,
             {
@@ -125,10 +144,12 @@ export default class TelaFeedback extends Phaser.Scene {
         const { width, height } = this.scale;
         const escalaNormal = 0.45;
 
+        // Botão para avançar
         this.botao = this.add.image(width / 2, height * 0.9, 'feedbackBotaoContinuar')
             .setScale(escalaNormal)
             .setInteractive({ cursor: 'pointer' });
 
+        // Hover (animação pulsante)
         this.botao.on('pointerover', () => {
             if (this.tweenHover) this.tweenHover.stop();
 
@@ -142,6 +163,7 @@ export default class TelaFeedback extends Phaser.Scene {
             });
         });
 
+        // Sai do hover
         this.botao.on('pointerout', () => {
             if (this.tweenHover) {
                 this.tweenHover.stop();
@@ -150,22 +172,28 @@ export default class TelaFeedback extends Phaser.Scene {
             this.botao.setScale(escalaNormal);
         });
 
+        // Clique para continuar
         this.botao.on('pointerdown', () => {
             if (this.transitionLocked) return;
             this.transitionLocked = true;
+
             this.botao.disableInteractive();
 
             if (this.cache.audio.exists('somBotoes')) {
                 this.sound.play('somBotoes');
             }
 
+            // Fade out da tela
             this.cameras.main.fadeOut(400, 0, 0, 0);
+
             this.cameras.main.once('camerafadeoutcomplete', () => {
+                // Verifica se é fim do jogo
                 if (this.ehFimDaPartida()) {
                     this.scene.start(this.percentualFinal > 0.5 ? 'TelaParabens' : 'TelaGameOver');
                     return;
                 }
 
+                // Avança para próximo dia
                 GameState.proximoDia();
                 this.scene.start('FimDoDia');
             });
@@ -173,10 +201,12 @@ export default class TelaFeedback extends Phaser.Scene {
     }
 
     ehFimDaPartida() {
+        // Define condição de término do jogo
         return this.resumo.dia >= 2;
     }
 
     formatarMoeda(valor) {
+        // Formata número para padrão monetário brasileiro
         return `R$ ${Number(valor).toFixed(2).replace('.', ',')}`;
     }
 }

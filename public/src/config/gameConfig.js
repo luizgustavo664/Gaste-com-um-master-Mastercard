@@ -1,7 +1,7 @@
 // configuração básica do jogo exportável
-const WIDTH = 1280;
-const HEIGHT = 853;
-const BASE_URL =
+const larguraBase = 1280;
+const alturaBase = 853;
+const baseUrl =
     typeof window !== 'undefined' && typeof window.__SLAM_BASE_PATH__ === 'string'
         ? window.__SLAM_BASE_PATH__
         : './';
@@ -9,11 +9,11 @@ const BASE_URL =
 export default {
     type: Phaser.AUTO,
     pixelArt: true,
-    width: WIDTH,
-    height: HEIGHT,
+    width: larguraBase,
+    height: alturaBase,
     parent: 'game-container',
     loader: {
-        baseURL: BASE_URL,
+        baseURL: baseUrl,
         maxParallelDownloads: 1,  // Reduce to 1 to avoid HTTP/2 protocol errors
         timeout: 30000,  // Increase timeout for slow loads
         maxRetries: 3  // Retry failed loads
@@ -22,4 +22,4 @@ export default {
     scene: []
 };
 
-export { WIDTH, HEIGHT };
+export { larguraBase, alturaBase, baseUrl };
