@@ -1969,6 +1969,32 @@ As telas de parabéns e de game over finalizam o jogo e retornam o jogador ao me
 <Img src="./assets/imagenssecao4/telaParabens3.png" width="50%">
 
 <a id="c5"></a>
+
+
+### 4.5.3. Correção de bugs
+
+Nesta sprint, foram corrigidos bugs deixados pela sprint passada.
+
+Um dos principais problemas ocorria ao clicar em um objeto com zoom e, simultaneamente, interagir com outro, causando falhas na visualização.
+
+Para solucionar isso, foi implementado um limitador em cada objeto com zoom. Agora, ao abrir um zoom, o usuário não pode interagir com outro até fechar o atual.
+
+### Objetos que possuem zoom
+
+<img src="./assets/imagenssecao4/bugs.png" width="50%">
+
+### Uma das soluções aplicadas
+
+<img src="./assets/imagenssecao4/exemplo.png" width="100%">
+
+A função responsável por impedir o zoom simultâneo é `handleSceneRequestZoomOpen`.
+
+- Em `celular.js`: `handleSceneRequestZoomOpen({ source } = {})`  
+- Em `ZoomOutsideToggle.js`: `handleSceneRequestZoomOpen({ source } = {})`
+
+Essa função é chamada quando algum zoom emite o evento `requestZoomOpen` na cena.  
+Se o evento vier de outra origem (`source !== this.zoomSource`) e o objeto já estiver ampliado, o zoom atual é fechado utilizando `zoomOut()`.
+
 # 5. Testes
 
 ## 5.1. Casos de Teste (Sprints 2 a 4)
