@@ -251,45 +251,83 @@ export default class FimDoDia extends Phaser.Scene {
             { label: 'Aluguel', valor: 20.00, y: height * 0.70 }
         ];
 
-        let totalGeral = 0;
-        const textObjects = [];
+        const totalGeral = gastos.reduce((sum, gasto) => sum + gasto.valor, 0);
+        const textItems = [];
+        const delayedCalls = [];
 
-        // Criar as linhas de texto (inicialmente 0 e branco)
+        const totalText = this.add.text(width * 0.78, height * 0.82, 'R$ 0,00', {
+            fontFamily: 'Courier New', fontSize: '30px', color: '#ffff00', fontWeight: 'bold'
+        }).setDepth(2002).setAlpha(0);
+
+        const financeState = {
+            open: true,
+            textItems,
+            delayedCalls,
+            totalText,
+            totalGeral
+        };
+
+        const closeFinancePanel = () => {
+            if (!financeState.open) return;
+            financeState.open = false;
+            delayedCalls.forEach((call) => call.remove());
+            financeState.keyboardHandler && this.input.keyboard.off('keydown-SPACE', financeState.keyboardHandler);
+            [overlay, painel, totalText, ...textItems.map((item) => item.txt)].forEach((obj) => obj?.destroy());
+        };
+
+        const revealAllFinanceData = () => {
+            if (!financeState.open) return;
+            delayedCalls.forEach((call) => call.remove());
+            delayedCalls.length = 0;
+
+            textItems.forEach(({ txt, valor }) => {
+                txt.setAlpha(1);
+                txt.setText(`R$ ${valor.toFixed(2).replace('.', ',')}`);
+                txt.setColor('#ff0000');
+            });
+
+            totalText.setAlpha(1);
+            totalText.setText(`R$ ${financeState.totalGeral.toFixed(2).replace('.', ',')}`);
+
+            if (!GameState.contasPagasHoje) {
+                GameState.saldo = Math.max(0, GameState.saldo - financeState.totalGeral);
+                GameState.contasPagasHoje = true;
+            }
+
+            financeState.keyboardHandler && this.input.keyboard.off('keydown-SPACE', financeState.keyboardHandler);
+        };
+
+        financeState.keyboardHandler = () => revealAllFinanceData();
+        this.input.keyboard.on('keydown-SPACE', financeState.keyboardHandler);
+
         gastos.forEach((gasto, index) => {
             const txt = this.add.text(width * 0.65, gasto.y, 'R$ 0,00', {
                 fontFamily: 'Courier New', fontSize: '24px', color: '#ffffff', fontWeight: 'bold'
             }).setDepth(2002).setAlpha(0);
 
-            textObjects.push(txt);
+            textItems.push({ txt, valor: gasto.valor });
 
-            // Animação sequencial de entrada para cada linha
-            this.time.delayedCall(500 + (index * 600), () => {
+            delayedCalls.push(this.time.delayedCall(500 + (index * 600), () => {
+                if (!financeState.open) return;
                 txt.setAlpha(1);
                 this.animarValor(txt, gasto.valor);
-                totalGeral += gasto.valor;
 
-                // Se for a última conta, anima o total
                 if (index === gastos.length - 1) {
-                    this.time.delayedCall(800, () => {
-                        const txtTotal = this.add.text(width * 0.78, height * 0.82, 'R$ 0,00', {
-                            fontFamily: 'Courier New', fontSize: '30px', color: '#ffff00', fontWeight: 'bold'
-                        }).setDepth(2002);
-                        this.animarValor(txtTotal, totalGeral, false);
-                        
-                        // Deduz o valor do saldo global apenas se ainda não foi pago hoje
+                    delayedCalls.push(this.time.delayedCall(800, () => {
+                        if (!financeState.open) return;
+                        totalText.setAlpha(1);
+                        this.animarValor(totalText, financeState.totalGeral, false);
+
                         if (!GameState.contasPagasHoje) {
-                            GameState.saldo = Math.max(0, GameState.saldo - totalGeral);
+                            GameState.saldo = Math.max(0, GameState.saldo - financeState.totalGeral);
                             GameState.contasPagasHoje = true;
                         }
-                    });
+                    }));
                 }
-            });
+            }));
         });
 
-        // Fechar ao clicar fora ou no overlay
-        overlay.on('pointerdown', () => {
-            [overlay, painel, ...textObjects].forEach(obj => obj.destroy());
-        });
+        overlay.on('pointerdown', closeFinancePanel);
     }
 
     animarValor(textObj, valorFinal, mudarParaVermelho = true) {
